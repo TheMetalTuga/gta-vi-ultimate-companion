@@ -1,6 +1,6 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101b2a"><title>GTA VI Ultimate · M2 map preview</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101b2a"><title>GTA VI Ultimate · M3 stage package preview</title><style>
 :root{color-scheme:dark;--bg:#101b2a;--panel:#1a293a;--line:#35475a;--text:#f2f4f6;--muted:#a9bacb;--accent:#f4bd97;--green:#87d8b2;--warn:#ffd08c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,sans-serif}main{max-width:760px;margin:auto;padding:20px 16px 70px}header{margin-bottom:20px}h1{font-size:clamp(28px,6vw,42px);line-height:1.1;margin:7px 0 10px;letter-spacing:-.04em}h2{font-size:21px;margin:0 0 12px}h3{font-size:17px;margin:4px 0}p{margin:7px 0 12px}small,.muted{color:var(--muted)}.eyebrow{letter-spacing:.13em;text-transform:uppercase;font-size:11px;font-weight:800;color:var(--accent)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px;margin-bottom:12px}.hero{background:linear-gradient(125deg,#20364a,#243447 70%,#493945)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}.metric strong{display:block;font-size:27px;font-weight:650;line-height:1.2}.metric small{font-size:12px}.bar{height:5px;border-radius:4px;background:#415265;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}button,select,input,textarea{font:inherit;color:inherit}button,select,input[type=search],textarea{border:1px solid var(--line);background:#152335;border-radius:10px;padding:10px;min-height:44px;max-width:100%}button{cursor:pointer}button.primary{background:var(--accent);color:#182332;font-weight:750;border-color:transparent}button:disabled{opacity:.5;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:15px 0}nav button{padding:10px 4px;font-size:14px}nav button[aria-current=true]{background:#344a5f;border-color:var(--accent);color:var(--accent)}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.grow{flex:1;min-width:0}.field{display:grid;gap:5px;margin:8px 0}label{font-size:14px}input[type=checkbox]{width:21px;height:21px;accent-color:var(--green);flex:none}.objective{border-top:1px solid var(--line);padding:16px 0 6px}.objective:first-of-type{border-top:0}.objective select{width:100%;margin-top:5px}.warning{color:var(--warn)}.good{color:var(--green)}.notice{border-left:3px solid var(--warn);padding:8px 12px;background:#302c2c;border-radius:4px;margin:8px 0}.notice p{margin:4px 0}.stack{display:grid;gap:8px}.stack button{width:100%}textarea{width:100%;resize:vertical;min-height:120px;font-family:ui-monospace,monospace;font-size:13px}a{color:var(--accent)}.line{border-top:1px solid var(--line);padding:9px 0}.pill{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:3px 8px;display:inline-block}#message:empty{display:none}#message{padding:12px;border:1px solid var(--line);border-radius:10px;margin-bottom:10px;overflow-wrap:anywhere}#message.error{border-color:var(--warn);color:var(--warn)}[hidden]{display:none!important}.nowrap{white-space:nowrap}footer{font-size:12px;color:var(--muted);margin:20px 0} @media(max-width:360px){main{padding:14px 10px 50px}.panel{padding:12px}.metric strong{font-size:22px}}
-</style></head><body><main><header><div class="eyebrow">Personal second-screen companion · v0.2</div><h1>GTA VI Ultimate</h1><p class="muted">PS5 Standard Edition · Professional</p></header><div id="message" role="status" aria-live="polite"></div><section id="welcome" class="panel hero"><div class="eyebrow">Development preview</div><h2>Start with a safe demo</h2><p>No game data or actual progress is loaded. Test the experience using entirely fictional objectives.</p><div class="stack"><button id="demo" class="primary">Explore the demo</button><button disabled>Start real playthrough — not available in preview</button><button disabled>Import real master — not available in preview</button></div><p><small>Your real Master Progress TXT remains authoritative and unchanged.</small></p></section><section id="app" hidden><div class="panel hero"><div class="row"><span class="eyebrow grow">Synthetic demo · stage 1</span><span class="pill">Isolated progress</span></div><h2>Completion companion</h2><div id="metrics" class="grid"></div><small>Demo counts are not actual GTA VI completion.</small></div><nav aria-label="Main sections"><button data-tab="journey" aria-current="true">Journey</button><button data-tab="completion">Completion</button><button data-tab="backup">Backups</button></nav><section id="journey"><div id="audit" class="panel"></div><div class="panel"><h2>Chronological journey</h2><div class="field"><label for="stage">Stage view</label><select id="stage"><option value="all">All released stages</option><option value="1">Stage 1 · Active demo</option><option value="2">Stage 2 · Not released</option></select></div><div class="field"><label for="filter">Category / priority</label><select id="filter"><option value="all">All categories</option><option value="missable">Don't Miss</option></select></div><div class="field"><label for="search">Search released objectives</label><input id="search" type="search" placeholder="Search demo objectives"></div><label class="row"><input type="checkbox" id="hide" checked> Hide completed and skipped</label><label class="row"><input type="checkbox" id="instructions" checked> Show instructions</label><div id="objectives"></div></div><div class="panel" id="pending"></div><div class="panel" id="map-panel"></div></section><section id="completion" hidden><div class="panel"><h2>Official game completion</h2><p>Not confirmed. This is not a real save.</p><h2>Illustrative requirement groups</h2><div id="groups"></div><p class="muted">Synthetic distinct units are deduplicated within each group. Unknown criteria remain unresolved.</p></div></section><section id="backup" hidden><div class="panel"><h2>Local progress & backups</h2><p id="saveinfo"></p><p class="muted">Browser storage is not a backup. Demo files must never be merged into 02_Master_Progress.txt.</p><div class="stack"><button id="export" class="primary">Download demo TXT backup</button><button id="showtext">Show / refresh copyable backup</button></div><textarea id="out" aria-label="Copyable backup" readonly hidden></textarea></div><div class="panel"><h2>Restore or merge a demo TXT</h2><label for="file">Choose a demo backup</label><input id="file" type="file" accept=".txt,text/plain" style="width:100%;margin:8px 0"><label for="incoming">Or paste the demo snapshot</label><textarea id="incoming" placeholder="Paste exported demo TXT here"></textarea><div class="stack"><button id="preview">Preview changes</button><button id="restore">Restore as a new demo save</button></div><div id="previewbox"></div></div><div class="panel"><h2>Change history</h2><div id="history"></div><button id="undo">Undo last status change</button></div><div class="panel"><h2>Archived demo saves</h2><div id="archives"></div><button id="reset">Reset demo (archive current)</button></div></section><footer>Prototype M2 · No connection to PS5 or ChatGPT project storage. All objectives are fictional; the external map reference test is separate.</footer></section></main><script>/* M1 synthetic-only engine. No game data. */
+</style></head><body><main><header><div class="eyebrow">Personal second-screen companion · v0.3</div><h1>GTA VI Ultimate</h1><p class="muted">PS5 Standard Edition · Professional</p></header><div class="panel"><h2>Stage package engine</h2><p class="muted">Import released-stage data without replacing the app. Your existing demo remains separate.</p><button id="pkg-open">Open stage package workspace</button></div><div id="message" role="status" aria-live="polite"></div><section id="welcome" class="panel hero"><div class="eyebrow">Development preview</div><h2>Start with a safe demo</h2><p>No game data or actual progress is loaded. Test the experience using entirely fictional objectives.</p><div class="stack"><button id="demo" class="primary">Explore the demo</button><button disabled>Start real playthrough — not available in preview</button><button disabled>Import real master — not available in preview</button></div><p><small>Your real Master Progress TXT remains authoritative and unchanged.</small></p></section><section id="app" hidden><div class="panel hero"><div class="row"><span class="eyebrow grow">Synthetic demo · stage 1</span><span class="pill">Isolated progress</span></div><h2>Completion companion</h2><div id="metrics" class="grid"></div><small>Demo counts are not actual GTA VI completion.</small></div><nav aria-label="Main sections"><button data-tab="journey" aria-current="true">Journey</button><button data-tab="completion">Completion</button><button data-tab="backup">Backups</button></nav><section id="journey"><div id="audit" class="panel"></div><div class="panel"><h2>Chronological journey</h2><div class="field"><label for="stage">Stage view</label><select id="stage"><option value="all">All released stages</option><option value="1">Stage 1 · Active demo</option><option value="2">Stage 2 · Not released</option></select></div><div class="field"><label for="filter">Category / priority</label><select id="filter"><option value="all">All categories</option><option value="missable">Don't Miss</option></select></div><div class="field"><label for="search">Search released objectives</label><input id="search" type="search" placeholder="Search demo objectives"></div><label class="row"><input type="checkbox" id="hide" checked> Hide completed and skipped</label><label class="row"><input type="checkbox" id="instructions" checked> Show instructions</label><div id="objectives"></div></div><div class="panel" id="pending"></div><div class="panel" id="map-panel"></div></section><section id="completion" hidden><div class="panel"><h2>Official game completion</h2><p>Not confirmed. This is not a real save.</p><h2>Illustrative requirement groups</h2><div id="groups"></div><p class="muted">Synthetic distinct units are deduplicated within each group. Unknown criteria remain unresolved.</p></div></section><section id="backup" hidden><div class="panel"><h2>Local progress & backups</h2><p id="saveinfo"></p><p class="muted">Browser storage is not a backup. Demo files must never be merged into 02_Master_Progress.txt.</p><div class="stack"><button id="export" class="primary">Download demo TXT backup</button><button id="showtext">Show / refresh copyable backup</button></div><textarea id="out" aria-label="Copyable backup" readonly hidden></textarea></div><div class="panel"><h2>Restore or merge a demo TXT</h2><label for="file">Choose a demo backup</label><input id="file" type="file" accept=".txt,text/plain" style="width:100%;margin:8px 0"><label for="incoming">Or paste the demo snapshot</label><textarea id="incoming" placeholder="Paste exported demo TXT here"></textarea><div class="stack"><button id="preview">Preview changes</button><button id="restore">Restore as a new demo save</button></div><div id="previewbox"></div></div><div class="panel"><h2>Change history</h2><div id="history"></div><button id="undo">Undo last status change</button></div><div class="panel"><h2>Archived demo saves</h2><div id="archives"></div><button id="reset">Reset demo (archive current)</button></div></section><footer>Prototype M3 · No connection to PS5 or ChatGPT project storage. Legacy demo objectives are fictional; the separate package workspace requires explicit import.</footer></section><section id="package-lab" hidden class="panel"><div class="eyebrow">M3 · package engine preview</div><h2>Released-stage workspace</h2><label for="pkg-mode">Workspace</label><select id="pkg-mode"><option value="demo">Fictional package tests</option><option value="stage">Private real playthrough (preview)</option></select><p id="pkg-context"></p><p id="pkg-message" role="status" aria-live="polite"></p><button id="pkg-demo-load">Load fictional Stage 1 package</button><div id="pkg-real-setup" hidden><p>For a new playthrough only, enter the confirmed context. Existing-save/master import is not implemented here.</p><label for="pkg-play">Playthrough ID</label><input id="pkg-play" placeholder="01"><label for="pkg-save">Save ID</label><input id="pkg-save" placeholder="SAVE-001"><label for="pkg-base">Base Master revision</label><input id="pkg-base" placeholder="001"></div><h3>Import released package</h3><label for="pkg-file">Select JSON package</label><input id="pkg-file" type="file" accept=".json,application/json" style="width:100%"><label for="pkg-input">Or paste released JSON</label><textarea id="pkg-input"></textarea><button id="pkg-preview">Validate and preview package</button><div id="pkg-review"></div><section id="pkg-active" hidden><div id="pkg-summary" class="panel"></div><div id="pkg-audit" class="panel"></div><div id="pkg-groups" class="panel"></div><div id="pkg-official-fields" hidden><label for="pkg-percentage">Observed in-game percentage</label><input id="pkg-percentage" type="number" min="0" max="100" step="any"><label for="pkg-source">Confirmation source / context</label><input id="pkg-source"><button id="pkg-official-set">Record reported percentage</button></div><div id="pkg-objectives"></div><h3>Progress reconciliation</h3><p class="muted">Status snapshot for review, not a complete backup of catalog, history or save metadata. Keep original packages and authoritative master separately.</p><button id="pkg-export">Show package TXT snapshot</button><button id="pkg-download">Download package TXT snapshot</button><textarea id="pkg-output" readonly hidden aria-label="Package snapshot"></textarea><label for="pkg-backup">Paste matching package snapshot</label><textarea id="pkg-backup"></textarea><button id="pkg-backup-preview">Preview snapshot statuses</button><div id="pkg-backup-review"></div></section></section></main><script>/* M1 synthetic-only engine. No game data. */
 (function(root){
 'use strict';
 const statuses=['Not started','Completed','Waiting','Skipped','Missed'];
@@ -68,4 +68,319 @@ $('export').onclick=()=>{const url=URL.createObjectURL(new Blob([E.serialize(s)]
 $('preview').onclick=()=>{try{p=E.preview(s,E.parse($('incoming').value));const box=$('previewbox');box.replaceChildren(el('h3','Review each proposed change'));if(!p.changes.length){box.append(el('p','No status differences. No changes committed.'));return}for(const c of p.changes){const l=el('label',undefined,'row line'),ck=el('input');ck.type='checkbox';ck.dataset.id=c.id;l.append(ck,el('span',c.id+' · '+(c.from??'unmatched')+' → '+c.to+(c.unknown?' (preserve as unresolved)':'')));box.append(l)}const b=el('button','Apply selected changes','primary');b.onclick=()=>{try{const accepted=[...box.querySelectorAll('input:checked')].map(x=>x.dataset.id);if(!accepted.length){message('Select changes explicitly before applying.',true);return}if(persist(E.merge(s,p,accepted),[...archives,s])){p=null;box.replaceChildren();message('Selected changes saved; previous demo snapshot archived.');render()}}catch(e){message(e.message,true)}};box.append(b)}catch(e){p=null;$('previewbox').replaceChildren();message(e.message,true)}};
 $('restore').onclick=()=>{try{const v=E.parse($('incoming').value);if(!confirm('Restore this full demo snapshot as a new save branch? Current progress is archived.'))return;if(persist(E.restore(v),[...archives,s])){p=null;$('previewbox').replaceChildren();message('Restored as a new demo save.');render()}}catch(e){message(e.message,true)}};$('reset').onclick=()=>{if(confirm('Archive and reset synthetic demo?')){const n=E.restore(E.fresh());if(persist(n,[...archives,s])){message('Demo reset; previous save archived.');render()}}};$('undo').onclick=()=>{const h=s.history.at(-1);if(h&&E.objectives.some(o=>o.id===h.id)&&confirm('Undo last recorded status change?')){if(persist(E.setStatus(s,h.id,h.from,'Undo: '+h.reason))){message('Undo recorded.');render()}}};
 try{const raw=localStorage.getItem(KEY);if(raw){const v=JSON.parse(raw);E.valid(v.state);if(!Array.isArray(v.archives))throw Error('Invalid archives');v.archives.forEach(E.valid);s=v.state;archives=v.archives;openDemo()}}catch(e){message('Stored data could not be loaded. Existing storage has not been overwritten. Use a valid demo backup or clear browser data deliberately. '+e.message,true);$('demo').disabled=true}
+</script><script>/* v0.3 released-stage engine, independent from legacy demo. */
+(function(root){'use strict';
+const statuses=['Not started','Completed','Waiting','Skipped','Missed'];
+const categories=['Main Mission',"Don't Miss",'Side Mission','Activities','Ahol Street Art','Car services & transit','Collectible Cards','Exploration','Food & Drink','Illegal Operations',"Kenton's Treasures",'Locations','Packages & containers','Points of Interest','Racing','Random events','Robberies','Secrets','Sports','Stunts','Style','Vehicle Discovery','Vehicles','WAiNK Locations','Weapons','Yellow boxes'];
+const clone=x=>JSON.parse(JSON.stringify(x));const fail=m=>{throw Error(m)};const check=(x,m)=>{if(!x)fail(m)};const token=x=>typeof x==='string'&&/^[A-Za-z0-9][A-Za-z0-9-]{0,79}$/.test(x)&&!['constructor','prototype'].includes(x);const str=x=>typeof x==='string'&&x.trim().length>0&&x.length<=12000;const int=x=>Number.isSafeInteger(x)&&x>0;const arr=x=>Array.isArray(x)&&x.length<=5000;const unique=a=>new Set(a).size===a.length;const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);const stamp=()=>new Date().toISOString();const fields=(o,keys)=>{check(o&&typeof o==='object'&&!Array.isArray(o)&&Object.keys(o).every(k=>keys.includes(k)),'Unexpected field in package');};
+function validate(p){fields(p,['schemaVersion','packageKind','packageId','catalogRevision','previousRevision','createdAt','compatibleEdition','gameVersion','releasedStageIds','records']);check(p.schemaVersion===1&&['demo','stage'].includes(p.packageKind)&&token(p.packageId)&&int(p.catalogRevision)&&Number.isSafeInteger(p.previousRevision)&&p.previousRevision===p.catalogRevision-1&&str(p.createdAt)&&!isNaN(Date.parse(p.createdAt))&&p.compatibleEdition==='PS5 Standard Edition'&&str(p.gameVersion),'Unsupported package metadata');
+const r=p.records;fields(r,['stages','objectives','groups','sources','coverage']);for(const k of ['stages','objectives','groups','sources','coverage'])check(arr(r[k]),'Invalid '+k);check(r.stages.length&&r.objectives.length,'Empty release');
+for(const s of r.stages){fields(s,['stageId','chapterId','neutralHeading','stageOrder']);check(token(s.stageId)&&token(s.chapterId)&&str(s.neutralHeading)&&int(s.stageOrder),'Invalid stage');}const stages=r.stages.map(x=>x.stageId);check(unique(stages)&&arr(p.releasedStageIds)&&unique(p.releasedStageIds)&&stages.length===p.releasedStageIds.length&&stages.every(x=>p.releasedStageIds.includes(x)),'Release scope mismatch');check(unique(r.stages.map(x=>x.stageOrder)),'Duplicate stage order');
+for(const s of r.sources){fields(s,['sourceId','url','claimSummary','accessDate','corroborationGroup']);check(token(s.sourceId)&&str(s.claimSummary)&&str(s.accessDate)&&!isNaN(Date.parse(s.accessDate))&&token(s.corroborationGroup),'Invalid evidence');check(p.packageKind==='demo'?s.url===null:typeof s.url==='string'&&/^https:\/\/[^\s]+$/.test(s.url),'Evidence URL must be HTTPS (or null for demo)');}const sources=r.sources.map(x=>x.sourceId);check(unique(sources),'Duplicate sources');const evidence=(a,required=false)=>arr(a)&&unique(a)&&a.every(x=>sources.includes(x))&&(!required||a.length>0);
+const objIds=r.objectives.map(x=>x.objectiveId);check(unique(objIds),'Duplicate objective IDs');const prefix=p.packageKind==='demo'?/^PKDEMO-[A-Z0-9-]+$/:/^OBJ-[A-Z0-9-]+$/;
+for(const o of r.objectives){fields(o,['objectiveId','identityKey','chapterId','stageId','routeOrder','primaryCategory','safeName','instructions','dontMiss','meaningful','officialEligibility','prerequisiteRefs','deadlineRefs','recoverability','sourceRefs','evidenceState','recheck','locationRefs']);check(token(o.objectiveId)&&prefix.test(o.objectiveId)&&token(o.identityKey)&&r.stages.some(s=>s.stageId===o.stageId&&s.chapterId===o.chapterId)&&int(o.routeOrder)&&categories.includes(o.primaryCategory)&&str(o.safeName)&&str(o.instructions)&&typeof o.dontMiss==='boolean'&&typeof o.meaningful==='boolean'&&['verified','unresolved','not required'].includes(o.officialEligibility)&&['verified recoverable','verified irreversible','uncertain','not applicable'].includes(o.recoverability)&&['verified','conditional','unresolved'].includes(o.evidenceState)&&evidence(o.sourceRefs,o.evidenceState==='verified'||o.officialEligibility==='verified')&&(o.recheck===null||str(o.recheck)),'Invalid objective '+o.objectiveId);check(arr(o.prerequisiteRefs)&&unique(o.prerequisiteRefs)&&o.prerequisiteRefs.every(x=>objIds.includes(x)&&x!==o.objectiveId),'Unknown/self prerequisite');check(arr(o.deadlineRefs)&&o.deadlineRefs.length<=20,'Invalid deadlines');for(const d of o.deadlineRefs){fields(d,['gateId','lossType','verificationState','sourceRefs','precautionText']);check(token(d.gateId)&&objIds.includes(d.gateId)&&d.gateId!==o.objectiveId&&['irreversible','chapter-exclusive','temporary','uncertain'].includes(d.lossType)&&['verified','conditional','unresolved'].includes(d.verificationState)&&evidence(d.sourceRefs,d.verificationState==='verified')&&str(d.precautionText),'Invalid deadline');}check(arr(o.locationRefs)&&o.locationRefs.length<=20,'Invalid map references');for(const l of o.locationRefs){fields(l,['provider','upstreamId','upstreamRevision','link','screenshotRef']);check(l.provider==='Open GTA 6 Map'&&token(l.upstreamId)&&str(l.upstreamRevision),'Invalid map ID');const u=new URL(l.link);check(u.origin==='https://gta6.fbritoferreira.com'&&u.pathname==='/'&&u.searchParams.get('id')===l.upstreamId&&u.searchParams.get('edition')==='standard'&&!u.hash&&[...u.searchParams.keys()].every(k=>['id','edition','lang','kinds'].includes(k)),'Unsafe map link');if(l.screenshotRef!==null){const v=new URL(l.screenshotRef);check(v.origin===u.origin&&v.pathname==='/screenshots/gta6-'+l.upstreamId+'.webp'&&!v.search&&!v.hash,'Unsafe screenshot');}}}
+check(unique(r.objectives.map(x=>x.identityKey))&&unique(r.objectives.map(x=>x.stageId+':'+x.routeOrder)),'Duplicate identity or route order');const by=new Map(r.objectives.map(x=>[x.objectiveId,x]));const visiting=new Set(),visited=new Set();function visit(id){check(!visiting.has(id),'Cyclic prerequisites');if(visited.has(id))return;visiting.add(id);for(const q of by.get(id).prerequisiteRefs)visit(q);visiting.delete(id);visited.add(id);}objIds.forEach(visit);const order=o=>r.stages.find(s=>s.stageId===o.stageId).stageOrder;for(const o of r.objectives){for(const id of o.prerequisiteRefs){const a=by.get(id);check(order(a)<order(o)||a.stageId===o.stageId&&a.routeOrder<o.routeOrder,'Prerequisite contradicts route order');}for(const d of o.deadlineRefs){const a=by.get(d.gateId);check(order(a)>order(o)||a.stageId===o.stageId&&a.routeOrder>o.routeOrder,'Deadline gate precedes opportunity');}}
+check(unique(r.groups.map(g=>g.groupId)),'Duplicate group');for(const g of r.groups){fields(g,['groupId','safeName','threshold','countingUnit','verificationState','sourceRefs','qualifications']);check(token(g.groupId)&&str(g.safeName)&&(g.threshold===null||int(g.threshold))&&str(g.countingUnit)&&['verified','unresolved'].includes(g.verificationState)&&evidence(g.sourceRefs,g.verificationState==='verified')&&arr(g.qualifications),'Invalid requirement group');const qs=new Set(),units=new Map();for(const q of g.qualifications){fields(q,['objectiveId','creditKey','creditUnits','eligibilityState','sourceRefs']);check(objIds.includes(q.objectiveId)&&token(q.creditKey)&&int(q.creditUnits)&&['verified','unresolved'].includes(q.eligibilityState)&&evidence(q.sourceRefs,q.eligibilityState==='verified')&&!qs.has(q.objectiveId+':'+q.creditKey),'Invalid qualification');qs.add(q.objectiveId+':'+q.creditKey);if(q.eligibilityState==='verified'){check(by.get(q.objectiveId).officialEligibility==='verified','Unverified objective cannot award credit');check(!units.has(q.creditKey)||units.get(q.creditKey)===q.creditUnits,'Conflicting credit amounts for same unit');units.set(q.creditKey,q.creditUnits);}}}
+for(const c of r.coverage){fields(c,['scope','result','reason']);check(str(c.scope)&&['verified included','safely deferred','excluded with reason','unresolved'].includes(c.result)&&str(c.reason),'Invalid coverage');}return clone(p);}
+function fresh(p,playthrough,save,baseMasterRevision){p=validate(p);check(p.previousRevision===0,'First release must be revision 1');check(token(playthrough)&&token(save)&&typeof baseMasterRevision==='string'&&/^\d{3,}$/.test(baseMasterRevision),'Invalid save context');check(p.packageKind==='demo'?playthrough.startsWith('PKDEMO-')&&save.startsWith('PKDEMO-'):!playthrough.startsWith('PKDEMO-')&&!save.startsWith('PKDEMO-'),'Demo/real isolation');return {schema:1,kind:p.packageKind,playthrough,save,baseMasterRevision,revision:0,package:p,status:Object.fromEntries(p.records.objectives.map(o=>[o.objectiveId,'Not started'])),unknown:{},history:[],official:null};}
+function upgrade(s,p){p=validate(p);check(p.packageKind===s.kind&&p.previousRevision===s.package.catalogRevision,'Wrong package kind or base revision');const next=new Map(p.records.objectives.map(o=>[o.objectiveId,o]));for(const o of s.package.records.objectives){const n=next.get(o.objectiveId);check(n&&n.identityKey===o.identityKey&&n.chapterId===o.chapterId,'Missing or reassigned stable ID '+o.objectiveId);}check(s.package.releasedStageIds.every(id=>p.releasedStageIds.includes(id)),'Previously released stage removed');const n=clone(s);n.package=p;n.revision++;for(const o of p.records.objectives)if(!own(n.status,o.objectiveId)){n.status[o.objectiveId]='Not started';if(own(n.unknown,o.objectiveId)){n.history.push({at:stamp(),action:'unmatched ID recognized; review prior status',id:o.objectiveId,detail:n.unknown[o.objectiveId]});delete n.unknown[o.objectiveId];}/* Never auto-promote. Prior status retained in history for review. */}n.history.push({at:stamp(),action:'catalog update',detail:'Revision '+p.catalogRevision});return n;}
+function report(s){const r=s.package.records,done=id=>s.status[id]==='Completed';const count=a=>({done:a.filter(o=>done(o.objectiveId)).length,total:a.length});return {all:count(r.objectives),meaningful:count(r.objectives.filter(o=>o.meaningful)),exclusive:count(r.objectives.filter(o=>o.dontMiss)),official:s.official,groups:r.groups.map(g=>{const raw=g.verificationState==='verified'?[...new Map(g.qualifications.filter(q=>q.eligibilityState==='verified'&&done(q.objectiveId)).map(q=>[q.creditKey,q.creditUnits])).values()].reduce((a,b)=>a+b,0):0;return {id:g.groupId,name:g.safeName,raw,unit:g.countingUnit,threshold:g.threshold,fulfilled:g.verificationState==='verified'&&g.threshold!==null?raw>=g.threshold:null};})};}
+function audit(s,gateId){const a=s.package.records.objectives;const open=o=>s.status[o.objectiveId]!=='Completed';const gate=a.find(o=>o.objectiveId===gateId);return {locked:a.filter(o=>o.prerequisiteRefs.some(id=>s.status[id]!=='Completed')),waiting:a.filter(o=>s.status[o.objectiveId]==='Waiting'),recoverable:a.filter(o=>open(o)&&o.recoverability==='verified recoverable'),mandatory:gate?gate.prerequisiteRefs.filter(id=>s.status[id]!=='Completed'):[],risks:a.flatMap(o=>open(o)?o.deadlineRefs.filter(d=>!gateId||d.gateId===gateId).map(d=>({objective:o,deadline:d})):[]),uncertain:s.package.records.coverage.filter(c=>c.result==='unresolved')};}
+function setStatus(s,id,to,reason,ack=false){check(own(s.status,id)&&statuses.includes(to)&&str(reason),'Invalid change');if(to==='Missed')check(ack,'Irreversible loss requires confirmation');const o=s.package.records.objectives.find(x=>x.objectiveId===id);if(to==='Completed'){const a=audit(s,id);check(!a.mandatory.length,'Prerequisites outstanding');check(!a.risks.length||ack,'Review deadline risks before confirming gate');}const n=clone(s);if(n.status[id]!==to){n.history.push({at:stamp(),action:'status',id,from:n.status[id],to,reason,riskAcknowledged:ack});n.status[id]=to;n.revision++;}return n;}
+function setOfficial(s,value,source){check(s.kind==='stage'&&typeof value==='number'&&Number.isFinite(value)&&value>=0&&value<=100&&str(source),'Invalid official percentage');const n=clone(s);n.official={value,source,at:stamp(),save:s.save};n.revision++;n.history.push({at:stamp(),action:'official observation',detail:String(value)});return n;}
+function exportText(s){return ['GTA VI — RELEASED PACKAGE SNAPSHOT','Format version: 1.1-stage-preview','Kind: '+s.kind,'Playthrough: '+s.playthrough,'Save: '+s.save,'Base master revision: '+s.baseMasterRevision,'Catalog revision: '+s.package.catalogRevision,'Progress revision: '+s.revision,'Exported: '+stamp(),'','[COMPLETION TRACKING]','Official observation: '+JSON.stringify(s.official),'Verified group counts: '+JSON.stringify(report(s).groups.map(g=>({id:g.id,raw:g.raw,threshold:g.threshold,fulfilled:g.fulfilled}))),'','[OBJECTIVES]','ID | Category | Status | Revealed name (JSON string)',...s.package.records.objectives.map(o=>[o.objectiveId,o.primaryCategory,s.status[o.objectiveId],JSON.stringify(o.safeName)].join(' | ')),'','[UNMATCHED IDS]',...Object.entries(s.unknown).map(([id,v])=>id+' | '+v),'','[HISTORY]',...s.history.map(h=>JSON.stringify(h)),'','[NOTES]','Released-stage snapshot for review, not a replacement master. '+(s.kind==='demo'?'SYNTHETIC — NEVER MERGE INTO REAL MASTER.':''),'END OF SNAPSHOT'].join('\n');}
+function previewText(s,text){check(typeof text==='string'&&text.length<=2000000,'Invalid backup size');const l=text.replace(/\r\n/g,'\n').trim().split('\n');check(l[0]==='GTA VI — RELEASED PACKAGE SNAPSHOT'&&l[1]==='Format version: 1.1-stage-preview'&&l.at(-1)==='END OF SNAPSHOT','Unsupported snapshot; legacy demo and master TXT are not accepted here');const field=k=>{const a=l.filter(x=>x.startsWith(k+': '));check(a.length===1,'Missing/duplicate '+k);return a[0].slice(k.length+2);};check(field('Kind')===s.kind&&field('Playthrough')===s.playthrough&&field('Save')===s.save&&field('Base master revision')===s.baseMasterRevision&&field('Catalog revision')===String(s.package.catalogRevision),'Snapshot context mismatch');const block=(a,b)=>{check(l.filter(x=>x===a).length===1&&l.filter(x=>x===b).length===1&&l.indexOf(b)>l.indexOf(a),'Invalid snapshot sections');return l.slice(l.indexOf(a)+1,l.indexOf(b)).filter(Boolean);};const rows=block('[OBJECTIVES]','[UNMATCHED IDS]');check(rows.shift()==='ID | Category | Status | Revealed name (JSON string)','Invalid objective header');const seen=new Set(),changes=[];const add=(id,to)=>{check(token(id)&&(s.kind==='demo'?/^PKDEMO-/:/^OBJ-/).test(id)&&statuses.includes(to)&&!seen.has(id),'Invalid or duplicate snapshot record');seen.add(id);const from=s.status[id]??s.unknown[id]??null;if(from!==to)changes.push({id,from,to,unknown:!own(s.status,id)});};for(const row of rows){const m=row.match(/^([^|]+) \| ([^|]+) \| ([^|]+) \| (.*)$/);check(m&&typeof JSON.parse(m[4])==='string','Malformed objective');add(m[1],m[3]);}for(const row of block('[UNMATCHED IDS]','[HISTORY]')){const a=row.split(' | ');check(a.length===2,'Malformed unmatched row');add(...a);}return {revision:s.revision,changes};}
+function applyPreview(s,p,ids){check(p.revision===s.revision,'State changed; preview again');const n=clone(s);for(const c of p.changes){if(!ids.includes(c.id))continue;if(c.unknown)n.unknown[c.id]=c.to;else n.status[c.id]=c.to;n.history.push({at:stamp(),action:'explicit snapshot reconciliation',id:c.id,from:c.from,to:c.to});n.revision++;}return n;}
+const api={validate,fresh,upgrade,report,audit,setStatus,setOfficial,exportText,previewText,applyPreview,statuses};if(typeof module!=='undefined')module.exports=api;else root.StageEngine=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+</script><script>window.PACKAGE_FIXTURE={
+  "schemaVersion": 1,
+  "packageKind": "demo",
+  "packageId": "PKDEMO-RELEASE-1",
+  "catalogRevision": 1,
+  "previousRevision": 0,
+  "createdAt": "2026-12-24T00:00:00Z",
+  "compatibleEdition": "PS5 Standard Edition",
+  "gameVersion": "Synthetic fixture only",
+  "releasedStageIds": [
+    "PKDEMO-STAGE-1"
+  ],
+  "records": {
+    "stages": [
+      {
+        "stageId": "PKDEMO-STAGE-1",
+        "chapterId": "PKDEMO-CHAPTER",
+        "neutralHeading": "Stage 1",
+        "stageOrder": 1
+      }
+    ],
+    "objectives": [
+      {
+        "objectiveId": "PKDEMO-001",
+        "identityKey": "FIXTURE-001",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 1,
+        "primaryCategory": "Main Mission",
+        "safeName": "Sample prerequisite",
+        "instructions": "Fictional test objective. Sample prerequisite.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "not required",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [],
+        "recoverability": "not applicable",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-002",
+        "identityKey": "FIXTURE-002",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 2,
+        "primaryCategory": "Activities",
+        "safeName": "Temporary invitation",
+        "instructions": "Fictional test objective. Temporary invitation.",
+        "dontMiss": true,
+        "meaningful": true,
+        "officialEligibility": "not required",
+        "prerequisiteRefs": [
+          "PKDEMO-001"
+        ],
+        "deadlineRefs": [
+          {
+            "gateId": "PKDEMO-007",
+            "lossType": "irreversible",
+            "verificationState": "verified",
+            "sourceRefs": [
+              "FIXTURE-1"
+            ],
+            "precautionText": "Resolve invitation before the fictional gate."
+          }
+        ],
+        "recoverability": "verified irreversible",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-003",
+        "identityKey": "FIXTURE-003",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 3,
+        "primaryCategory": "Random events",
+        "safeName": "Conditional encounter",
+        "instructions": "Fictional test objective. Conditional encounter.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "not required",
+        "prerequisiteRefs": [
+          "PKDEMO-001"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "uncertain",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": "Recheck after the sample prerequisite.",
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-004",
+        "identityKey": "FIXTURE-004",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 4,
+        "primaryCategory": "Exploration",
+        "safeName": "Sample discovery",
+        "instructions": "Fictional test objective. Sample discovery.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-005",
+        "identityKey": "FIXTURE-005",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 5,
+        "primaryCategory": "Locations",
+        "safeName": "Second reference to same discovery",
+        "instructions": "Fictional test objective. Second reference to same discovery.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-006",
+        "identityKey": "FIXTURE-006",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 6,
+        "primaryCategory": "Activities",
+        "safeName": "Another sample discovery",
+        "instructions": "Fictional test objective. Another sample discovery.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-007",
+        "identityKey": "FIXTURE-007",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 7,
+        "primaryCategory": "Main Mission",
+        "safeName": "Sample progression gate",
+        "instructions": "Fictional test objective. Sample progression gate.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "not required",
+        "prerequisiteRefs": [
+          "PKDEMO-001"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "not applicable",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      }
+    ],
+    "groups": [
+      {
+        "groupId": "PKGROUP-1",
+        "safeName": "Synthetic requirement 1",
+        "threshold": 2,
+        "countingUnit": "distinct units",
+        "verificationState": "verified",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "qualifications": [
+          {
+            "objectiveId": "PKDEMO-004",
+            "creditKey": "A",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "FIXTURE-1"
+            ]
+          },
+          {
+            "objectiveId": "PKDEMO-005",
+            "creditKey": "A",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "FIXTURE-1"
+            ]
+          },
+          {
+            "objectiveId": "PKDEMO-006",
+            "creditKey": "B",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "FIXTURE-1"
+            ]
+          }
+        ]
+      },
+      {
+        "groupId": "PKGROUP-2",
+        "safeName": "Synthetic requirement 2",
+        "threshold": 1,
+        "countingUnit": "distinct units",
+        "verificationState": "verified",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "qualifications": [
+          {
+            "objectiveId": "PKDEMO-006",
+            "creditKey": "C",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "FIXTURE-1"
+            ]
+          }
+        ]
+      },
+      {
+        "groupId": "PKGROUP-3",
+        "safeName": "Synthetic requirement 3",
+        "threshold": null,
+        "countingUnit": "distinct units",
+        "verificationState": "unresolved",
+        "sourceRefs": [],
+        "qualifications": []
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "FIXTURE-1",
+        "url": null,
+        "claimSummary": "Synthetic test rules only, no game evidence.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "FIXTURE"
+      }
+    ],
+    "coverage": [
+      {
+        "scope": "Synthetic unknown group",
+        "result": "unresolved",
+        "reason": "No verified threshold in this fixture."
+      }
+    ]
+  }
+}
+;</script><script>(function(){'use strict';const E=StageEngine,$=id=>document.getElementById(id);let kind='demo',state=null,proposal=null,backupProposal=null,blocked=false;const key=()=> 'gta-vi-m3-package-'+kind+'-v1';const node=(tag,text,cls)=>{const a=document.createElement(tag);if(text!==undefined)a.textContent=text;if(cls)a.className=cls;return a};const msg=(t,bad=false)=>{$('pkg-message').textContent=t;$('pkg-message').className=bad?'error':'muted'};const guarded=fn=>()=>{try{fn()}catch(e){msg(e.message,true)}};
+function save(n){if(blocked)throw Error('Storage could not be read; refusing to overwrite.');localStorage.setItem(key(),JSON.stringify(n));state=n;proposal=null;backupProposal=null;$('pkg-review').replaceChildren();$('pkg-backup-review').replaceChildren();render();msg('Package workspace saved locally.');}
+function load(){state=null;proposal=null;backupProposal=null;blocked=false;$('pkg-review').replaceChildren();$('pkg-backup-review').replaceChildren();$('pkg-input').value='';$('pkg-backup').value='';$('pkg-output').value='';$('pkg-output').hidden=true;try{const raw=localStorage.getItem(key());if(raw){const n=JSON.parse(raw);E.validate(n.package);if(n.kind!==kind||n.package.packageKind!==kind||!n.status||!Array.isArray(n.history)||!Number.isSafeInteger(n.revision)||n.revision<0||!n.unknown||Object.keys(n.status).length!==n.package.records.objectives.length||n.package.records.objectives.some(o=>!E.statuses.includes(n.status[o.objectiveId])))throw Error('Stored workspace is invalid.');state=n;}msg('');}catch(e){blocked=true;msg('Storage unreadable; no changes committed. '+e.message,true)}render();}
+function render(){const a=$('pkg-active');a.hidden=!state;$('pkg-real-setup').hidden=kind!=='stage'||!!state;$('pkg-demo-load').hidden=kind!=='demo'||!!state;$('pkg-context').textContent=kind==='demo'?'Isolated fictional package lab — never merge into Master Progress.':'Private real workspace preview — use only a researched, explicitly released stage package. No game data is bundled.';if(!state)return;const r=E.report(state),au=E.audit(state);$('pkg-summary').replaceChildren(node('h3','Catalog revision '+state.package.catalogRevision),node('p',state.playthrough+' · '+state.save+' · progress revision '+state.revision),node('p','Released guide: '+r.all.done+' / '+r.all.total+' · Meaningful: '+r.meaningful.done+' / '+r.meaningful.total+' · Exclusive: '+r.exclusive.done+' / '+r.exclusive.total),node('p','Official game %: '+(r.official===null?'Not confirmed':r.official.value+'% (user reported)')),node('p',Object.keys(state.unknown).length+' unmatched records · '+au.recoverable.length+' recoverable outstanding'));$('pkg-official-fields').hidden=kind!=='stage';const audit=$('pkg-audit');audit.replaceChildren(node('h3','Transition review'));for(const x of au.risks)audit.append(node('p',x.objective.safeName+' — '+x.deadline.precautionText+' ['+x.deadline.verificationState+']','warning'));if(!au.risks.length)audit.append(node('p','No recorded unresolved deadline risks. This is not a guarantee of safe progression.','muted'));for(const c of au.uncertain)audit.append(node('p','Unresolved coverage: '+c.scope+' — '+c.reason,'warning'));for(const o of au.waiting)audit.append(node('p','Waiting: '+o.safeName+' — '+(o.recheck||'Recheck condition unresolved.')));const groups=$('pkg-groups');groups.replaceChildren(node('h3','Requirement groups'));for(const g of r.groups)groups.append(node('p',g.name+': '+(g.fulfilled===null?'Unresolved; '+g.raw+' verified '+g.unit:Math.min(g.raw,g.threshold)+' / '+g.threshold+' · '+g.raw+' raw '+g.unit)));const list=$('pkg-objectives');list.replaceChildren();const stages=[...state.package.records.stages].sort((a,b)=>a.stageOrder-b.stageOrder);for(const stage of stages){list.append(node('h3',stage.neutralHeading));for(const o of state.package.records.objectives.filter(x=>x.stageId===stage.stageId).sort((a,b)=>a.routeOrder-b.routeOrder)){const article=node('article',undefined,'objective');article.append(node('small',o.objectiveId+' · '+o.primaryCategory),node('h3',o.safeName),node('p',o.instructions));if(o.dontMiss)article.append(node('p',"Don't Miss",'warning'));if(au.locked.some(x=>x.objectiveId===o.objectiveId))article.append(node('p','Prerequisites outstanding','warning'));if(o.evidenceState!=='verified')article.append(node('p','Evidence: '+o.evidenceState,'warning'));if(o.sourceRefs.length){const e=node('details');e.append(node('summary','Evidence and sources'));for(const id of o.sourceRefs){const source=state.package.records.sources.find(x=>x.sourceId===id);e.append(node('p',source.claimSummary+' · checked '+source.accessDate));if(source.url){const a=node('a','Open external source (may contain spoilers)');a.href=source.url;a.target='_blank';a.rel='noopener noreferrer';e.append(a)}}article.append(e);}if(o.locationRefs.length){const d=node('details');d.append(node('summary','External map links — may expose spoilers'));for(const l of o.locationRefs){for(const [title,url] of [['Open map location',l.link],['Reference screenshot',l.screenshotRef]])if(url){const a=node('a',title);a.href=url;a.target='_blank';a.rel='noopener noreferrer';d.append(a,node('br'));}}article.append(d,node('small','Open GTA 6 Map · fbritoferreira · CC BY 4.0'));}const sel=node('select');sel.setAttribute('aria-label','Package status '+o.objectiveId);for(const v of E.statuses){const opt=node('option',v);opt.value=v;sel.append(opt)}sel.value=state.status[o.objectiveId];sel.onchange=()=>{try{let ack=false;if(sel.value==='Missed')ack=confirm('Confirm irreversible loss?');else if(sel.value==='Completed'&&E.audit(state,o.objectiveId).risks.length)ack=confirm('Unresolved deadline risks remain. Confirm the gate was actually completed despite these risks?');let reason='Explicit status action';if(['Completed','Missed'].includes(state.status[o.objectiveId])){reason=prompt('Reason for correction','Correction');if(!reason){render();return}}save(E.setStatus(state,o.objectiveId,sel.value,reason,ack));}catch(e){render();msg(e.message,true)}};article.append(sel);list.append(article);}}}
+$('pkg-mode').onchange=()=>{kind=$('pkg-mode').value;load()};$('pkg-open').onclick=()=>{$('package-lab').hidden=!$('package-lab').hidden;if(!$('package-lab').hidden){load();$('package-lab').scrollIntoView({block:'start'});}};$('pkg-demo-load').onclick=()=>{$('pkg-input').value=JSON.stringify(window.PACKAGE_FIXTURE,null,2);$('pkg-preview').click()};$('pkg-file').onchange=async()=>{try{const f=$('pkg-file').files[0];if(f){if(f.size>2000000)throw Error('Package too large');$('pkg-input').value=await f.text();proposal=null;$('pkg-review').replaceChildren();}}catch(e){msg(e.message,true)}};$('pkg-input').oninput=()=>{proposal=null;$('pkg-review').replaceChildren()};
+$('pkg-preview').onclick=guarded(()=>{proposal=null;$('pkg-review').replaceChildren();if(blocked)throw Error('Workspace storage is blocked.');const text=$('pkg-input').value;if(text.length>2000000)throw Error('Package too large');const p=E.validate(JSON.parse(text));if(p.packageKind!==kind)throw Error('Select matching workspace; demo and real packages cannot mix.');proposal=state?E.upgrade(state,p):E.fresh(p,kind==='demo'?'PKDEMO-PLAY':$('pkg-play').value.trim(),kind==='demo'?'PKDEMO-SAVE':$('pkg-save').value.trim(),kind==='demo'?'000':$('pkg-base').value.trim());const review=$('pkg-review');review.append(node('p','Preview only: revision '+p.catalogRevision+' · '+p.records.objectives.length+' released objectives · '+p.records.stages.length+' released stages.'),node('p','Existing statuses stay unchanged. New records start Not started; use reconciliation for known prior progress.'));const b=node('button','Accept released package','primary');b.onclick=guarded(()=>{if(!proposal)throw Error('Preview again');if(kind==='stage'&&!confirm('Confirm this is a researched stage you deliberately want to release into your private workspace. This does not confirm gameplay completion.'))return;save(proposal);$('pkg-input').value='';});review.append(b);msg('Package validated structurally. Evidence accuracy is not automatically verified.');});
+$('pkg-official-set').onclick=guarded(()=>{const v=$('pkg-percentage').value;if(v.trim()==='')throw Error('Enter the observed game percentage');save(E.setOfficial(state,Number(v),$('pkg-source').value.trim()));});$('pkg-export').onclick=guarded(()=>{const t=E.exportText(state);$('pkg-output').hidden=false;$('pkg-output').value=t;});$('pkg-download').onclick=guarded(()=>{const t=E.exportText(state),url=URL.createObjectURL(new Blob([t],{type:'text/plain;charset=utf-8'}));const a=node('a');a.href=url;a.download='GTA_VI_'+kind+'_package_snapshot.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)});$('pkg-backup').oninput=()=>{backupProposal=null;$('pkg-backup-review').replaceChildren()};$('pkg-backup-preview').onclick=guarded(()=>{backupProposal=null;const box=$('pkg-backup-review');box.replaceChildren();backupProposal=E.previewText(state,$('pkg-backup').value);if(!backupProposal.changes.length){box.append(node('p','No status differences.'));return;}for(const c of backupProposal.changes){const l=node('label',undefined,'row line'),ck=node('input');ck.type='checkbox';ck.dataset.id=c.id;l.append(ck,node('span',c.id+' · '+(c.from??'unmatched')+' → '+c.to+(c.unknown?' (unresolved ID)':'')));box.append(l)}const b=node('button','Apply selected snapshot statuses','primary');b.onclick=guarded(()=>{if(!backupProposal)throw Error('Preview again');const ids=[...box.querySelectorAll('input:checked')].map(x=>x.dataset.id);if(!ids.length)throw Error('Select changes explicitly');if(!confirm('Confirm these statuses are correct for this exact save. This is a reconciliation, not automatic completion.'))return;save(E.applyPreview(state,backupProposal,ids));});box.append(b);});
+})();
 </script></body></html>
