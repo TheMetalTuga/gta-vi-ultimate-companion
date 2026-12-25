@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "appVersion": "0.8",
+  "updates": [
+    {
+      "revision": 3,
+      "previousRevision": 2,
+      "minAppVersion": "0.8",
+      "file": "content-rev003.json",
+      "sha256": "a49c63584d5d02c8098562341535ba3efab3c0126f092b6008ca31439d9b9890",
+      "baseSha256": "453103b5c50b05dcb3515b34ed26eef9a2b76e882f981b941e385f3bce5b0cbb",
+      "releasedStageIds": [
+        "C01-S01"
+      ],
+      "summary": "Opening content improvements and map links."
+    }
+  ]
+}
