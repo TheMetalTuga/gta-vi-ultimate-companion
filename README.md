@@ -6,9 +6,9 @@
 
 [**Launch the app →**](https://themetaltuga.github.io/gta-vi-ultimate-companion/) · [Release notes](CHANGELOG.md) · [Credits](LICENSES.md)
 
-Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 and Xbox Series, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
+Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9 preview · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.2 stabilization preview · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -22,7 +22,7 @@ Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 an
 - Released chapter content updates from this repository, with version and integrity checks.
 - Separate official game completion, verified requirements and optional discoveries.
 - Local private progress, exportable backups, dark/light themes and spoiler-aware navigation.
-- New Game, rename, delete, resume and independent Standard/Ultimate edition profiles under More → Playthroughs. Complete library backup and restore.
+- New Game, rename, delete, resume and independent PS5 Standard Edition playthroughs under More → Playthroughs. Complete library backup and restore.
 
 ## Use on iPhone
 
@@ -37,7 +37,7 @@ No account is required. The installed web app may have separate browser storage;
 
 ## Updates
 
-The permanent URL serves the published app. Released gameplay corrections and additions are checked when a playthrough opens, when the app returns to the foreground or reconnects, and periodically while open. A newer published app version presents an Update now / Later notice; no forced reload. More → Content Updates is a manual fallback. New story windows require explicit reveal and are published only once approved. The map uses the original provider's independent update feed. Failed content validation leaves saved progress and the previous catalog intact.
+The permanent URL serves the published app. Released gameplay corrections and additions are checked when a playthrough opens, when the app returns to the foreground or reconnects, and periodically while open. A newer published app version presents an Update now / Later notice; no forced reload. Update now requests a fresh, version-targeted navigation and checks the running build on return. A stale response is reported rather than silently treated as success. More → Content Updates is a manual fallback. New story windows require explicit reveal and are published only once approved. The map uses the original provider's independent update feed. Explore World Map opens directly into World after spoiler consent and returns there on reopening. Discovery tracking is independent of story objectives in map-only playthroughs. If the feed fails, the app retains its last validated dataset when available, offers retry and links to the original map. Failed content validation leaves saved progress and the previous catalog intact.
 
 The installable app shell has an experimental network-first offline fallback. Actual Safari installation and offline behavior are pending device validation. The world map requires network access for uncached assets. Private state is local and can be lost when browser data is removed: keep backups.
 
@@ -51,6 +51,6 @@ The installable app shell has an experimental network-first offline fallback. Ac
 
 ## Status and scope
 
-The project aims to cover every chapter and post-story play, progressively released to protect spoilers. It does not currently contain a complete game walkthrough, exhaustive requirement catalog or verified full-game route. Edition selection filters verified atlas entries; edition-specific gameplay research and Xbox-specific instructions are not yet comprehensive. Continue Existing Game supports only published opening checkpoints; earlier history is unconfirmed. No console save reading or real-time character position is supported. Game and map information may change; uncertain gameplay conditions remain labeled.
+The project aims to cover every chapter and post-story play, progressively released to protect spoilers. It does not currently contain a complete game walkthrough, exhaustive requirement catalog or verified full-game route. The active scope is PS5 Standard Edition only. Legacy unsupported game profiles remain archived and exportable; they cannot be resumed. The atlas excludes unverified or Ultimate-only entries from eligible totals. Continue Existing Game supports only published opening checkpoints; earlier history is unconfirmed. No console save reading or real-time character position is supported. Game and map information may change; uncertain gameplay conditions remain labeled.
 
 Unofficial fan project, not affiliated with or endorsed by Rockstar Games or the original map developer. See [credits and attribution](LICENSES.md).

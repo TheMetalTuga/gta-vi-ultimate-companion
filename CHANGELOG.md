@@ -1,5 +1,16 @@
 # GTA VI Companion — Release notes
 
+## v0.9.2 — Core stabilization
+
+- Retain v0.9 visual identity and existing permanent URL; v0.9.1 cosmetic experiment set aside.
+- PS5 Standard Edition only, without platform, edition or pack selectors. Unsupported historical profiles remain archived and exportable.
+- Exploration playthroughs open World directly after spoiler consent and resume there on reopen. Map-only discoveries do not award story completion.
+- Consistent eligible totals across Home, Map and Progress; retained discovery evidence, including retired markers.
+- Bound cache access, retry failed tiles, reconnect checks, and clear recovery state with source-map fallback.
+- Version-targeted application refresh and running-version verification; no forced reload.
+- Retain opening content revision 003 and existing backups. No new gameplay or wiki content.
+- Simulated regression tests pass; live provider and Safari verification remain outstanding.
+
 ## v0.9 — Companion experience
 
 - New identity, onboarding and app icons.
