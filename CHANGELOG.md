@@ -1,5 +1,13 @@
 # Release notes
 
+## v0.8.1 — New Game
+
+- Start a fresh Chapter 1 playthrough from More → Playthroughs, with confirmation.
+- Archive the current playthrough before switching; resume or export previous playthroughs independently.
+- Preserve appearance and map style; reset spoiler consent, discovery counts and official completion observation for a new game.
+- Existing released content, hosted update feed and practice mode remain independent.
+- Local simulated-browser tests passed; live Safari validation remains pending.
+
 ## v0.8 — Standalone application preview
 
 - Permanent app access from the repository README and About section.

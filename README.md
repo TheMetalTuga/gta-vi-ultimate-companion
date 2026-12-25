@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.8 preview · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.8.1 preview · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -22,6 +22,7 @@ Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5, d
 - Released chapter content updates from this repository, with version and integrity checks.
 - Separate official game completion, verified requirements and optional discoveries.
 - Local private progress, exportable backups, dark/light themes and spoiler-aware navigation.
+- New Game under More → Playthroughs, with local archiving and explicit restoration of previous playthroughs.
 
 ## Use on iPhone
 
@@ -29,6 +30,8 @@ Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5, d
 2. If you have existing progress, use More → Playthrough backups → Download full playthrough backup before installing or changing browsers.
 3. Use Safari's Share menu → Add to Home Screen; enable Open as Web App if offered.
 4. Open the new Home Screen icon. If the installed app starts with an empty workspace, restore the private JSON backup from its initial screen rather than initializing a new playthrough.
+
+To start another game, open More → Playthroughs → New Game. This resets only companion progress; it does not change a PS5 save. Previous playthroughs are archived locally and can be resumed or downloaded separately. Export each important archive before removing browser data.
 
 No account is required. The installed web app may have separate browser storage; check your existing progress before continuing. Never upload a personal backup to this public repository.
 
