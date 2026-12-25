@@ -1,5 +1,13 @@
 # GTA VI Companion — Release notes
 
+## v0.9.4 — Connected Exploration
+
+- Save location and private personal notes per playthrough; saved-only scope-aware view in Map and More.
+- Up to 20 nearby undiscovered eligible points from selected pin or map center; current filters respected, straight-line proximity only.
+- Regional found/total breakdown and district drill-down in World; accessible from Progress.
+- Restore scope, map style, zoom/position, district and category filters when resuming an existing playthrough. Preserve existing library, approved content, visual identity and update behavior.
+- 82 grouped automated checks passed with simulated Chromium data/network/storage. Live Safari behavior and provider images still unverified.
+
 ## v0.9.3 — Reference images, Game Guide and streamlined More
 
 - Correct five exact upstream reading-location reference URLs without changing the existing story catalog digest. The home gym has no provider image.

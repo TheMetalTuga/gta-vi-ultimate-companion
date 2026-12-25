@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.3 reference library and map images preview · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.4 Connected Exploration · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -24,8 +24,13 @@ Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 St
 - Local private progress, exportable backups, dark/light themes and spoiler-aware navigation.
 - New Game, rename, delete, resume and independent PS5 Standard Edition playthroughs under More → Playthroughs. Complete library backup and restore.
 
+- Saved locations, private notes, nearby undiscovered locations and regional discovery breakdowns. Map scope, view and filters are remembered per playthrough.
 - Reference images where supplied by the map provider, with an in-app zoom viewer and retry.
 - Searchable Game Guide, contextual Journey links, independently versioned approved reference updates and compact More pages.
+
+## Connected Exploration
+
+Select a map pin and use Save location or Personal note. More → Saved locations and the map toolbar filter the current eligible scope to saved locations and notes. Nearby discoveries ranks up to 20 undiscovered eligible points from the current map center or a selected pin, within active filters. This is straight-line proximity in game map coordinates, not road routing or GPS. Regional progress in World shows eligible found/total by district; select a district to filter. World requires spoiler consent. Planning actions never record a discovery or advance story. Notes and bookmarks are private playthrough data included in full backups. Retired IDs remain in backup, even when absent from the current map.
 
 ## Use on iPhone
 

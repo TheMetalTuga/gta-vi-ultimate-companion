@@ -8,3 +8,5 @@ const webmanifest=JSON.parse(read('manifest.webmanifest'));assert.equal(webmanif
 console.log('PASS release files, content digests, app version and manifest paths');
 
 const gm=JSON.parse(read('guide-manifest.json'));assert.equal(gm.schemaVersion,1);assert.equal(gm.file,'guide-rev'+String(gm.revision).padStart(3,'0')+'.json');assert.deepEqual(gm.releaseScope,[]);const gb=fs.readFileSync(gm.file);assert.equal(crypto.createHash('sha256').update(gb).digest('hex'),gm.sha256);const gp=JSON.parse(gb);assert.equal(gp.revision,gm.revision);assert.deepEqual(gp.releaseScope,[]);assert(gp.entries.every(e=>e.edition==='standard'&&e.releaseScope.length===0));assert.equal(new Set(gp.entries.map(e=>e.entryId)).size,gp.entries.length);assert(html.includes('id="guide-page"'));assert(html.includes('id="install-page"'));console.log('PASS independent Game Guide files, digest and scope');
+
+for(const id of ['atlas-saved','atlas-nearby','atlas-regions','real-regions-open'])assert(html.includes('id="'+id+'"'));console.log('PASS Connected Exploration controls');
