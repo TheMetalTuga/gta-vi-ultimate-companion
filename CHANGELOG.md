@@ -1,4 +1,17 @@
-# Release notes
+# GTA VI Companion — Release notes
+
+## v0.9 — Companion experience
+
+- New identity, onboarding and app icons.
+- Per-playthrough platform, Standard/Ultimate edition and optional content profile; map eligibility follows the profile.
+- Create, resume, rename, edit or delete companion playthroughs with confirmation.
+- Single-record library migration; complete library backup and validated restore.
+- Automatic update checks on return/reconnect and while open, with Update now / Later notice.
+- Simpler Home metrics, compact objective statuses, grouped More menu, and next-window control in Journey.
+- Full-screen map includes filters. Existing upstream map and opening content revision 003 retained.
+
+Preview: device migration, service-worker lifecycle and live updates need Safari confirmation. Full chapter coverage, edition-specific gameplay research and curated Game Guide remain in development.
+
 
 ## v0.8.1 — New Game
 
