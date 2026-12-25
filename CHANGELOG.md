@@ -1,5 +1,14 @@
 # GTA VI Companion — Release notes
 
+## v0.9.3 — Reference images, Game Guide and streamlined More
+
+- Correct five exact upstream reading-location reference URLs without changing the existing story catalog digest. The home gym has no provider image.
+- Show a location image preview, in-app enlarged image viewer with zoom controls and touch pinch handling, retry and original-image link; no image download until selecting a relevant location.
+- Searchable Game Guide with six original, independently sourced general topics, contextual released-objective links, and a separate hash-checked approved content feed. No bulk wiki import or unreleased story payload.
+- Grouped More menu with dedicated subpages; backup/recovery retained, practice tools hidden from normal navigation, in-app iPhone installation steps.
+- Keep v0.9 design, PS5 Standard scope, private progress, stable IDs, same origin and existing Chapter 1 revision 003.
+- 75 grouped automated checks passed with simulated browser network/storage and synthetic reference images. Live Safari images, gestures, offline launch and real provider availability remain device checks.
+
 ## v0.9.2 — Core stabilization
 
 - Retain v0.9 visual identity and existing permanent URL; v0.9.1 cosmetic experiment set aside.
