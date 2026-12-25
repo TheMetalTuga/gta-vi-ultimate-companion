@@ -15,21 +15,21 @@ body{font-size:1rem;background:var(--bg);line-height:1.55}main{max-width:760px;p
 #atlas-filters label.row{flex-wrap:nowrap;align-items:center}#atlas-filters label.row input{flex-shrink:0}#atlas-filters label.row span{flex:1;min-width:0}#atlas-filters label.row span small{display:block}
 
 .atlas-tab-active header.brand{margin:0 0 8px;align-items:center}.atlas-tab-active header.brand .eyebrow,.atlas-tab-active header.brand p,.atlas-tab-active .brand-mark{display:none}.atlas-tab-active header.brand h1{font-size:1.35rem;margin:2px 0}.atlas-tab-active #real-message.muted{display:none}.atlas-tab-active #real-map .section-heading{margin:0 0 4px}.atlas-tab-active #real-map .section-heading .eyebrow{display:none}.atlas-tab-active #real-map .section-heading h2{font-size:1.25rem;margin:2px 0}.atlas-tab-active #real-map-note{font-size:.77rem;line-height:1.25;margin:3px 0 8px}.atlas-summary.panel{padding:10px 12px;margin:6px 0 9px}.atlas-summary p{font-size:.76rem;line-height:1.3;margin:4px 0 6px}.atlas-summary label{font-size:.78rem}.atlas-summary strong{font-size:1rem}.atlas-summary .row{flex-wrap:nowrap;gap:8px}.atlas-summary .row strong{flex:1;min-width:0}.atlas-summary .row button{min-height:44px;font-size:.8rem;padding:8px 10px}.atlas-summary select{margin-bottom:0!important}#atlas-toolbar button{min-height:44px;font-size:.84rem;padding:7px}.native-map{height:min(56vh,560px)}
-</style></head><body><main><header class="brand"><div><div class="eyebrow">YOUR PLAYTHROUGH COMPANION · v0.6</div><h1>GTA VI <span>Ultimate</span></h1><p class="muted">PS5 · Standard Edition · Professional</p></div><div class="brand-mark" aria-hidden="true">VI</div></header><div id="message" role="status" aria-live="polite"></div><section id="real-entry" class="panel hero" hidden><div class="eyebrow">YOUR PLAYTHROUGH</div><h2>Chapter 1</h2><p>The opening stage is included. Later stages stay concealed until researched and released.</p><div class="stack"><button id="real-start" class="primary">Start Chapter 1</button></div><p id="real-entry-note" class="muted">No game completion is assumed. The fictional practice save remains separate.</p><details><summary>Restore a playthrough backup</summary><label for="real-recover-file">Select your playthrough backup</label><input id="real-recover-file" type="file" accept=".json,application/json"></details><button id="real-entry-demo" type="button">Practice mode instead</button></section>
+</style></head><body><main><header class="brand"><div><div class="eyebrow">YOUR PLAYTHROUGH COMPANION · v0.7</div><h1>GTA VI <span>Ultimate</span></h1><p class="muted">PS5 · Standard Edition · Professional</p></div><div class="brand-mark" aria-hidden="true">VI</div></header><div id="message" role="status" aria-live="polite"></div><section id="real-entry" class="panel hero" hidden><div class="eyebrow">YOUR PLAYTHROUGH</div><h2>Chapter 1</h2><p>The opening stage is included. Later stages stay concealed until researched and released.</p><div class="stack"><button id="real-start" class="primary">Start Chapter 1</button></div><p id="real-entry-note" class="muted">No game completion is assumed. The fictional practice save remains separate.</p><details><summary>Restore a playthrough backup</summary><label for="real-recover-file">Select your playthrough backup</label><input id="real-recover-file" type="file" accept=".json,application/json"></details><button id="real-entry-demo" type="button">Practice mode instead</button></section>
 <p id="real-message" role="status" aria-live="polite"></p>
 <section id="real-app" hidden>
 <section id="real-home"><div class="panel next-panel"><div id="real-next"></div><div class="stack"><button id="real-continue" class="primary">Continue journey</button></div></div><div class="panel hero"><div class="eyebrow" id="real-context"></div><h2>Your journey</h2><p id="real-checkpoint"></p><div class="grid" id="real-metrics"></div><small>Released guide counts are separate from official game completion.</small></div><div class="panel"><h2>Play at your pace</h2><p>Review exclusive experiences before advancing. At your first manual save, review your checkpoint and create a playthrough backup. New stages can be added under More.</p></div></section>
-<section id="real-journey" hidden><div class="panel" id="real-audit"></div><div class="panel"><h2>Chronological journey</h2><details class="filter-box"><summary>Filters &amp; display</summary><div class="field"><label for="real-stage">Stage view</label><select id="real-stage"></select></div><div class="field"><label for="real-filter">Category / priority</label><select id="real-filter"></select></div><div class="field"><label for="real-search">Search released objectives</label><input id="real-search" type="search" placeholder="Search journey"></div><label class="row"><input id="real-hide" type="checkbox" checked>Hide completed and skipped</label><label class="row"><input id="real-instructions" type="checkbox" checked>Expand instructions by default</label></details><div id="real-objectives"></div></div><div id="real-pending" class="panel"></div></section>
-<section id="real-map" hidden><div class="section-heading"><div class="eyebrow">EXPLORE LEONIDA</div><h2>World Atlas</h2><p id="real-map-note" class="muted"></p></div>
-<div class="panel atlas-summary"><div class="row"><strong id="atlas-total">World discoveries: not loaded</strong><button id="atlas-refresh" type="button">Refresh</button></div><p id="atlas-update" class="muted" role="status" aria-live="polite">Atlas data loads when you choose World Atlas.</p><label for="atlas-scope">Exploration mode</label><select id="atlas-scope"><option value="guided">Guided Journey</option><option value="chapter">Chapter Explorer</option><option value="full">World Atlas · may contain spoilers</option></select></div>
+<section id="real-journey" hidden><div class="panel" id="real-audit"></div><div class="panel"><h2>Walkthrough</h2><details class="filter-box"><summary>Filters &amp; display</summary><div class="field"><label for="real-chapter">Chapter</label><select id="real-chapter"></select></div><div class="field"><label for="real-stage">Stage view</label><select id="real-stage"></select></div><div class="field"><label for="real-filter">Category / priority</label><select id="real-filter"></select></div><div class="field"><label for="real-search">Search released objectives</label><input id="real-search" type="search" placeholder="Search journey"></div><label class="row"><input id="real-hide" type="checkbox" checked>Hide completed and skipped</label><label class="row"><input id="real-instructions" type="checkbox" checked>Expand instructions by default</label></details><div id="real-objectives"></div></div><div id="real-pending" class="panel"></div></section>
+<section id="real-map" hidden><div class="section-heading"><div class="eyebrow">EXPLORE LEONIDA</div><h2>World Map</h2><p id="real-map-note" class="muted"></p></div>
+<div class="panel atlas-summary"><div class="row"><strong id="atlas-total">World discoveries: not loaded</strong><button id="atlas-refresh" type="button">Refresh</button></div><p id="atlas-update" class="muted" role="status" aria-live="polite">Atlas data loads when you choose World Map.</p><label for="atlas-scope">Exploration mode</label><select id="atlas-scope"><option value="guided">Walkthrough</option><option value="chapter">Chapter</option><option value="full">World · may contain spoilers</option></select></div>
 <div id="atlas-surface"><div id="atlas-toolbar" class="row"><button id="atlas-style" type="button">Day map</button><button id="atlas-reset" type="button">Reset view</button><button id="atlas-full" type="button">Full screen</button></div><div id="real-map-frame" class="native-map"><canvas id="atlas-canvas" aria-label="Interactive map. Use zoom controls or the location list to select points."></canvas><div class="atlas-zoom"><button id="atlas-plus" aria-label="Zoom in">+</button><button id="atlas-minus" aria-label="Zoom out">−</button></div><span id="atlas-tile-error" hidden>Map tiles unavailable</span><small class="atlas-credit"><a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Open GTA 6 Map</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></div>
 <div id="atlas-card" class="panel" hidden></div></div>
-<details class="panel" id="atlas-filters"><summary>Filters &amp; search <span id="atlas-visible"></span></summary><label for="atlas-search">Search locations</label><input id="atlas-search" type="search" placeholder="Name, category or district"><label for="atlas-edition">Edition</label><select id="atlas-edition"><option value="standard">Standard Edition (verified)</option><option value="all">All atlas entries</option></select><label for="atlas-district">District</label><select id="atlas-district"><option value="all">All districts</option></select><label class="row"><input type="checkbox" id="atlas-hide">Hide discovered</label><label class="row"><input type="checkbox" id="atlas-completion"><span>100% map tags <small>(upstream, not verified)</small></span></label><div class="row"><button id="atlas-show-all">Show all</button><button id="atlas-hide-all">Hide all</button></div><div id="atlas-categories"></div></details><div class="panel"><h3>Locations</h3><div id="atlas-list"></div><button id="atlas-more" hidden>Show more</button></div><details class="panel"><summary>Map information</summary><p>World Atlas includes upstream geography and may contain spoilers. Atlas discoveries are separate from official game completion. Internet is required for new map tiles and data updates. Last validated data is retained when possible.</p><a id="real-map-external" href="https://gta6.fbritoferreira.com/" target="_blank" rel="noopener noreferrer">Source website (optional fallback · may contain spoilers)</a></details></section>
-<section id="real-completion" hidden><div class="panel"><div id="real-progress-summary"></div><details><summary>Record observed game percentage</summary><label for="real-percentage">In-game percentage</label><input id="real-percentage" type="number" min="0" max="100" step="any"><label for="real-percentage-source">Confirmation context</label><input id="real-percentage-source" placeholder="Stats screen, current save"><button id="real-official-set">Record percentage</button></details></div><div class="panel"><h2>Released progress</h2><div class="grid" id="real-counts"></div><p id="real-status-counts"></p></div><div class="panel" id="real-world-progress"><h2>World discoveries</h2><p id="real-world-count">Open World Atlas to check the current map total.</p><button id="real-world-open">Open World Atlas</button></div><div class="panel" id="real-groups"></div><details class="panel"><summary>Coverage and unresolved research</summary><div id="real-coverage"></div></details></section>
+<details class="panel" id="atlas-filters"><summary>Filters &amp; search <span id="atlas-visible"></span></summary><label for="atlas-search">Search locations</label><input id="atlas-search" type="search" placeholder="Name, category or district"><label for="atlas-edition">Edition</label><select id="atlas-edition"><option value="standard">Standard Edition (verified)</option><option value="all">All atlas entries</option></select><label for="atlas-district">District</label><select id="atlas-district"><option value="all">All districts</option></select><label class="row"><input type="checkbox" id="atlas-hide">Hide discovered</label><label class="row"><input type="checkbox" id="atlas-completion"><span>100% map tags <small>(upstream, not verified)</small></span></label><div class="row"><button id="atlas-show-all">Show all</button><button id="atlas-hide-all">Hide all</button></div><div id="atlas-categories"></div></details><div class="panel"><h3>Locations</h3><div id="atlas-list"></div><button id="atlas-more" hidden>Show more</button></div><details class="panel"><summary>Map information</summary><p>World Map includes upstream geography and may contain spoilers. Atlas discoveries are separate from official game completion. Internet is required for new map tiles and data updates. Last validated data is retained when possible.</p><a id="real-map-external" href="https://gta6.fbritoferreira.com/" target="_blank" rel="noopener noreferrer">Source website (optional fallback · may contain spoilers)</a></details></section>
+<section id="real-completion" hidden><div class="panel"><div id="real-progress-summary"></div><details><summary>Record observed game percentage</summary><label for="real-percentage">In-game percentage</label><input id="real-percentage" type="number" min="0" max="100" step="any"><label for="real-percentage-source">Confirmation context</label><input id="real-percentage-source" placeholder="Stats screen, current save"><button id="real-official-set">Record percentage</button></details></div><div class="panel"><h2>Released progress</h2><div class="grid" id="real-counts"></div><p id="real-status-counts"></p></div><div class="panel" id="real-world-progress"><h2>World discoveries</h2><p id="real-world-count">Open World Map to check the current map total.</p><button id="real-world-open">Open World Map</button></div><div class="panel" id="real-groups"></div><details class="panel"><summary>Coverage and unresolved research</summary><div id="real-coverage"></div></details></section>
 <section id="real-backup" hidden><div id="real-appearance"></div><div class="panel"><div class="eyebrow">YOUR SAVE</div><h2>Playthrough backups</h2><p id="real-save-context" class="muted"></p><p>Keep a backup at important checkpoints. Your playthrough stays on this device. Local browser storage is not a backup.</p><div class="stack"><button id="real-export" class="primary">Show copyable TXT progress</button><button id="real-download">Download TXT progress</button><button id="real-full-backup">Download full playthrough backup</button></div><textarea id="real-output" readonly hidden aria-label="Copyable real progress"></textarea><small>JSON recovery is for an empty browser workspace only. TXT import reconciles statuses; it does not restore all save metadata.</small></div><div class="panel"><h2>Content updates</h2><p>Install a released content update. Your existing objectives and discoveries are preserved.</p><label for="real-package-file">Choose content update file</label><input id="real-package-file" type="file" accept=".json,application/json"><label for="real-package-text">Or paste content update</label><textarea id="real-package-text"></textarea><button id="real-package-preview">Preview content update</button><div id="real-package-review"></div></div><details class="panel"><summary>Reconcile a TXT status snapshot</summary><label for="real-restore-text">Paste matching TXT snapshot</label><textarea id="real-restore-text"></textarea><button id="real-restore-preview">Preview corrections</button><div id="real-restore-review"></div></details><details class="panel"><summary>Recent change history</summary><div id="real-history"></div></details><div class="panel"><h2>Practice mode</h2><p>Fictional test data remains separate from your actual game.</p><button id="real-demo">Open practice mode</button></div></section>
 <details class="panel" id="real-about"><summary>About GTA VI Ultimate</summary><p>Version 0.6 · Explore. Experience. Complete.</p><p>Unofficial fan companion. Not endorsed by Rockstar Games or the map creator. Map data and imagery sourced from <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Open GTA 6 Map (fbritoferreira)</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Game intellectual property belongs to its respective owners.</p></details><footer>Unofficial fan companion · Private, local progress · Not affiliated with Rockstar Games</footer>
 </section>
-<section id="welcome" class="panel hero"><div class="eyebrow">PRACTICE MODE</div><h2>Your journey starts here.</h2><p>No game data or actual progress is loaded. Test the experience using entirely fictional objectives.</p><div class="stack"><button id="demo" class="primary">Explore the demo</button><button id="welcome-more">Settings &amp; stage tools</button></div><p><small>Your real Master Progress TXT remains authoritative and unchanged.</small></p></section><section id="app" hidden><section id="home"><div class="panel next-panel"><div id="home-next"></div><div class="stack"><button id="continue-journey" class="primary">Continue journey</button></div></div><div class="panel hero"><div class="row"><span class="eyebrow grow">Synthetic demo · stage 1</span><span class="pill">Isolated progress</span></div><h2>Your journey</h2><p class="muted">practice save</p><div id="metrics" class="grid"></div><small>Demo counts are not actual GTA VI completion.</small></div></section><section id="journey" hidden><div id="audit" class="panel"></div><div class="panel"><h2>Chronological journey</h2><details id="filters" class="filter-box"><summary>Filters &amp; display <span id="filter-context" class="muted"></span></summary><div class="field"><label for="stage">Stage view</label><select id="stage"><option value="all">All released stages</option><option value="1">Stage 1 · Active demo</option><option value="2">Stage 2 · Not released</option></select></div><div class="field"><label for="filter">Category / priority</label><select id="filter"><option value="all">All categories</option><option value="missable">Don't Miss</option></select></div><div class="field"><label for="search">Search released objectives</label><input id="search" type="search" placeholder="Search demo objectives"></div><label class="row"><input type="checkbox" id="hide" checked> Hide completed and skipped</label><label class="row"><input type="checkbox" id="instructions" checked> Show instructions</label></details><div id="objectives"></div></div><div class="panel" id="pending"></div></section><section id="map" hidden><div class="section-heading"><div class="eyebrow">EXPLORATION</div><h2>Stage map</h2><p class="muted">Map links follow your selected stage in Journey.</p></div><div class="panel" id="map-panel"></div></section><section id="completion" hidden><div class="panel"><h2>Official game completion</h2><p>Not confirmed. This is not a real save.</p><h2>Illustrative requirement groups</h2><div id="groups"></div><p class="muted">Synthetic distinct units are deduplicated within each group. Unknown criteria remain unresolved.</p></div></section><footer>Practice mode · No connection to PS5. Legacy demo objectives are fictional; the separate package workspace requires explicit import.</footer></section><section id="more" hidden><div class="panel"><div class="eyebrow">MAKE IT YOURS</div><h2>Appearance</h2><div class="field"><label for="theme">Theme</label><select id="theme"><option value="dark">Vice dark</option><option value="light">Daylight</option><option value="system">Match device</option></select></div><div class="field"><label for="text-size">Text size</label><select id="text-size"><option value="normal">Standard</option><option value="large">Large</option><option value="xl">Extra large</option></select></div><div class="field"><label for="density">Objective spacing</label><select id="density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></div><p id="appearance-message" role="status" class="muted"></p></div><div class="panel"><div class="eyebrow">DEVELOPMENT TOOLS</div><h2>Stage packages</h2><p class="muted">Import released-stage data without replacing the app. The fictional demo and private workspace remain separate. Real gameplay is not ready for adoption.</p><button id="pkg-open">Open stage package workspace</button></div><section id="backup" hidden><div class="panel"><h2>Local progress & backups</h2><p id="saveinfo"></p><p class="muted">Browser storage is not a backup. Demo files must never be merged into 02_Master_Progress.txt.</p><div class="stack"><button id="export" class="primary">Download demo TXT backup</button><button id="showtext">Show / refresh copyable backup</button></div><textarea id="out" aria-label="Copyable backup" readonly hidden></textarea></div><div class="panel"><h2>Restore or merge a demo TXT</h2><label for="file">Choose a demo backup</label><input id="file" type="file" accept=".txt,text/plain" style="width:100%;margin:8px 0"><label for="incoming">Or paste the demo snapshot</label><textarea id="incoming" placeholder="Paste exported demo TXT here"></textarea><div class="stack"><button id="preview">Preview changes</button><button id="restore">Restore as a new demo save</button></div><div id="previewbox"></div></div><div class="panel"><h2>Change history</h2><div id="history"></div><button id="undo">Undo last status change</button></div><div class="panel"><h2>Archived demo saves</h2><div id="archives"></div><button id="reset">Reset demo (archive current)</button></div></section><section id="package-lab" hidden class="panel"><div class="eyebrow">M3 · package engine preview</div><h2>Released-stage workspace</h2><label for="pkg-mode">Workspace</label><select id="pkg-mode"><option value="demo">Fictional package tests</option><option value="stage">Private real playthrough (preview)</option></select><p id="pkg-context"></p><p id="pkg-message" role="status" aria-live="polite"></p><button id="pkg-demo-load">Load fictional Stage 1 package</button><div id="pkg-real-setup" hidden><p>For a new playthrough only, enter the confirmed context. Existing-save/master import is not implemented here.</p><label for="pkg-play">Playthrough ID</label><input id="pkg-play" placeholder="01"><label for="pkg-save">Save ID</label><input id="pkg-save" placeholder="SAVE-001"><label for="pkg-base">Base Master revision</label><input id="pkg-base" placeholder="001"></div><h3>Import released package</h3><label for="pkg-file">Select JSON package</label><input id="pkg-file" type="file" accept=".json,application/json" style="width:100%"><label for="pkg-input">Or paste released JSON</label><textarea id="pkg-input"></textarea><button id="pkg-preview">Validate and preview package</button><div id="pkg-review"></div><section id="pkg-active" hidden><div id="pkg-summary" class="panel"></div><div id="pkg-audit" class="panel"></div><div id="pkg-groups" class="panel"></div><div id="pkg-official-fields" hidden><label for="pkg-percentage">Observed in-game percentage</label><input id="pkg-percentage" type="number" min="0" max="100" step="any"><label for="pkg-source">Confirmation source / context</label><input id="pkg-source"><button id="pkg-official-set">Record reported percentage</button></div><div id="pkg-objectives"></div><h3>Progress reconciliation</h3><p class="muted">Status snapshot for review, not a complete backup of catalog, history or save metadata. Keep original packages and authoritative master separately.</p><button id="pkg-export">Show package TXT snapshot</button><button id="pkg-download">Download package TXT snapshot</button><textarea id="pkg-output" readonly hidden aria-label="Package snapshot"></textarea><label for="pkg-backup">Paste matching package snapshot</label><textarea id="pkg-backup"></textarea><button id="pkg-backup-preview">Preview snapshot statuses</button><div id="pkg-backup-review"></div></section></section></section></main><nav class="bottom-nav" aria-label="Main sections"><button data-tab="home" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3z"/></svg><span>Home</span></button><button data-tab="journey" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"/></svg><span>Journey</span></button><button data-tab="map" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></svg><span>Map</span></button><button data-tab="completion" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><span>Progress</span></button><button data-tab="backup" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>More</span></button></nav><script>/* M1 synthetic-only engine. No game data. */
+<section id="welcome" class="panel hero"><div class="eyebrow">PRACTICE MODE</div><h2>Your journey starts here.</h2><p>No game data or actual progress is loaded. Test the experience using entirely fictional objectives.</p><div class="stack"><button id="demo" class="primary">Explore the demo</button><button id="welcome-more">Settings &amp; stage tools</button></div><p><small>Your real Master Progress TXT remains authoritative and unchanged.</small></p></section><section id="app" hidden><section id="home"><div class="panel next-panel"><div id="home-next"></div><div class="stack"><button id="continue-journey" class="primary">Continue journey</button></div></div><div class="panel hero"><div class="row"><span class="eyebrow grow">Synthetic demo · stage 1</span><span class="pill">Isolated progress</span></div><h2>Your journey</h2><p class="muted">practice save</p><div id="metrics" class="grid"></div><small>Demo counts are not actual GTA VI completion.</small></div></section><section id="journey" hidden><div id="audit" class="panel"></div><div class="panel"><h2>Walkthrough</h2><details id="filters" class="filter-box"><summary>Filters &amp; display <span id="filter-context" class="muted"></span></summary><div class="field"><label for="stage">Stage view</label><select id="stage"><option value="all">All released stages</option><option value="1">Stage 1 · Active demo</option><option value="2">Stage 2 · Not released</option></select></div><div class="field"><label for="filter">Category / priority</label><select id="filter"><option value="all">All categories</option><option value="missable">Don't Miss</option></select></div><div class="field"><label for="search">Search released objectives</label><input id="search" type="search" placeholder="Search demo objectives"></div><label class="row"><input type="checkbox" id="hide" checked> Hide completed and skipped</label><label class="row"><input type="checkbox" id="instructions" checked> Show instructions</label></details><div id="objectives"></div></div><div class="panel" id="pending"></div></section><section id="map" hidden><div class="section-heading"><div class="eyebrow">EXPLORATION</div><h2>Stage map</h2><p class="muted">Map links follow your selected stage in Journey.</p></div><div class="panel" id="map-panel"></div></section><section id="completion" hidden><div class="panel"><h2>Official game completion</h2><p>Not confirmed. This is not a real save.</p><h2>Illustrative requirement groups</h2><div id="groups"></div><p class="muted">Synthetic distinct units are deduplicated within each group. Unknown criteria remain unresolved.</p></div></section><footer>Practice mode · No connection to PS5. Legacy demo objectives are fictional; the separate package workspace requires explicit import.</footer></section><section id="more" hidden><div class="panel"><div class="eyebrow">MAKE IT YOURS</div><h2>Appearance</h2><div class="field"><label for="theme">Theme</label><select id="theme"><option value="dark">Vice dark</option><option value="light">Daylight</option><option value="system">Match device</option></select></div><div class="field"><label for="text-size">Text size</label><select id="text-size"><option value="normal">Standard</option><option value="large">Large</option><option value="xl">Extra large</option></select></div><div class="field"><label for="density">Objective spacing</label><select id="density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></div><p id="appearance-message" role="status" class="muted"></p></div><div class="panel"><div class="eyebrow">DEVELOPMENT TOOLS</div><h2>Stage packages</h2><p class="muted">Import released-stage data without replacing the app. The fictional demo and private workspace remain separate. Real gameplay is not ready for adoption.</p><button id="pkg-open">Open stage package workspace</button></div><section id="backup" hidden><div class="panel"><h2>Local progress & backups</h2><p id="saveinfo"></p><p class="muted">Browser storage is not a backup. Demo files must never be merged into 02_Master_Progress.txt.</p><div class="stack"><button id="export" class="primary">Download demo TXT backup</button><button id="showtext">Show / refresh copyable backup</button></div><textarea id="out" aria-label="Copyable backup" readonly hidden></textarea></div><div class="panel"><h2>Restore or merge a demo TXT</h2><label for="file">Choose a demo backup</label><input id="file" type="file" accept=".txt,text/plain" style="width:100%;margin:8px 0"><label for="incoming">Or paste the demo snapshot</label><textarea id="incoming" placeholder="Paste exported demo TXT here"></textarea><div class="stack"><button id="preview">Preview changes</button><button id="restore">Restore as a new demo save</button></div><div id="previewbox"></div></div><div class="panel"><h2>Change history</h2><div id="history"></div><button id="undo">Undo last status change</button></div><div class="panel"><h2>Archived demo saves</h2><div id="archives"></div><button id="reset">Reset demo (archive current)</button></div></section><section id="package-lab" hidden class="panel"><div class="eyebrow">M3 · package engine preview</div><h2>Released-stage workspace</h2><label for="pkg-mode">Workspace</label><select id="pkg-mode"><option value="demo">Fictional package tests</option><option value="stage">Private real playthrough (preview)</option></select><p id="pkg-context"></p><p id="pkg-message" role="status" aria-live="polite"></p><button id="pkg-demo-load">Load fictional Stage 1 package</button><div id="pkg-real-setup" hidden><p>For a new playthrough only, enter the confirmed context. Existing-save/master import is not implemented here.</p><label for="pkg-play">Playthrough ID</label><input id="pkg-play" placeholder="01"><label for="pkg-save">Save ID</label><input id="pkg-save" placeholder="SAVE-001"><label for="pkg-base">Base Master revision</label><input id="pkg-base" placeholder="001"></div><h3>Import released package</h3><label for="pkg-file">Select JSON package</label><input id="pkg-file" type="file" accept=".json,application/json" style="width:100%"><label for="pkg-input">Or paste released JSON</label><textarea id="pkg-input"></textarea><button id="pkg-preview">Validate and preview package</button><div id="pkg-review"></div><section id="pkg-active" hidden><div id="pkg-summary" class="panel"></div><div id="pkg-audit" class="panel"></div><div id="pkg-groups" class="panel"></div><div id="pkg-official-fields" hidden><label for="pkg-percentage">Observed in-game percentage</label><input id="pkg-percentage" type="number" min="0" max="100" step="any"><label for="pkg-source">Confirmation source / context</label><input id="pkg-source"><button id="pkg-official-set">Record reported percentage</button></div><div id="pkg-objectives"></div><h3>Progress reconciliation</h3><p class="muted">Status snapshot for review, not a complete backup of catalog, history or save metadata. Keep original packages and authoritative master separately.</p><button id="pkg-export">Show package TXT snapshot</button><button id="pkg-download">Download package TXT snapshot</button><textarea id="pkg-output" readonly hidden aria-label="Package snapshot"></textarea><label for="pkg-backup">Paste matching package snapshot</label><textarea id="pkg-backup"></textarea><button id="pkg-backup-preview">Preview snapshot statuses</button><div id="pkg-backup-review"></div></section></section></section></main><nav class="bottom-nav" aria-label="Main sections"><button data-tab="home" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3z"/></svg><span>Home</span></button><button data-tab="journey" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"/></svg><span>Journey</span></button><button data-tab="map" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></svg><span>Map</span></button><button data-tab="completion" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><span>Progress</span></button><button data-tab="backup" aria-current="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>More</span></button></nav><script>/* M1 synthetic-only engine. No game data. */
 (function(root){
 'use strict';
 const statuses=['Not started','Completed','Waiting','Skipped','Missed'];
@@ -714,7 +714,579 @@ $('pkg-official-set').onclick=guarded(()=>{const v=$('pkg-percentage').value;if(
     ]
   }
 }
-;</script><script>/* Native World Atlas: separate geography, local discovery evidence, and verified released links. */
+;window.OPENING_UPDATE={
+  "schemaVersion": 1,
+  "packageKind": "stage",
+  "packageId": "C01-RELEASE-002",
+  "catalogRevision": 2,
+  "previousRevision": 1,
+  "createdAt": "2026-12-25T02:00:00Z",
+  "compatibleEdition": "PS5 Standard Edition",
+  "gameVersion": "PS5 release; December 8 2026 title update documented; installed version not confirmed",
+  "releasedStageIds": [
+    "C01-S01"
+  ],
+  "records": {
+    "stages": [
+      {
+        "stageId": "C01-S01",
+        "chapterId": "C01",
+        "neutralHeading": "Stage 1 — Opening and first exploration",
+        "stageOrder": 1
+      }
+    ],
+    "objectives": [
+      {
+        "objectiveId": "OBJ-000001",
+        "identityKey": "IDENTITY-000001",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 1,
+        "primaryCategory": "Don't Miss",
+        "safeName": "Speak with the cellmates",
+        "instructions": "As Lucia, when movement becomes available in the cell, turn away from the window and approach the other inmates. Hold L2 and use the interaction prompts. Talk to Zoey and Yolanda; if Yolanda asks for the planet of love, choose Venus. Finish the conversations before the guard arrives. If the opportunity has closed, do not claim completion.",
+        "dontMiss": true,
+        "meaningful": true,
+        "officialEligibility": "unresolved",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [
+          {
+            "gateId": "OBJ-000002",
+            "lossType": "temporary",
+            "verificationState": "verified",
+            "sourceRefs": [
+              "SRC-01",
+              "SRC-02",
+              "SRC-03"
+            ],
+            "precautionText": "Complete during the mission before the scripted sequence moves on. No later opportunity to repeat this exact interaction has been established."
+          }
+        ],
+        "recoverability": "uncertain",
+        "sourceRefs": [
+          "SRC-01",
+          "SRC-02",
+          "SRC-03"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000002",
+        "identityKey": "IDENTITY-000002",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 2,
+        "primaryCategory": "Main Mission",
+        "safeName": "Prologue",
+        "instructions": "Start a new Story Mode game. Watch the scenes and complete the optional cellmate dialogue first. Follow the guard, paying attention to the incidental dialogue. In the interactive tutorial, follow the prompts, avoid unnecessary harm, and continue along the indicated route. Let the scripted sequence progress rather than repeatedly restarting the chase. Confirm completion only once the next mission begins.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [],
+        "recoverability": "not applicable",
+        "sourceRefs": [
+          "SRC-01",
+          "SRC-10",
+          "SRC-07"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000003",
+        "identityKey": "IDENTITY-000003",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 3,
+        "primaryCategory": "Don't Miss",
+        "safeName": "Collect the optional trailer cash",
+        "instructions": "During Gone Fishing, when Donnie mentions money in a nearby trailer on the way out of the camp, take the indicated detour before boarding the plane. An enemy may confront you inside. Prioritize a nonlethal approach and collect the cash from the table. Mark complete only if the money was collected.",
+        "dontMiss": true,
+        "meaningful": true,
+        "officialEligibility": "unresolved",
+        "prerequisiteRefs": [
+          "OBJ-000002"
+        ],
+        "deadlineRefs": [
+          {
+            "gateId": "OBJ-000004",
+            "lossType": "temporary",
+            "verificationState": "verified",
+            "sourceRefs": [
+              "SRC-04",
+              "SRC-05",
+              "SRC-09"
+            ],
+            "precautionText": "Complete during the mission before the scripted sequence moves on. No later opportunity to repeat this exact interaction has been established."
+          }
+        ],
+        "recoverability": "uncertain",
+        "sourceRefs": [
+          "SRC-04",
+          "SRC-05",
+          "SRC-09"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000004",
+        "identityKey": "IDENTITY-000004",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 4,
+        "primaryCategory": "Main Mission",
+        "safeName": "Gone Fishing",
+        "instructions": "Follow Cal’s instructions and slow the boat at the marked packages. Use binoculars and Focus as the tutorial directs. When you need to move through the camp, choose stealth: crouch, avoid unnecessary fights and use in-game knockout prompts if necessary. Follow the rescue and escape objectives. Read the separate trailer cash opportunity before boarding the plane. Return as instructed, then drive home and finish the phone call if prompted. During safe downtime, study an unfamiliar animal through binoculars if an opportunity naturally arises; report actual new entries separately, with no automatic quota credit.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [
+          "OBJ-000002"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "not applicable",
+        "sourceRefs": [
+          "SRC-04",
+          "SRC-05",
+          "SRC-09",
+          "SRC-07"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000005",
+        "identityKey": "IDENTITY-000005",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 5,
+        "primaryCategory": "Exploration",
+        "safeName": "Create the first manual save",
+        "instructions": "Once Gone Fishing and the return-home sequence are over and free roam is available, press OPTIONS, open Game > Save Game and select an empty slot. Preserve this checkpoint. Record this checkpoint. Complete the nearby reading opportunities before choosing another mission. Record actual animal discoveries separately. If saving is greyed out, finish the active sequence and try again.",
+        "dontMiss": false,
+        "meaningful": false,
+        "officialEligibility": "not required",
+        "prerequisiteRefs": [
+          "OBJ-000004"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "not applicable",
+        "sourceRefs": [
+          "SRC-06"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000006",
+        "identityKey": "IDENTITY-000006",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 6,
+        "primaryCategory": "Exploration",
+        "safeName": "Read Off the Hook",
+        "instructions": "After the return home, check the shed below the house, on the bench. Interact with this exact copy and read/examine the title using the on-screen prompts. Confirm only after reading it. Other copies of the title may exist; do not count the same title twice.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [
+          "OBJ-000004"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "SRC-11",
+          "SRC-13",
+          "SRC-14",
+          "SRC-12"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": [
+          {
+            "provider": "Open GTA 6 Map",
+            "upstreamId": "magazine-027",
+            "upstreamRevision": "retrieved-2026-12-25",
+            "link": "https://gta6.fbritoferreira.com/?id=magazine-027&edition=standard&lang=en",
+            "screenshotRef": null,
+            "x": 438.7,
+            "y": 684.7
+          }
+        ],
+        "discoveryLinks": [
+          {
+            "markerId": "magazine-027",
+            "markMeaning": "found",
+            "relation": "equivalent discovery",
+            "direction": "bidirectional equivalent",
+            "verificationState": "verified",
+            "sourceRefs": [
+              "SRC-11",
+              "SRC-12"
+            ]
+          }
+        ]
+      },
+      {
+        "objectiveId": "OBJ-000007",
+        "identityKey": "IDENTITY-000007",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 7,
+        "primaryCategory": "Exploration",
+        "safeName": "Read Ashes of Glory",
+        "instructions": "After the return home, check the bedside area in the house. Interact with this exact copy and read/examine the title using the on-screen prompts. Confirm only after reading it. Other copies of the title may exist; do not count the same title twice.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [
+          "OBJ-000004"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "SRC-11",
+          "SRC-13",
+          "SRC-14"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000008",
+        "identityKey": "IDENTITY-000008",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 8,
+        "primaryCategory": "Exploration",
+        "safeName": "Read Lethal by Design",
+        "instructions": "After the return home, check the table in the living/dining area. Interact with this exact copy and read/examine the title using the on-screen prompts. Confirm only after reading it. Other copies of the title may exist; do not count the same title twice.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [
+          "OBJ-000004"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "SRC-11",
+          "SRC-13",
+          "SRC-14"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000009",
+        "identityKey": "IDENTITY-000009",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 9,
+        "primaryCategory": "Exploration",
+        "safeName": "Read Orca: A Whole Different Animal",
+        "instructions": "After the return home, look on the sideboard by the east window, near the lamp and shell. Interact with this exact copy and read/examine the title using the on-screen prompts. Confirm only after reading it. Other copies of the title may exist; do not count the same title twice.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [
+          "OBJ-000004"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "SRC-11",
+          "SRC-13",
+          "SRC-14"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000010",
+        "identityKey": "IDENTITY-000010",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 10,
+        "primaryCategory": "Exploration",
+        "safeName": "Read Body Copy",
+        "instructions": "After the return home, check the upper rear deck beside the weights. Interact with this exact copy and read/examine the title using the on-screen prompts. Confirm only after reading it. Other copies of the title may exist; do not count the same title twice.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [
+          "OBJ-000004"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "SRC-11",
+          "SRC-13",
+          "SRC-14",
+          "SRC-12"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": [
+          {
+            "provider": "Open GTA 6 Map",
+            "upstreamId": "magazine-026",
+            "upstreamRevision": "retrieved-2026-12-25",
+            "link": "https://gta6.fbritoferreira.com/?id=magazine-026&edition=standard&lang=en",
+            "screenshotRef": null,
+            "x": 438.6,
+            "y": 684.5
+          }
+        ],
+        "discoveryLinks": [
+          {
+            "markerId": "magazine-026",
+            "markMeaning": "found",
+            "relation": "equivalent discovery",
+            "direction": "bidirectional equivalent",
+            "verificationState": "verified",
+            "sourceRefs": [
+              "SRC-11",
+              "SRC-12"
+            ]
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "groupId": "REQ-001",
+        "safeName": "Complete the main story",
+        "threshold": 1,
+        "countingUnit": "story completion",
+        "verificationState": "verified",
+        "sourceRefs": [
+          "SRC-07",
+          "SRC-08"
+        ],
+        "qualifications": []
+      },
+      {
+        "groupId": "REQ-002",
+        "safeName": "Animals studied",
+        "threshold": 100,
+        "countingUnit": "distinct animal entries",
+        "verificationState": "verified",
+        "sourceRefs": [
+          "SRC-07",
+          "SRC-08"
+        ],
+        "qualifications": []
+      },
+      {
+        "groupId": "REQ-003",
+        "safeName": "Read distinct titles",
+        "threshold": 30,
+        "countingUnit": "unique titles",
+        "verificationState": "verified",
+        "sourceRefs": [
+          "SRC-13",
+          "SRC-14"
+        ],
+        "qualifications": [
+          {
+            "objectiveId": "OBJ-000006",
+            "creditKey": "READ-TITLE-OFF-THE-HOOK",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "SRC-13",
+              "SRC-14"
+            ]
+          },
+          {
+            "objectiveId": "OBJ-000007",
+            "creditKey": "READ-TITLE-ASHES-OF-GLORY",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "SRC-13",
+              "SRC-14"
+            ]
+          },
+          {
+            "objectiveId": "OBJ-000008",
+            "creditKey": "READ-TITLE-LETHAL-BY-DESIGN",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "SRC-13",
+              "SRC-14"
+            ]
+          },
+          {
+            "objectiveId": "OBJ-000009",
+            "creditKey": "READ-TITLE-ORCA",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "SRC-13",
+              "SRC-14"
+            ]
+          },
+          {
+            "objectiveId": "OBJ-000010",
+            "creditKey": "READ-TITLE-BODY-COPY",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "SRC-13",
+              "SRC-14"
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "SRC-01",
+        "url": "https://www.powerpyx.com/gta-6-prologue-walkthrough/",
+        "claimSummary": "Opening mission interactions and tutorial sequence.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "POWERPYX"
+      },
+      {
+        "sourceId": "SRC-02",
+        "url": "https://missionkey.io/gtavi/story/chapter-1/prologue/",
+        "claimSummary": "Cellmate dialogue and crossword interaction shown in gameplay.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "MISSIONKEY"
+      },
+      {
+        "sourceId": "SRC-03",
+        "url": "https://www.theleonida.com/guides/gta-6-prologue-walkthrough",
+        "claimSummary": "Opening dialogue and crossword options independently documented.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "THELEONIDA"
+      },
+      {
+        "sourceId": "SRC-04",
+        "url": "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough",
+        "claimSummary": "Opening boat tutorial, stealth approach, optional trailer cash and animal study.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "POWERPYX"
+      },
+      {
+        "sourceId": "SRC-05",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/",
+        "claimSummary": "Stealth, optional cash and first return home.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "VGC"
+      },
+      {
+        "sourceId": "SRC-06",
+        "url": "https://allthings.how/gta-6-how-to-save-your-game-and-why-save-game-is-greyed-out/",
+        "claimSummary": "Manual saving becomes available after the opening sequence.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "ALLTHINGSHOW"
+      },
+      {
+        "sourceId": "SRC-07",
+        "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+        "claimSummary": "Main story and animal study requirements; 100 distinct animal entries.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "GTABASE"
+      },
+      {
+        "sourceId": "SRC-08",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "claimSummary": "Completion checklist and animal-study target.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "POWERPYX"
+      },
+      {
+        "sourceId": "SRC-09",
+        "url": "https://www.gtabase.com/gta-6/missions/gone-fishing",
+        "claimSummary": "Mission-specific optional trailer cash and professional approach.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "GTABASE"
+      },
+      {
+        "sourceId": "SRC-10",
+        "url": "https://www.gtabase.com/missions/gta-6/prologue",
+        "claimSummary": "Opening tutorial and automatic next mission.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "GTABASE"
+      },
+      {
+        "sourceId": "SRC-11",
+        "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations",
+        "claimSummary": "Reading locations and unique-title completion requirement; consult only the first safehouse entries.",
+        "accessDate": "2026-12-25",
+        "corroborationGroup": "POWERPYX"
+      },
+      {
+        "sourceId": "SRC-12",
+        "url": "https://raw.githubusercontent.com/fbritoferreira/gta6/main/public/data/locations.json",
+        "claimSummary": "Original map IDs and coordinates for two verified house reading locations.",
+        "accessDate": "2026-12-25",
+        "corroborationGroup": "OPENMAP"
+      },
+      {
+        "sourceId": "SRC-13",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "claimSummary": "Published completion checklist reports reading 30 distinct titles.",
+        "accessDate": "2026-12-25",
+        "corroborationGroup": "POWERPYX"
+      },
+      {
+        "sourceId": "SRC-14",
+        "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+        "claimSummary": "Independent completion checklist; verify observed progress in game.",
+        "accessDate": "2026-12-25",
+        "corroborationGroup": "GTABASE"
+      }
+    ],
+    "coverage": [
+      {
+        "scope": "Opening sequence",
+        "result": "verified included",
+        "reason": "Two opening story missions, two temporary optional experiences and first free-roam manual-save checkpoint."
+      },
+      {
+        "scope": "Animals studied",
+        "result": "unresolved",
+        "reason": "Target independently reported; actual distinct entries are not yet observed and cannot be credited from mission completion."
+      },
+      {
+        "scope": "Official completion catalog",
+        "result": "unresolved",
+        "reason": "Only relevant early requirement rules verified in this release; game percentage remains user-reported."
+      },
+      {
+        "scope": "Later chapter coverage",
+        "result": "unresolved",
+        "reason": "Broader category and dynamic encounter availability research remains incomplete; no future stage data bundled."
+      },
+      {
+        "scope": "Map connections",
+        "result": "verified included",
+        "reason": "Two exact reading-copy IDs linked to Journey. Three other house copies have text directions; direct upstream identity validation pending."
+      },
+      {
+        "scope": "First home exploration",
+        "result": "verified included",
+        "reason": "Five distinct readable titles, credited only after confirmation. No future mission details included."
+      }
+    ]
+  }
+};</script><script>/* Native World Atlas: separate geography, local discovery evidence, and verified released links. */
 (function(root){'use strict';
 const BASE='https://gta6.fbritoferreira.com', GEO='mobile/geojson/all.geojson', CATS='data/categories.json';
 const clone=x=>JSON.parse(JSON.stringify(x)), own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k), id=x=>typeof x==='string'&&/^[A-Za-z0-9][A-Za-z0-9_.:-]{0,159}$/.test(x)&&!['constructor','prototype'].includes(x), check=(x,m)=>{if(!x)throw Error(m)}, str=(v,max=12000)=>typeof v==='string'&&v.length<=max, stamp=()=>new Date().toISOString();
@@ -733,7 +1305,7 @@ function counts(s,points){let standard=0,standardFound=0,allFound=0,unknown=0;co
 root.AtlasEngine={BASE,GEO,CATS,manifest,snapshot,validateState,atlas,found,evidence,objectiveChange,setMark,counts};if(typeof module!=='undefined')module.exports=root.AtlasEngine;
 })(typeof window==='undefined'?globalThis:window);
 </script><script>/* Native, canvas-rendered web atlas; no iframe, no remote script, no personal data sent upstream. */
-(function(root){'use strict';const A=AtlasEngine,$=id=>document.getElementById(id),PREF='gta-vi-atlas-prefs-v1',BASE=A.BASE,clone=x=>JSON.parse(JSON.stringify(x));let api,scope='guided',data=null,loading=false,loadingEpoch=-1,selected=null,filtered=[],count=null,visible=false,limit=40,epoch=0,lastCheck=0,expanded=false,frame=0,tiles=new Map(),hit=[],sprites=null,stamp='',cacheWarning='',view={x:496,y:480,z:-1},p={style:'night',edition:'standard',hide:false,completion:false,district:'all',disabled:[],view:null,preferredScope:'guided',consented:false,summary:null};let status='Choose World Atlas to load the complete map.';
+(function(root){'use strict';const A=AtlasEngine,$=id=>document.getElementById(id),PREF='gta-vi-atlas-prefs-v1',BASE=A.BASE,clone=x=>JSON.parse(JSON.stringify(x));let api,scope='guided',data=null,loading=false,loadingEpoch=-1,selected=null,filtered=[],count=null,visible=false,limit=40,epoch=0,lastCheck=0,expanded=false,frame=0,tiles=new Map(),hit=[],sprites=null,stamp='',cacheWarning='',view={x:496,y:480,z:-1},p={style:'night',edition:'standard',hide:false,completion:false,district:'all',disabled:[],view:null,preferredScope:'guided',consented:false,summary:null};let status='Choose World Map to load the complete map.';
 const n=(tag,text,cls)=>{let a=document.createElement(tag);if(text!==undefined)a.textContent=text;if(cls)a.className=cls;return a},button=(text,fn)=>{const a=n('button',text);a.type='button';a.onclick=fn;return a},clamp=(x,l,h)=>Math.max(l,Math.min(h,x));const fmt=x=>x.toLocaleString('en-US');const canvas=()=> $('atlas-canvas');const say=s=>{status=s;$('atlas-update').textContent=s};const persist=()=>{try{if(scope==='full')p.view={...view};localStorage.setItem(PREF,JSON.stringify(p))}catch{say('Display settings could not be saved. Discoveries are unaffected.')}};
 function prefs(){try{const q=JSON.parse(localStorage.getItem(PREF)||'{}');if(q.consented===true){p.consented=true;if(q.summary&&['total','allFound','standard','standardFound'].every(k=>Number.isSafeInteger(q.summary[k])&&q.summary[k]>=0)&&q.summary.allFound<=q.summary.total&&q.summary.standardFound<=q.summary.standard&&q.summary.standard<=q.summary.total)p.summary=q.summary;if(['guided','chapter','full'].includes(q.preferredScope))p.preferredScope=q.preferredScope;}if(['day','night'].includes(q.style))p.style=q.style;if(['standard','all'].includes(q.edition))p.edition=q.edition;for(const k of ['hide','completion'])if(typeof q[k]==='boolean')p[k]=q[k];if(typeof q.district==='string')p.district=q.district;if(Array.isArray(q.disabled))p.disabled=q.disabled.filter(x=>typeof x==='string');if(q.view&&['x','y','z'].every(k=>Number.isFinite(q.view[k]))){view={x:clamp(q.view.x,0,1024),y:clamp(q.view.y,0,1024),z:clamp(q.view.z,-2,7)};p.view=view;view={x:496,y:480,z:-1};}}catch{}}
 function db(){return new Promise((ok,bad)=>{const req=indexedDB.open('gta-vi-atlas-cache-v1',1);req.onupgradeneeded=()=>req.result.createObjectStore('snapshots');req.onsuccess=()=>ok(req.result);req.onerror=()=>bad(req.error);req.onblocked=()=>bad(Error('Map cache blocked'));});}
@@ -742,18 +1314,18 @@ async function cachePut(value){const d=await db();try{await new Promise((ok,bad)
 async function fetchJSON(path,hash){const ctrl=new AbortController(),timeout=setTimeout(()=>ctrl.abort(),22000);try{const r=await fetch(BASE+'/'+path+(hash?'?v='+encodeURIComponent(hash):''),{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:ctrl.signal});if(!r.ok)throw Error('Map server returned '+r.status);const bytes=await r.arrayBuffer();if(bytes.byteLength>70000000)throw Error('Map resource exceeds safe size');if(hash){const digest=await crypto.subtle.digest('SHA-256',bytes);const hex=[...new Uint8Array(digest)].map(x=>x.toString(16).padStart(2,'0')).join('').slice(0,16);if(hex!==hash.toLowerCase())throw Error('Dataset changed during download. Try refresh again.');}return JSON.parse(new TextDecoder().decode(bytes));}finally{clearTimeout(timeout)}}
 function install(m,geo,cats){const d=A.snapshot(m,geo,cats);const old=data;data=d;const ids=new Set(d.points.map(x=>x.id));let additions=0,removed=0;if(old){const before=new Set(old.points.map(x=>x.id));additions=d.points.filter(x=>!before.has(x.id)).length;removed=old.points.filter(x=>!ids.has(x.id)).length;}const nextStamp=m.tiles?.[p.style]?.hash||m.generated;if(nextStamp!==stamp){stamp=nextStamp;tiles.clear();}sprites=null;return old?(additions||removed?`${fmt(additions)} added · ${fmt(removed)} retired. Existing discovery evidence retained.`:'Atlas up to date.'):'Latest validated atlas loaded.';}
 async function refresh(force=false){if(scope!=='full'||(loading&&loadingEpoch===epoch)||(!force&&Date.now()-lastCheck<60000&&data))return;loading=true;const e=epoch;loadingEpoch=e;lastCheck=Date.now();say('Checking for atlas updates…');try{if(!data){try{const c=await cacheGet();if(e!==epoch||scope!=='full')return;if(c){install(c.manifest,c.geo,c.cats);say('Showing last validated atlas while checking for updates…');rebuild(true);}}catch{cacheWarning='Local map cache unavailable.';}}const m=A.manifest(await fetchJSON('mobile/version.json'));if(e!==epoch||scope!=='full')return;const old=data;const sameGeo=old&&old.manifest.files[A.GEO]===m.files[A.GEO],sameCats=old&&old.manifest.files[A.CATS]===m.files[A.CATS];const [geo,cats]=await Promise.all([sameGeo?old.geo:fetchJSON(A.GEO,m.files[A.GEO]),sameCats?old.cats:fetchJSON(A.CATS,m.files[A.CATS])]);if(e!==epoch||scope!=='full')return;const delta=install(m,geo,cats);try{await cachePut({manifest:m,geo,cats});cacheWarning=''}catch{cacheWarning=' Local map cache could not be saved; progress is unaffected.'}if(e!==epoch||scope!=='full')return;say(`Atlas checked ${new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})} · source ${m.generated.slice(0,10)}. ${delta}${cacheWarning}`);rebuild(true);}catch(err){if(e!==epoch||scope!=='full')return;say(data?'Update unavailable. Showing last validated atlas; discoveries are safe. '+err.message:'Atlas unavailable. Retry when connected. Journey and progress remain usable. '+err.message);rebuild(true);}finally{if(loadingEpoch===e)loading=false;}}
-function guided(){const rows=[];const seen=new Set();for(const o of api.objectives()){for(const r of o.locationRefs){if(seen.has(r.upstreamId))continue;seen.add(r.upstreamId);const l=(o.discoveryLinks||[]).find(x=>x.markerId===r.upstreamId&&x.verificationState==='verified');rows.push({id:r.upstreamId,kind:o.primaryCategory,name:o.safeName,x:r.x,y:r.y,district:'',description:o.instructions,screenshot:r.screenshotRef,edition:'standard',meaning:l?.markMeaning||null,objective:o.objectiveId});}}return rows;}
+function guided(){const rows=[];const seen=new Set();for(const o of api.objectives(scope)){for(const r of o.locationRefs){if(seen.has(r.upstreamId))continue;seen.add(r.upstreamId);const l=(o.discoveryLinks||[]).find(x=>x.markerId===r.upstreamId&&x.verificationState==='verified');rows.push({id:r.upstreamId,kind:o.primaryCategory,name:o.safeName,x:r.x,y:r.y,district:'',description:o.instructions,screenshot:r.screenshotRef,edition:'standard',meaning:l?.markMeaning||null,objective:o.objectiveId});}}return rows;}
 function records(){return scope==='full'?(data?.points||[]):guided()}
 function kinds(){return scope==='full'?(data?.kinds||[]):[...new Set(guided().map(x=>x.kind))].map(k=>({key:k,name:k,group:'Released objectives',colour:'#ff82ae',completion:false}))}
 function pointFound(p){return p.meaning?A.found(api.state(),p):false}
 function rebuild(full=false){if(!visible||!api.state())return;const points=records(),pointIds=new Set(points.map(x=>x.id)),ks=kinds(),km=new Map(ks.map(k=>[k.key,k]));const fullAtlas=scope==='full';count=fullAtlas&&data?A.counts(api.state(),points):null;const eligible=points.filter(x=>!fullAtlas||p.edition==='all'||x.edition==='standard');const scopeCounts=A.counts(api.state(),eligible);const q=$('atlas-search').value.trim().toLowerCase();const words=q.split(/\s+/).filter(Boolean);filtered=eligible.filter(x=>(!fullAtlas||!p.disabled.includes(x.kind))&&(!fullAtlas||p.district==='all'||x.district===p.district)&&(!p.hide||!pointFound(x))&&(!fullAtlas||!p.completion||km.get(x.kind)?.completion)&&words.every(w=>`${x.name} ${x.kind} ${km.get(x.kind)?.name||''} ${x.district} ${x.type||''} ${x.description||''}`.toLowerCase().includes(w)));
-$('atlas-total').textContent=count?`${fmt(count.allFound)} / ${fmt(count.total)} world discoveries`:'World discoveries: '+(fullAtlas?'not loaded':'open World Atlas');$('atlas-visible').textContent=fmt(filtered.length)+' shown';$('real-map-note').textContent=fullAtlas?(count?`${fmt(count.standardFound)} / ${fmt(count.standard)} Standard Edition · ${fmt(count.unknown)} eligibility unknown${Object.keys(A.atlas(api.state()).manual).filter(id=>!pointIds.has(id)).length?' · historical or unmatched records retained':''}`:'Full map data is loading or unavailable.'):(points.length?'Only released, researched map references are shown.':'Opening missions use in-game navigation. No verified map pins are required yet.');$('atlas-refresh').disabled=!fullAtlas;$('atlas-scope').value=scope;$('atlas-style').textContent=p.style==='night'?'Day map':'Night map';$('atlas-hide').checked=p.hide;$('atlas-completion').checked=p.completion;$('atlas-edition').value=p.edition;for(const id of ['atlas-edition','atlas-district','atlas-completion','atlas-show-all','atlas-hide-all'])$(id).disabled=!fullAtlas;
+$('atlas-total').textContent=count?`${fmt(count.allFound)} / ${fmt(count.total)} world discoveries`:'World discoveries: '+(fullAtlas?'not loaded':'open World Map');$('atlas-visible').textContent=fmt(filtered.length)+' shown';$('real-map-note').textContent=fullAtlas?(count?`${fmt(count.standardFound)} / ${fmt(count.standard)} Standard Edition · ${fmt(count.unknown)} eligibility unknown${Object.keys(A.atlas(api.state()).manual).filter(id=>!pointIds.has(id)).length?' · historical or unmatched records retained':''}`:'Full map data is loading or unavailable.'):(points.length?'Only released, researched map references are shown.':'Opening missions use in-game navigation. No verified map pins are required yet.');$('atlas-refresh').disabled=!fullAtlas;$('atlas-scope').value=scope;$('atlas-style').textContent=p.style==='night'?'Day map':'Night map';$('atlas-hide').checked=p.hide;$('atlas-completion').checked=p.completion;$('atlas-edition').value=p.edition;for(const id of ['atlas-edition','atlas-district','atlas-completion','atlas-show-all','atlas-hide-all'])$(id).disabled=!fullAtlas;
 if(full){const ds=[...new Set(points.map(x=>x.district).filter(Boolean))].sort();$('atlas-district').replaceChildren(...[['all','All districts'],...ds.map(x=>[x,x+' · '+fmt(scopeCounts.byDistrict[x]?.found||0)+'/'+fmt(scopeCounts.byDistrict[x]?.total||0)])].map(([v,t])=>{const a=n('option',t);a.value=v;return a}));$('atlas-district').value=ds.includes(p.district)?p.district:'all';if(!ds.includes(p.district))p.district='all';const holder=$('atlas-categories'),opened=new Set([...holder.querySelectorAll('details[open]')].map(x=>x.dataset.group));holder.replaceChildren();if(fullAtlas){for(const g of [...new Set(ks.map(k=>k.group))]){const dd=n('details');dd.dataset.group=g;dd.open=opened.has(g);const gk=ks.filter(k=>k.group===g);const total=gk.reduce((a,k)=>a+(scopeCounts.byKind[k.key]?.total||0),0),done=gk.reduce((a,k)=>a+(scopeCounts.byKind[k.key]?.found||0),0);dd.append(n('summary',g+` · ${fmt(done)}/${fmt(total)}`));for(const k of gk){const l=n('label'),ck=n('input');ck.type='checkbox';ck.checked=!p.disabled.includes(k.key);ck.onchange=()=>{p.disabled=ck.checked?p.disabled.filter(x=>x!==k.key):[...p.disabled,k.key];limit=40;persist();rebuild(true)};const dot=n('i',undefined,'atlas-bullet');dot.style.background=k.colour;const c=scopeCounts.byKind[k.key]||{found:0,total:0};l.append(ck,dot,n('span',`${k.name} · ${fmt(c.found)}/${fmt(c.total)}`));dd.append(l)}holder.append(dd)}}}
 if(count){p.summary={total:count.total,allFound:count.allFound,standard:count.standard,standardFound:count.standardFound,sourceDate:data.manifest.generated.slice(0,10)};persist();}renderList();if(selected){const pt=points.find(x=>x.id===selected);if(pt)card(pt);else closeCard()}schedule();api.onCount(count);}
 function renderList(){const box=$('atlas-list');box.replaceChildren();for(const pt of filtered.slice(0,limit)){const b=button((pointFound(pt)?'✓ ':'')+pt.name+(pt.district?' · '+pt.district:''),()=>select(pt));box.append(b)}if(!filtered.length)box.append(n('p',scope==='full'&&!data?'No atlas data loaded.':'No locations match this view.','muted'));$('atlas-more').hidden=filtered.length<=limit;$('atlas-more').textContent=`Show more (${fmt(Math.min(limit,filtered.length))} of ${fmt(filtered.length)})`;}
 function closeCard(){selected=null;$('atlas-card').hidden=true;$('atlas-card').replaceChildren();schedule()}
 function select(pt){selected=pt.id;if(Number.isFinite(pt.x)&&Number.isFinite(pt.y)){view.x=pt.x;view.y=pt.y;view.z=Math.max(view.z,3);persist()}card(pt);schedule();}
-function card(pt){const box=$('atlas-card');box.hidden=false;box.replaceChildren();const top=n('div',undefined,'row');top.append(n('h3',pt.name),button('Close',closeCard));box.append(top,n('small',[pt.district,pt.kind,pt.edition==='ultimate'?'Ultimate Edition':pt.edition==='unknown'?'Edition unverified':'Standard Edition'].filter(Boolean).join(' · ')));if(pt.description)box.append(n('p',pt.description));if(pt.screenshot){const img=n('img');img.alt='Location reference';img.loading='lazy';img.referrerPolicy='no-referrer';img.src=pt.screenshot;img.onerror=()=>{img.replaceWith(n('p','Reference image unavailable.','muted'))};box.append(img)}if(scope==='full')box.append(n('small','Chapter availability and official completion eligibility are not implied by this marker.'));if(pt.meaning){const done=pointFound(pt);const b=button(done?'✓ Recorded · undo':'Mark '+pt.meaning,()=>{try{api.mark(pt,!done);say(done?'Discovery correction saved.':'Discovery saved.');rebuild(true)}catch(e){say(e.message)}});b.className=done?'':'primary';box.append(b);}else box.append(n('p','Context marker only. Complete the associated objective in Journey.','muted'));if(scope==='full'&&data){const nearby=button('Next nearby undiscovered',()=>{let best=null,dist=Infinity;for(const p of filtered){if(p.id===pt.id||p.kind!==pt.kind||pointFound(p))continue;const d=(p.x-pt.x)**2+(p.y-pt.y)**2;if(d<dist){dist=d;best=p}}if(best)select(best);else say('No other undiscovered locations in this filtered category.')});box.append(nearby)}if(pt.objective)box.append(button('Open Journey objective',()=>api.goObjective(pt.objective)));}
+function card(pt){const box=$('atlas-card');box.hidden=false;box.replaceChildren();const top=n('div',undefined,'row');top.append(n('h3',pt.name),button('Close',closeCard));box.append(top,n('small',[pt.district,pt.kind,pt.edition==='ultimate'?'Ultimate Edition':pt.edition==='unknown'?'Edition unverified':'Standard Edition'].filter(Boolean).join(' · ')));if(pt.description)box.append(n('p',pt.description));if(pt.screenshot){const img=n('img');img.alt='Location reference';img.loading='lazy';img.referrerPolicy='no-referrer';img.src=pt.screenshot;img.onerror=()=>{img.replaceWith(n('p','Reference image unavailable.','muted'))};box.append(img)}if(scope==='full')box.append(n('small','Chapter availability and official completion eligibility are not implied by this marker.'));if(pt.meaning){const done=pointFound(pt);const read=api.state().package.records.objectives.some(o=>o.safeName.startsWith('Read ')&&(o.discoveryLinks||[]).some(l=>l.markerId===pt.id&&l.verificationState==='verified'&&l.markMeaning===pt.meaning));if(read)box.append(n('p','Record this copy only after actually reading it in game, not just visiting it.','muted'));const b=button(done?'✓ Recorded · undo':read?'Mark read':'Mark '+pt.meaning,()=>{try{api.mark(pt,!done);say(done?'Discovery correction saved.':'Discovery saved.');rebuild(true)}catch(e){say(e.message)}});b.className=done?'':'primary';box.append(b);}else box.append(n('p','Context marker only. Complete the associated objective in Journey.','muted'));if(scope==='full'&&data){const nearby=button('Next nearby undiscovered',()=>{let best=null,dist=Infinity;for(const p of filtered){if(p.id===pt.id||p.kind!==pt.kind||pointFound(p))continue;const d=(p.x-pt.x)**2+(p.y-pt.y)**2;if(d<dist){dist=d;best=p}}if(best)select(best);else say('No other undiscovered locations in this filtered category.')});box.append(nearby)}if(pt.objective)box.append(button('Open Journey objective',()=>api.goObjective(pt.objective)));}
 function schedule(){if(!visible||frame)return;frame=requestAnimationFrame(()=>{frame=0;draw()})}
 function reset(){const r=canvas().getBoundingClientRect();view={x:496,y:480,z:clamp(Math.log2(Math.min(r.width/710,r.height/680)),-2,7)};persist();schedule()}
 function tile(style,z,x,y){const key=[style,z,x,y,stamp].join('/');let t=tiles.get(key);if(!t){if(tiles.size>180)tiles.delete(tiles.keys().next().value);const img=new Image();t={img,ok:false,failed:false};tiles.set(key,t);img.onload=()=>{t.ok=true;schedule()};img.onerror=()=>{t.failed=true;schedule()};img.referrerPolicy='no-referrer';img.src=`${BASE}/${z<0?'tiles-low':'tiles'}/${style}/${z}/${z},${y},${x}.webp`+(stamp?'?v='+encodeURIComponent(stamp):'');}return t;}
@@ -762,9 +1334,9 @@ function draw(){if(!visible)return;const c=canvas(),r=c.getBoundingClientRect(),
 function zoom(delta,x,y){const r=canvas().getBoundingClientRect();x=x??r.width/2;y=y??r.height/2;const old=2**view.z,nz=clamp(view.z+delta,-2,7),ns=2**nz;view.x=clamp(view.x+(x-r.width/2)*(1/old-1/ns),0,1024);view.y=clamp(view.y+(y-r.height/2)*(1/old-1/ns),0,1024);view.z=nz;schedule();}
 function tap(x,y){const r=canvas().getBoundingClientRect(),px=x-r.left,py=y-r.top;let best=null,dist=Infinity;for(const h of hit){const d=(px-h.x)**2+(py-h.y)**2;if(d<(h.rad+8)**2&&d<dist){best=h;dist=d}}if(!best)return;if(best.ps.length===1){select(best.ps[0]);return}if(view.z<6){view.x=best.ps.reduce((a,p)=>a+p.x,0)/best.ps.length;view.y=best.ps.reduce((a,p)=>a+p.y,0)/best.ps.length;zoom(1.5);persist()}else{const box=$('atlas-card');box.hidden=false;box.replaceChildren(n('h3','Locations at this point'),...best.ps.slice(0,100).map(p=>button(p.name,()=>select(p))),button('Close',closeCard));}}
 function pointerControls(){const c=canvas(),pts=new Map();let moved=false,start=null;const dist=()=>{const a=[...pts.values()];return a.length===2?Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y):0};c.addEventListener('pointerdown',e=>{c.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pts.size===1){moved=false;start={x:e.clientX,y:e.clientY}}else moved=true});c.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;const old=pts.get(e.pointerId),d=dist();pts.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pts.size===2&&d){const now=dist();if(now>0)zoom(Math.log2(now/d));moved=true}else if(pts.size===1){if(Math.hypot(e.clientX-start.x,e.clientY-start.y)>5)moved=true;if(moved){view.x=clamp(view.x-(e.clientX-old.x)/2**view.z,0,1024);view.y=clamp(view.y-(e.clientY-old.y)/2**view.z,0,1024);schedule()}}});c.addEventListener('pointerup',e=>{pts.delete(e.pointerId);if(!moved&&pts.size===0)tap(e.clientX,e.clientY);if(!pts.size)persist()});c.addEventListener('pointercancel',e=>{pts.delete(e.pointerId);persist()});c.addEventListener('wheel',e=>{e.preventDefault();const r=c.getBoundingClientRect();zoom(e.deltaY<0?.35:-.35,e.clientX-r.left,e.clientY-r.top);persist()},{passive:false});new ResizeObserver(schedule).observe(c);}
-let safeView=null;function switchScope(to){if(to==='full'&&scope!=='full'&&!p.consented&&!confirm('World Atlas may reveal future locations, activities and story-related map descriptions. Open the full map?')){$('atlas-scope').value=scope;return}if(to==='full')p.consented=true;p.preferredScope=to;if(scope!=='full'&&to==='full'){safeView={...view};if(p.view)view={...p.view};}if(scope==='full'&&to!=='full'){p.view={...view};if(safeView)view={...safeView};}epoch++;scope=to;persist();closeCard();$('atlas-search').value='';limit=40;if(to!=='full'){say('Spoiler-safe view · released locations only.');}else{say('Loading world atlas…');}rebuild(true);if(to==='full')refresh(true);}
+let safeView=null;function switchScope(to){if(to==='full'&&scope!=='full'&&!p.consented&&!confirm('World Map may reveal future locations, activities and story-related map descriptions. Open the full map?')){$('atlas-scope').value=scope;return}if(to==='full')p.consented=true;p.preferredScope=to;if(scope!=='full'&&to==='full'){safeView={...view};if(p.view)view={...p.view};}if(scope==='full'&&to!=='full'){p.view={...view};if(safeView)view={...safeView};}epoch++;scope=to;persist();closeCard();$('atlas-search').value='';limit=40;if(to!=='full'){say('Spoiler-safe view · released locations only.');}else{say('Loading world atlas…');}rebuild(true);if(to==='full')refresh(true);}
 function show(forceGuided=false){const wasVisible=visible;visible=true;document.body.classList.add('atlas-tab-active');if(!viewInitialized){viewInitialized=true;reset()}if(forceGuided){if(scope!=='guided')switchScope('guided');}else if(!wasVisible&&scope==='guided'&&p.preferredScope!=='guided'&&(p.preferredScope!=='full'||p.consented)){switchScope(p.preferredScope);return} $('atlas-scope').value=scope;rebuild(true);if(scope==='full')refresh();schedule()}
-let viewInitialized=false;function hide(){visible=false;document.body.classList.remove('atlas-tab-active');epoch++;if(expanded)toggleFull();if(scope==='full'){p.view={...view};if(safeView)view={...safeView};}scope='guided';closeCard();$('atlas-search').value='';$('atlas-list').replaceChildren();$('atlas-categories').replaceChildren();$('atlas-district').replaceChildren(n('option','All districts'));$('atlas-total').textContent='World discoveries: open World Atlas';$('atlas-update').textContent='Spoiler-safe view.';$('real-map-note').textContent='Released locations only.';$('atlas-visible').textContent='';filtered=[];count=null;api.onCount(null);}
+let viewInitialized=false;function hide(){visible=false;document.body.classList.remove('atlas-tab-active');epoch++;if(expanded)toggleFull();if(scope==='full'){p.view={...view};if(safeView)view={...safeView};}scope='guided';closeCard();$('atlas-search').value='';$('atlas-list').replaceChildren();$('atlas-categories').replaceChildren();$('atlas-district').replaceChildren(n('option','All districts'));$('atlas-total').textContent='World discoveries: open World Map';$('atlas-update').textContent='Spoiler-safe view.';$('real-map-note').textContent='Released locations only.';$('atlas-visible').textContent='';filtered=[];count=null;api.onCount(null);}
 function toggleFull(){expanded=!expanded;$('atlas-surface').classList.toggle('atlas-expanded',expanded);$('atlas-full').textContent=expanded?'Exit full screen':'Full screen';schedule()}
 function focus(ref){const pt=guided().find(x=>x.id===ref.upstreamId);if(pt){switchScope('guided');select(pt);if(!Number.isFinite(pt.x))say('This released location has no verified map coordinates yet.');}}
 function init(a){api=a;prefs();pointerControls();$('atlas-scope').onchange=e=>switchScope(e.target.value);$('atlas-refresh').onclick=()=>refresh(true);$('atlas-style').onclick=()=>{p.style=p.style==='night'?'day':'night';stamp=data?.manifest.tiles?.[p.style]?.hash||'';tiles.clear();persist();rebuild()};$('atlas-reset').onclick=reset;$('atlas-full').onclick=toggleFull;$('atlas-plus').onclick=()=>{zoom(1);persist()};$('atlas-minus').onclick=()=>{zoom(-1);persist()};$('atlas-search').oninput=()=>{limit=40;rebuild()};for(const [id,k] of [['atlas-edition','edition'],['atlas-hide','hide'],['atlas-district','district'],['atlas-completion','completion']])$(id).onchange=e=>{p[k]=e.target.type==='checkbox'?e.target.checked:e.target.value;limit=40;persist();rebuild(true)};$('atlas-show-all').onclick=()=>{p.disabled=[];p.district='all';p.completion=false;p.hide=false;$('atlas-search').value='';persist();rebuild(true)};$('atlas-hide-all').onclick=()=>{p.disabled=kinds().map(k=>k.key);persist();rebuild(true)};$('atlas-more').onclick=()=>{limit+=40;renderList()};setInterval(()=>{if(visible&&scope==='full'&&!document.hidden)refresh()},300000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&visible&&scope==='full')refresh()});}
@@ -773,16 +1345,18 @@ root.NativeAtlas={init,show,hide,focus,update:()=>{if(visible)rebuild(true);else
 </script><script>/* Primary released-stage gameplay interface. Legacy demo remains isolated. */
 (function(){'use strict';
 const E=StageEngine,$=id=>document.getElementById(id),KEY='gta-vi-m3-package-stage-v1', PREF='gta-vi-m5-real-prefs-v1';
-const nav=[...document.querySelectorAll('[data-tab]')];let state=null,raw=null,blocked=false,active=false,tab='home',proposal=null,restoreProposal=null,focusId=null;let prefs={stage:'all',category:'all',hide:true,instructions:true};
+const nav=[...document.querySelectorAll('[data-tab]')];let state=null,raw=null,blocked=false,active=false,tab='home',proposal=null,restoreProposal=null,focusId=null;let prefs={chapter:'all',stage:'all',category:'all',hide:true,instructions:true};
 const n=(tag,text,cls)=>{const a=document.createElement(tag);if(text!==undefined)a.textContent=text;if(cls)a.className=cls;return a};const button=(text,fn,cls)=>{const a=n('button',text,cls);a.type='button';a.onclick=fn;return a};const link=(text,url)=>{const a=n('a',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a};const msg=(text,bad=false)=>{$('real-message').textContent=text;$('real-message').className=bad?'error':'muted'};const safe=fn=>()=>{try{fn()}catch(e){msg(e.message,true)}};
 const categories=()=>[...new Set(state.package.records.objectives.map(o=>o.primaryCategory))];const ordered=()=>[...state.package.records.objectives].sort((a,b)=>state.package.records.stages.find(s=>s.stageId===a.stageId).stageOrder-state.package.records.stages.find(s=>s.stageId===b.stageId).stageOrder||a.routeOrder-b.routeOrder);
 const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
 function validateState(s){if(!s||s.schema!==1||s.kind!=='stage'||s.package.packageKind!=='stage'||!s.status||!s.unknown||!Array.isArray(s.history)||!Number.isSafeInteger(s.revision)||s.revision<0)throw Error('Invalid real workspace');if(s.history.some(h=>!h||typeof h!=='object'||Array.isArray(h)||typeof h.action!=='string'))throw Error('Invalid change history');E.validate(s.package);if(!/^[A-Za-z0-9][A-Za-z0-9-]{0,79}$/.test(s.playthrough)||!/^\d{3,}$/.test(s.baseMasterRevision)||! /^[A-Za-z0-9][A-Za-z0-9-]{0,79}$/.test(s.save)||s.playthrough.startsWith('PKDEMO-')||s.save.startsWith('PKDEMO-'))throw Error('Invalid real save context');if(Object.keys(s.status).length!==s.package.records.objectives.length||s.package.records.objectives.some(o=>!own(s.status,o.objectiveId)||!E.statuses.includes(s.status[o.objectiveId])))throw Error('Invalid saved statuses');if(Object.entries(s.unknown).some(([id,v])=>!/^OBJ-[A-Z0-9-]+$/.test(id)||own(s.status,id)||!E.statuses.includes(v)))throw Error('Invalid unmatched records');if(s.official!==null&&(!s.official||typeof s.official.value!=='number'||!Number.isFinite(s.official.value)||s.official.value<0||s.official.value>100||s.official.save!==s.save||typeof s.official.source!=='string'||!s.official.source.trim()||!Number.isFinite(Date.parse(s.official.at))))throw Error('Invalid official observation');AtlasEngine.validateState(s);return s;}
 function load(){try{raw=localStorage.getItem(KEY);state=raw?validateState(JSON.parse(raw)):null;blocked=false}catch(e){state=null;blocked=true;msg('Real progress could not be read. Existing data was not overwritten. '+e.message,true)}}
 function save(next){validateState(next);if(blocked)throw Error('Storage blocked; no changes committed.');if(localStorage.getItem(KEY)!==raw)throw Error('Progress changed in another tab. Reload before editing.');const text=JSON.stringify(next);localStorage.setItem(KEY,text);raw=text;state=next;proposal=null;restoreProposal=null;$('real-package-review').replaceChildren();$('real-restore-review').replaceChildren();$('real-output').hidden=true;render();msg('Progress saved on this device.');}
-function loadPrefs(){try{const p=JSON.parse(localStorage.getItem(PREF)||'{}');for(const k of ['hide','instructions'])if(typeof p[k]==='boolean')prefs[k]=p[k];for(const k of ['stage','category'])if(typeof p[k]==='string')prefs[k]=p[k]}catch(e){msg('Display preferences could not be restored; progress is unaffected.',true)}}
+function loadPrefs(){try{const p=JSON.parse(localStorage.getItem(PREF)||'{}');for(const k of ['hide','instructions'])if(typeof p[k]==='boolean')prefs[k]=p[k];for(const k of ['chapter','stage','category'])if(typeof p[k]==='string')prefs[k]=p[k]}catch(e){msg('Display preferences could not be restored; progress is unaffected.',true)}}
 function savePrefs(){try{localStorage.setItem(PREF,JSON.stringify(prefs))}catch(e){msg('Display preference not saved; progress is unaffected.',true)}}
-function start(){if(blocked)throw Error('Cannot start: existing real storage is unreadable.');load();if(blocked)throw Error('Cannot start: existing real storage is unreadable.');if(!state){if(!confirm('Start your brand-new Chapter 1 playthrough? This creates local objectives only; no PS5 progress is assumed.'))return;save(E.fresh(window.OPENING_STAGE,'01','SAVE-001','001'));}activate();}
+function canonical(x){return x&&typeof x==='object'?(Array.isArray(x)?'['+x.map(canonical).join(',')+']':'{'+Object.keys(x).sort().map(k=>JSON.stringify(k)+':'+canonical(x[k])).join(',')+'}'):JSON.stringify(x)}
+function installOpening(){if(state&&state.package.catalogRevision===1&&canonical(state.package)===canonical(window.OPENING_STAGE)){save(E.upgrade(state,window.OPENING_UPDATE));}}
+function start(){if(blocked)throw Error('Cannot start: existing real storage is unreadable.');load();if(blocked)throw Error('Cannot start: existing real storage is unreadable.');if(!state){if(!confirm('Start your brand-new Chapter 1 playthrough? This creates local objectives only; no PS5 progress is assumed.'))return;save(E.upgrade(E.fresh(window.OPENING_STAGE,'01','SAVE-001','001'),window.OPENING_UPDATE));}else installOpening();activate();}
 function activate(){active=true;$('welcome').hidden=true;$('app').hidden=true;$('more').hidden=true;$('real-app').hidden=false;$('real-entry').hidden=true;$('message').textContent='';// Move the existing appearance panel; its handlers and saved preferences remain intact.
 $('real-appearance').append($('theme').closest('.panel'));for(const b of nav){b.disabled=false;b.onclick=()=>navigate(b.dataset.tab)}render();navigate('home');}
 function navigate(t,forceGuided=false){const previous=tab;tab=t;for(const id of ['home','journey','map','completion','backup'])$('real-'+id).hidden=id!==t;for(const b of nav)b.setAttribute('aria-current',String(b.dataset.tab===t));if(t==='map')renderMap(forceGuided);else if(previous==='map')NativeAtlas.hide();if(t==='journey'&&focusId){const a=$('real-objectives').querySelector('[data-id="'+focusId+'"]');if(a)a.scrollIntoView({block:'start'});else window.scrollTo(0,0);focusId=null;}else window.scrollTo(0,0);}
@@ -790,21 +1364,21 @@ function metric(label,done,total){const a=n('div',undefined,'metric');a.append(n
 function change(id,to){try{const from=state.status[id];if(from===to){render();return}let ack=false;if(to==='Missed'){ack=confirm('Confirm this experience is irreversibly lost in this save?');if(!ack){render();return}}if(to==='Completed'&&E.audit(state,id).risks.length){ack=confirm('Unresolved exclusive opportunities remain. Only confirm if the mission or gate actually completed despite the warning.');if(!ack){render();return}}let reason='Explicit player confirmation';if(['Completed','Missed'].includes(from)){reason=prompt('Reason for correction','Correction');if(!reason||!reason.trim()){render();return}}save(AtlasEngine.objectiveChange(state,E.setStatus(state,id,to,reason,ack),id));}catch(e){render();msg(e.message,true)}}
 function selectOptions(sel,items,value){sel.replaceChildren(...items.map(([v,label])=>{const a=n('option',label);a.value=v;return a}));sel.value=items.some(([v])=>v===value)?value:items[0][0];return sel.value;}
 function render(){if(!state)return;const r=E.report(state),au=E.audit(state),objs=ordered(),stages=[...state.package.records.stages].sort((a,b)=>a.stageOrder-b.stageOrder),next=objs.find(o=>state.status[o.objectiveId]==='Not started'&&!au.locked.some(x=>x.objectiveId===o.objectiveId));const latest=objs.filter(o=>o.primaryCategory==='Main Mission'&&state.status[o.objectiveId]==='Completed').at(-1);$('real-next').replaceChildren(n('div','NEXT RECOMMENDED ACTION','eyebrow'),n('h2',next?next.safeName:'Review your checkpoint'),n('p',next?next.primaryCategory+' · '+state.status[next.objectiveId]:'No immediately available unstarted objective. Review waiting items and outstanding opportunities.','muted'),n('p',au.risks.length+' deadline reviews · '+au.waiting.length+' waiting',au.risks.length?'warning':'muted'));
-$('real-context').textContent='Chapter '+(next?.chapterId||stages.at(-1).chapterId).replace(/^C0*/,'')+' · '+state.playthrough+' · '+state.save;$('real-checkpoint').textContent='Last confirmed story mission: '+(latest?.safeName||'None');const official=metric('Official game completion',0,null);if(r.official)official.querySelector('strong').textContent=r.official.value+'%';$('real-metrics').replaceChildren(official,metric('Released guide',r.all.done,r.all.total),metric('Meaningful experiences',r.meaningful.done,r.meaningful.total),metric('Exclusive experiences',r.exclusive.done,r.exclusive.total));$('real-continue').onclick=()=>{if(next){prefs.stage=next.stageId;prefs.category='all';$('real-search').value='';savePrefs();render();focusId=next.objectiveId;}navigate('journey')};
-const audit=$('real-audit');audit.replaceChildren(n('div','MISSABLE GUARDIAN','eyebrow'),n('h2','Before you advance'));for(const x of au.risks){const st=state.status[x.objective.objectiveId];audit.append(n('p',x.objective.safeName+' · '+st+' — '+x.deadline.precautionText,'warning'))}if(!au.risks.length)audit.append(n('p','No recorded unresolved deadline risks in released content.','muted'));if(au.uncertain.length)audit.append(n('p','Research coverage is incomplete. This audit cannot guarantee that all opportunities have been identified.','muted'));audit.append(n('p',au.waiting.length+' waiting · '+au.recoverable.length+' recoverable outstanding','muted'));
-prefs.stage=selectOptions($('real-stage'),[['all','All released stages'],...stages.map(s=>[s.stageId,s.neutralHeading])],prefs.stage);prefs.category=selectOptions($('real-filter'),[['all','All categories'],['missable',"Don't Miss (all categories)"],...categories().map(x=>[x,x])],prefs.category);$('real-hide').checked=prefs.hide;$('real-instructions').checked=prefs.instructions;const search=$('real-search').value.toLowerCase();const list=$('real-objectives');list.replaceChildren();for(const st of stages){if(prefs.stage!=='all'&&prefs.stage!==st.stageId)continue;const rows=objs.filter(o=>o.stageId===st.stageId).filter(o=>(prefs.category==='all'||prefs.category==='missable'&&o.dontMiss||o.primaryCategory===prefs.category)&&(!prefs.hide||!['Completed','Skipped'].includes(state.status[o.objectiveId]))&&(`${o.safeName} ${o.primaryCategory} ${o.instructions} ${o.objectiveId}`.toLowerCase().includes(search)));list.append(n('h3',st.neutralHeading));for(const o of rows){const a=n('article',undefined,'objective');a.dataset.status=state.status[o.objectiveId];a.dataset.id=o.objectiveId;const row=n('div',undefined,'row'),ck=n('input');ck.type='checkbox';ck.checked=state.status[o.objectiveId]==='Completed';ck.setAttribute('aria-label','Complete '+o.objectiveId);ck.onchange=()=>{if(ck.checked)change(o.objectiveId,'Completed');else{ck.checked=true;sel.focus();msg('Choose a status below to correct completion.')}};const touch=n('label',undefined,'check-touch');touch.append(ck);const title=n('div',undefined,'grow');title.append(n('small',o.objectiveId+' · '+o.primaryCategory),n('h3',o.safeName));row.append(touch,title);a.append(row);if(o.dontMiss)a.append(n('p','Don’t Miss · review before progressing','warning'));if(au.locked.some(x=>x.objectiveId===o.objectiveId)&&state.status[o.objectiveId]!=='Completed')a.append(n('p','Prerequisite outstanding','warning'));for(const d of o.deadlineRefs)if(state.status[o.objectiveId]!=='Completed')a.append(n('p',d.precautionText,'warning'));if(o.evidenceState!=='verified')a.append(n('p','Evidence: '+o.evidenceState,'warning'));const details=n('details',undefined,'objective-instructions');details.open=prefs.instructions;details.append(n('summary','Gameplay instructions'),n('p',o.instructions));a.append(details);if(o.locationRefs.length){const d=n('details');d.append(n('summary','Map & reference'));for(const ref of o.locationRefs){d.append(button('View on integrated map',()=>{prefs.stage=o.stageId;savePrefs();render();navigate('map',true);showLocation(ref)},'primary'));if(ref.screenshotRef)d.append(button('View reference',()=>{navigate('map',true);showLocation(ref)}))}a.append(d)}if(o.sourceRefs.length){const d=n('details');d.append(n('summary','Research sources · may contain spoilers'));for(const id of o.sourceRefs){const src=state.package.records.sources.find(x=>x.sourceId===id);d.append(n('p',src.claimSummary),link('Open source',src.url))}a.append(d)}const sel=n('select');sel.setAttribute('aria-label','Status '+o.objectiveId);selectOptions(sel,E.statuses.map(v=>[v,v]),state.status[o.objectiveId]);sel.onchange=()=>change(o.objectiveId,sel.value);a.append(sel);if(state.status[o.objectiveId]!=='Completed'&&(o.discoveryLinks||[]).length&&(o.discoveryLinks||[]).every(l=>AtlasEngine.evidence(state,l.markerId,l.markMeaning)))a.append(n('p','Associated discovery already recorded. Review and complete when available.','muted'));list.append(a);}if(!rows.length)list.append(n('p','No objectives match these filters.','muted'));}list.append(n('p','Later gameplay is concealed until a researched stage is released.','muted'));
-$('real-pending').replaceChildren(n('h2','Waiting and recoverable'),...(au.waiting.length?au.waiting.map(o=>n('p',o.safeName+' — '+(o.recheck||'Recheck condition unresolved.'))):[n('p','No waiting objectives.','muted')]),...au.recoverable.map(o=>n('p',o.safeName+' — recoverable')));
-$('real-progress-summary').replaceChildren(n('h2','Official game completion'),n('p',r.official?r.official.value+'% · reported '+r.official.at.slice(0,10)+' · '+r.official.source:'Not confirmed. Enter the percentage shown by your game, not a guide estimate.'));$('real-counts').replaceChildren(metric('Released objectives',r.all.done,r.all.total),metric('Meaningful',r.meaningful.done,r.meaningful.total),metric('Exclusive',r.exclusive.done,r.exclusive.total),metric('Main missions',objs.filter(o=>o.primaryCategory==='Main Mission'&&state.status[o.objectiveId]==='Completed').length,objs.filter(o=>o.primaryCategory==='Main Mission').length));$('real-status-counts').textContent=E.statuses.map(v=>v+': '+Object.values(state.status).filter(x=>x===v).length).join(' · ');$('real-groups').replaceChildren(n('h2','Released completion requirements'),...r.groups.map(g=>n('p',g.name+': '+(g.fulfilled===null?'Unresolved':Math.min(g.raw,g.threshold)+' / '+g.threshold)+' verified '+g.unit)),n('p','Only verified qualification records count here. No automatic credit for animal discoveries or story completion. This is not the full game checklist.','muted'));$('real-coverage').replaceChildren(n('h2','Research coverage'),...state.package.records.coverage.map(c=>n('p',c.scope+' · '+c.result+' — '+c.reason,c.result==='unresolved'?'warning':'muted')));$('real-save-context').textContent=state.playthrough+' · '+state.save+' · catalog '+state.package.catalogRevision+' · progress revision '+state.revision+' · '+Object.keys(state.unknown).length+' unmatched IDs';$('real-history').replaceChildren(...(state.history.length?state.history.slice(-10).reverse().map(h=>n('p',[h.id,h.from&&h.to?h.from+' → '+h.to:h.action,h.reason||h.detail].filter(Boolean).join(' · '),'line')):[n('p','No changes recorded.','muted')]));if(active&&tab==='map')renderMap();else if(active)NativeAtlas.update();}
+$('real-context').textContent='Chapter '+(next?.chapterId||stages.at(-1).chapterId).replace(/^C0*/,'')+' · '+state.playthrough+' · '+state.save;$('real-checkpoint').textContent='Last confirmed story mission: '+(latest?.safeName||'None');const official=metric('Official game completion',0,null);if(r.official)official.querySelector('strong').textContent=r.official.value+'%';$('real-metrics').replaceChildren(official,metric('Walkthrough',r.all.done,r.all.total),metric('Experiences',r.meaningful.done,r.meaningful.total),metric('Exclusive experiences',r.exclusive.done,r.exclusive.total));$('real-continue').onclick=()=>{if(next){prefs.chapter=next.chapterId;prefs.stage=next.stageId;prefs.category='all';$('real-search').value='';savePrefs();render();focusId=next.objectiveId;}navigate('journey')};
+const audit=$('real-audit');audit.replaceChildren(n('div',"DON’T MISS",'eyebrow'),n('h2','Before you continue'));for(const x of au.risks){const st=state.status[x.objective.objectiveId];audit.append(n('p',x.objective.safeName+' · '+st+' — '+x.deadline.precautionText,'warning'))}if(!au.risks.length)audit.append(n('p','No recorded unresolved deadline risks in released content.','muted'));if(au.uncertain.length)audit.append(n('p','Research coverage is incomplete. This audit cannot guarantee that all opportunities have been identified.','muted'));audit.append(n('p',au.waiting.length+' waiting · '+au.recoverable.length+' recoverable outstanding','muted'));
+prefs.chapter=selectOptions($('real-chapter'),[['all','All released chapters'],...[...new Set(stages.map(s=>s.chapterId))].map(id=>[id,/^C0*\d+$/.test(id)?'Chapter '+id.replace(/^C0*/,''):id])],prefs.chapter);const chosenStages=stages.filter(s=>prefs.chapter==='all'||s.chapterId===prefs.chapter);prefs.stage=selectOptions($('real-stage'),[['all','All released stages'],...chosenStages.map(s=>[s.stageId,s.neutralHeading])],prefs.stage);prefs.category=selectOptions($('real-filter'),[['all','All categories'],['missable',"Don't Miss (all categories)"],...categories().map(x=>[x,x])],prefs.category);$('real-hide').checked=prefs.hide;$('real-instructions').checked=prefs.instructions;const search=$('real-search').value.toLowerCase();const list=$('real-objectives');list.replaceChildren();for(const st of chosenStages){if(prefs.stage!=='all'&&prefs.stage!==st.stageId)continue;const rows=objs.filter(o=>o.stageId===st.stageId).filter(o=>(prefs.category==='all'||prefs.category==='missable'&&o.dontMiss||o.primaryCategory===prefs.category)&&(!prefs.hide||!['Completed','Skipped'].includes(state.status[o.objectiveId]))&&(`${o.safeName} ${o.primaryCategory} ${o.instructions} ${o.objectiveId}`.toLowerCase().includes(search)));list.append(n('h3',st.neutralHeading));for(const o of rows){const a=n('article',undefined,'objective');a.dataset.status=state.status[o.objectiveId];a.dataset.id=o.objectiveId;const row=n('div',undefined,'row'),ck=n('input');ck.type='checkbox';ck.checked=state.status[o.objectiveId]==='Completed';ck.setAttribute('aria-label','Complete '+o.objectiveId);ck.onchange=()=>{if(ck.checked)change(o.objectiveId,'Completed');else{ck.checked=true;sel.focus();msg('Choose a status below to correct completion.')}};const touch=n('label',undefined,'check-touch');touch.append(ck);const title=n('div',undefined,'grow');title.append(n('small',o.objectiveId+' · '+o.primaryCategory),n('h3',o.safeName));row.append(touch,title);a.append(row);if(o.dontMiss)a.append(n('p','Don’t Miss · review before progressing','warning'));if(au.locked.some(x=>x.objectiveId===o.objectiveId)&&state.status[o.objectiveId]!=='Completed')a.append(n('p','Prerequisite outstanding','warning'));for(const d of o.deadlineRefs)if(state.status[o.objectiveId]!=='Completed')a.append(n('p',d.precautionText,'warning'));if(o.evidenceState!=='verified')a.append(n('p','Evidence: '+o.evidenceState,'warning'));const details=n('details',undefined,'objective-instructions');details.open=prefs.instructions;details.append(n('summary','Gameplay instructions'),n('p',o.instructions));a.append(details);if(o.locationRefs.length&&o.prerequisiteRefs.every(id=>state.status[id]==='Completed')){const d=n('details');d.append(n('summary','Map & reference'));for(const ref of o.locationRefs){d.append(button('View on integrated map',()=>{prefs.chapter=o.chapterId;prefs.stage=o.stageId;savePrefs();render();navigate('map',true);showLocation(ref)},'primary'));if(ref.screenshotRef)d.append(button('View reference',()=>{navigate('map',true);showLocation(ref)}))}a.append(d)}if(o.sourceRefs.length){const d=n('details');d.append(n('summary','Research sources · may contain spoilers'));for(const id of o.sourceRefs){const src=state.package.records.sources.find(x=>x.sourceId===id);d.append(n('p',src.claimSummary),link('Open source',src.url))}a.append(d)}const sel=n('select');sel.setAttribute('aria-label','Status '+o.objectiveId);selectOptions(sel,E.statuses.map(v=>[v,v]),state.status[o.objectiveId]);sel.onchange=()=>change(o.objectiveId,sel.value);a.append(sel);if(state.status[o.objectiveId]!=='Completed'&&(o.discoveryLinks||[]).length&&(o.discoveryLinks||[]).every(l=>AtlasEngine.evidence(state,l.markerId,l.markMeaning)))a.append(n('p','Associated discovery already recorded. Review and complete when available.','muted'));list.append(a);}if(!rows.length)list.append(n('p','No objectives match these filters.','muted'));}list.append(n('p','Later gameplay is concealed until a researched stage is released.','muted'));
+$('real-pending').replaceChildren(n('h2','Pending activities'),...(au.waiting.length?au.waiting.map(o=>n('p',o.safeName+' — '+(o.recheck||'Recheck condition unresolved.'))):[n('p','No waiting objectives.','muted')]),...au.recoverable.map(o=>n('p',o.safeName+' — recoverable')));
+$('real-progress-summary').replaceChildren(n('h2','Official game completion'),n('p',r.official?r.official.value+'% · reported '+r.official.at.slice(0,10)+' · '+r.official.source:'Not confirmed. Enter the percentage shown by your game, not a guide estimate.'));$('real-counts').replaceChildren(metric('Released objectives',r.all.done,r.all.total),metric('Meaningful',r.meaningful.done,r.meaningful.total),metric('Exclusive',r.exclusive.done,r.exclusive.total),metric('Main missions',objs.filter(o=>o.primaryCategory==='Main Mission'&&state.status[o.objectiveId]==='Completed').length,objs.filter(o=>o.primaryCategory==='Main Mission').length));$('real-status-counts').textContent=E.statuses.map(v=>v+': '+Object.values(state.status).filter(x=>x===v).length).join(' · ');$('real-groups').replaceChildren(n('h2','100% checklist · released requirements'),...r.groups.map(g=>n('p',g.name+': '+(g.fulfilled===null?'Unresolved':Math.min(g.raw,g.threshold)+' / '+g.threshold)+' verified '+g.unit)),n('p','Only verified qualification records count here. No automatic credit for animal discoveries or story completion. This is not the full game checklist.','muted'));$('real-coverage').replaceChildren(n('h2','Research coverage'),...state.package.records.coverage.map(c=>n('p',c.scope+' · '+c.result+' — '+c.reason,c.result==='unresolved'?'warning':'muted')));$('real-save-context').textContent=state.playthrough+' · '+state.save+' · catalog '+state.package.catalogRevision+' · progress revision '+state.revision+' · '+Object.keys(state.unknown).length+' unmatched IDs';$('real-history').replaceChildren(...(state.history.length?state.history.slice(-10).reverse().map(h=>n('p',[h.id,h.from&&h.to?h.from+' → '+h.to:h.action,h.reason||h.detail].filter(Boolean).join(' · '),'line')):[n('p','No changes recorded.','muted')]));if(active&&tab==='map')renderMap();else if(active)NativeAtlas.update();}
 function showLocation(ref){NativeAtlas.focus(ref)}
 function renderMap(forceGuided=false){NativeAtlas.show(forceGuided)}
 function download(text,name,type='text/plain'){const u=URL.createObjectURL(new Blob([text],{type:type+';charset=utf-8'}));const a=n('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),2000)}
 $('real-official-set').onclick=safe(()=>{if($('real-percentage').value.trim()==='')throw Error('Enter observed percentage');save(E.setOfficial(state,Number($('real-percentage').value),$('real-percentage-source').value.trim()));});$('real-export').onclick=safe(()=>{$('real-output').hidden=false;$('real-output').value=E.exportText({...state,history:state.history.filter(h=>!h.action.startsWith('discovery '))});$('real-output').focus();$('real-output').select()});$('real-download').onclick=safe(()=>download(E.exportText({...state,history:state.history.filter(h=>!h.action.startsWith('discovery '))}),'GTA_VI_Progress.txt'));$('real-full-backup').onclick=safe(()=>download(JSON.stringify(state,null,2),'GTA_VI_Private_Workspace.json','application/json'));
-$('real-package-preview').onclick=safe(()=>{const box=$('real-package-review');box.replaceChildren();proposal=null;const text=$('real-package-text').value;if(text.length>2000000)throw Error('Package too large');const p=E.validate(JSON.parse(text));proposal=E.upgrade(state,p);box.append(n('p','Catalog '+p.catalogRevision+' · '+p.records.objectives.length+' released objectives. Existing progress stays unchanged.'));box.append(button('Install content update',safe(()=>{if(!proposal)throw Error('Preview again');if(!confirm('Release this researched stage now? This does not confirm story progress.'))return;save(proposal);$('real-package-text').value='';}), 'primary'));});$('real-package-text').oninput=()=>{proposal=null;$('real-package-review').replaceChildren()};$('real-package-file').onchange=async()=>{try{const f=$('real-package-file').files[0];if(!f)return;if(f.size>2000000)throw Error('Package too large');$('real-package-text').value=await f.text();$('real-package-text').oninput()}catch(e){msg(e.message,true)}};
+$('real-package-preview').onclick=safe(()=>{const box=$('real-package-review');box.replaceChildren();proposal=null;const text=$('real-package-text').value;if(text.length>2000000)throw Error('Package too large');const p=E.validate(JSON.parse(text));proposal=E.upgrade(state,p);box.append(n('p','Content revision '+p.catalogRevision+' · '+new Set(p.records.stages.map(s=>s.chapterId)).size+' released chapters · '+p.records.objectives.length+' objectives. Existing progress stays unchanged.'));box.append(button('Install content update',safe(()=>{if(!proposal)throw Error('Preview again');if(!confirm('Install this revealed content? This does not confirm story progress.'))return;save(proposal);$('real-package-text').value='';}), 'primary'));});$('real-package-text').oninput=()=>{proposal=null;$('real-package-review').replaceChildren()};$('real-package-file').onchange=async()=>{try{const f=$('real-package-file').files[0];if(!f)return;if(f.size>2000000)throw Error('Package too large');$('real-package-text').value=await f.text();$('real-package-text').oninput()}catch(e){msg(e.message,true)}};
 $('real-restore-text').oninput=()=>{restoreProposal=null;$('real-restore-review').replaceChildren()};$('real-restore-preview').onclick=safe(()=>{const box=$('real-restore-review');box.replaceChildren();restoreProposal=E.previewText(state,$('real-restore-text').value);if(!restoreProposal.changes.length){box.append(n('p','No status differences.'));return}for(const c of restoreProposal.changes){const l=n('label',undefined,'row line'),ck=n('input');ck.type='checkbox';ck.dataset.id=c.id;l.append(ck,n('span',c.id+' · '+(c.from??'unmatched')+' → '+c.to));box.append(l)}box.append(button('Apply selected status corrections',safe(()=>{const ids=[...box.querySelectorAll('input:checked')].map(x=>x.dataset.id);if(!ids.length)throw Error('Select changes explicitly');if(confirm('Confirm these corrections belong to this exact active save.')){let next=E.applyPreview(state,restoreProposal,ids);for(const id of ids)next=AtlasEngine.objectiveChange(state,next,id);save(next);}}),'primary'));});
-for(const [id,k] of [['real-stage','stage'],['real-filter','category'],['real-hide','hide'],['real-instructions','instructions']])$(id).onchange=()=>{prefs[k]=$(id).type==='checkbox'?$(id).checked:$(id).value;savePrefs();render()};$('real-search').oninput=render;$('real-start').onclick=safe(start);$('real-entry-demo').onclick=()=>{location.search='?demo=1'};$('real-demo').onclick=()=>{location.search='?demo=1'};$('real-world-open').onclick=()=>{navigate('map');if($('atlas-scope').value!=='full'){$('atlas-scope').value='full';$('atlas-scope').dispatchEvent(new Event('change'));}};
+for(const [id,k] of [['real-chapter','chapter'],['real-stage','stage'],['real-filter','category'],['real-hide','hide'],['real-instructions','instructions']])$(id).onchange=()=>{prefs[k]=$(id).type==='checkbox'?$(id).checked:$(id).value;if(k==='chapter')prefs.stage='all';savePrefs();render()};$('real-search').oninput=render;$('real-start').onclick=safe(start);$('real-entry-demo').onclick=()=>{location.search='?demo=1'};$('real-demo').onclick=()=>{location.search='?demo=1'};$('real-world-open').onclick=()=>{navigate('map');if($('atlas-scope').value!=='full'){$('atlas-scope').value='full';$('atlas-scope').dispatchEvent(new Event('change'));}};
 // Full playthrough backup recovery is explicit; never overwrite an existing workspace with a backup.
-$('real-recover-file').onchange=async()=>{try{const f=$('real-recover-file').files[0];if(!f)return;if(f.size>30000000)throw Error('Backup too large');load();if(blocked||state)throw Error('Existing real workspace present or unreadable. Use status reconciliation; no overwrite allowed.');const recovered=validateState(JSON.parse(await f.text()));if(!confirm('Restore playthrough backup '+recovered.playthrough+' / '+recovered.save+' with '+Object.keys(recovered.status).length+' released objectives? Confirm this is your correct active PS5 save.'))return;save(recovered);activate()}catch(e){msg(e.message,true)}};
-NativeAtlas.init({state:()=>state,objectives:()=>ordered().filter(o=>prefs.stage==='all'||prefs.stage===o.stageId),mark:(point,on)=>save(AtlasEngine.setMark(E,state,point,on)),goObjective:id=>{prefs.stage='all';prefs.category='all';prefs.hide=false;$('real-search').value='';savePrefs();render();focusId=id;navigate('journey')},onCount:c=>{const el=$('real-world-count');if(c){el.textContent=c.allFound.toLocaleString('en-US')+' / '+c.total.toLocaleString('en-US')+' atlas points · '+c.standardFound.toLocaleString('en-US')+' / '+c.standard.toLocaleString('en-US')+' Standard Edition · last checked';}else if(!el.textContent.includes('atlas points'))el.textContent='Open World Atlas to check the current map total.';}});
-loadPrefs();load();const demo=new URLSearchParams(location.search).get('demo')==='1';if(state&&!demo){activate()}else{$('real-entry').hidden=demo;$('real-start').textContent=state?'Continue playthrough':'Start Chapter 1';if(blocked)$('real-start').disabled=true;if(demo){$('pkg-mode').querySelector('option[value=stage]').disabled=true;const b=button('Return to real playthrough',()=>{location.search='?play=1'});$('message').after(b);}else{$('welcome').hidden=true;$('app').hidden=true;$('more').hidden=true;for(const b of nav)b.disabled=true;}}
+$('real-recover-file').onchange=async()=>{try{const f=$('real-recover-file').files[0];if(!f)return;if(f.size>30000000)throw Error('Backup too large');load();if(blocked||state)throw Error('Existing real workspace present or unreadable. Use status reconciliation; no overwrite allowed.');const recovered=validateState(JSON.parse(await f.text()));if(!confirm('Restore playthrough backup '+recovered.playthrough+' / '+recovered.save+' with '+Object.keys(recovered.status).length+' released objectives? Confirm this is your correct active PS5 save.'))return;save(recovered);installOpening();activate()}catch(e){msg(e.message,true)}};
+NativeAtlas.init({state:()=>state,objectives:scope=>ordered().filter(o=>(prefs.chapter==='all'||prefs.chapter===o.chapterId)&&(scope==='chapter'||prefs.stage==='all'||prefs.stage===o.stageId)&&o.prerequisiteRefs.every(id=>state.status[id]==='Completed')),mark:(point,on)=>save(AtlasEngine.setMark(E,state,point,on)),goObjective:id=>{prefs.chapter='all';prefs.stage='all';prefs.category='all';prefs.hide=false;$('real-search').value='';savePrefs();render();focusId=id;navigate('journey')},onCount:c=>{const el=$('real-world-count');if(c){el.textContent=c.allFound.toLocaleString('en-US')+' / '+c.total.toLocaleString('en-US')+' atlas points · '+c.standardFound.toLocaleString('en-US')+' / '+c.standard.toLocaleString('en-US')+' Standard Edition · last checked';}else if(!el.textContent.includes('atlas points'))el.textContent='Open World Map to check the current map total.';}});
+loadPrefs();load();const demo=new URLSearchParams(location.search).get('demo')==='1';if(state&&!demo){let issue=null;try{installOpening()}catch(e){issue=e.message}activate();if(issue)msg('Content update not installed; previous progress retained. '+issue,true)}else{$('real-entry').hidden=demo;$('real-start').textContent=state?'Continue playthrough':'Start Chapter 1';if(blocked)$('real-start').disabled=true;if(demo){$('pkg-mode').querySelector('option[value=stage]').disabled=true;const b=button('Return to real playthrough',()=>{location.search='?play=1'});$('message').after(b);}else{$('welcome').hidden=true;$('app').hidden=true;$('more').hidden=true;for(const b of nav)b.disabled=true;}}
 })();
 </script></body></html>
