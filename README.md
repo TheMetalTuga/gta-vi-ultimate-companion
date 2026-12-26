@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.11 Unified Home & Launch · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.12 Home Polish · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 

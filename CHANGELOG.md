@@ -1,5 +1,11 @@
 # GTA VI Companion — Release notes
 
+## v0.9.12 — Home Polish
+
+- Remove technical artwork badge from the Home hero; use a neutral chapter title before the confirmed unlock and the safe-house name only after it. Larger, simplified artwork viewer with a discreet accurate artwork credit.
+- Shorter Home labels, hidden empty checkpoint, clearer search/empty states, category headings without repeated prefixes, concise warnings and progress scope; Home update notices stay inline. Keep verified deadline warnings and every existing progress record.
+- Carry forward the dedicated README brand image; unchanged app icon, startup timings, map and gameplay/guide data.
+
 ## v0.9.11 — Unified Home & Launch
 
 - One shared original peach VI emblem, matching both icon sizes, splash, compact header and About; no added external dependency. Retain the 1.2-second cold-launch minimum and 280 ms fade.
