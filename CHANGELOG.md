@@ -1,5 +1,13 @@
 # GTA VI Companion — Release notes
 
+## v0.9.11 — Unified Home & Launch
+
+- One shared original peach VI emblem, matching both icon sizes, splash, compact header and About; no added external dependency. Retain the 1.2-second cold-launch minimum and 280 ms fade.
+- Enlarge existing local chapter illustration; no verified safe-house pin currently available. Correct old photograph attribution in About. Group existing scope-limited search results, replace shortcut glyphs with consistent vector icons and polish chapter progress.
+- Preview the next released instruction; keep featured deadline precaution in the hero and other warnings in Don’t Miss. Do not recommend an unresolved verified temporary/irreversible/chapter-exclusive opportunity after its linked gate is explicitly Completed; retain warning and status, never automatically mark Missed. No inferred chapter completion or new gameplay evidence.
+- Recent-history management removes individual visible entries or all history for the active playthrough only; save confirmations no longer float over instructions.
+- No gameplay catalog, guide, save schema, map engine or origin changes. Existing iOS icon refresh and live update activation require device confirmation.
+
 ## v0.9.10 — Safe-house Home
 
 - Replace external Florida photograph with embedded original Chapter 1 safe-house-inspired artwork, neutral fallback for Exploration Mode and unreleased artwork. Display chapter from confirmed mission history, not selected view or next recommendation.
