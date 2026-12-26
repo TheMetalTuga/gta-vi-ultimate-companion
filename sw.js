@@ -1,5 +1,5 @@
 /* Network-first app shell; no private state, map, or content response caching. */
-const VERSION='0.9.16', CACHE='gta-vi-ultimate-shell-'+VERSION;
+const VERSION='0.9.17', CACHE='gta-vi-ultimate-shell-'+VERSION;
 const base=new URL(self.registration.scope), shell=new URL('index.html',base).href;
 const files=['index.html','manifest.webmanifest','icon-192.png','icon-512.png'];
 const assets=new Set(files.slice(1).map(x=>new URL(x,base).href));

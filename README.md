@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.16 More & Settings · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.17 Premium World Atlas · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -19,7 +19,7 @@ The same original peach VI emblem is used by the iPhone app icon, cold-launch sp
 ## Features
 
 - Chronological walkthrough with five objective statuses and time-sensitive opportunities.
-- Native interactive World Map, live upstream data, day/night display, category filters and discovery counters.
+- Immersive native interactive map with floating search and controls, Map/List views, searchable category sheets and location details. Day/night and live upstream map data remain available.
 - Shared objective and map progress when a verified discovery is equivalent; ordinary visits never complete a mission.
 - Released chapter content updates from this repository, with version and integrity checks.
 - Separate official game completion, verified requirements and optional discoveries.
@@ -35,7 +35,7 @@ More groups Game Guide and Playthroughs, inline Theme and Text size, Backup & Re
 
 ## Connected Exploration
 
-Select a map pin and use Save location or Personal note. The map toolbar filters the current eligible scope to saved locations and notes. Nearby discoveries ranks up to 20 undiscovered eligible points from the current map center or a selected pin, within active filters. This is straight-line proximity in game map coordinates, not road routing or GPS. Regional progress in World shows eligible found/total by district; select a district to filter. World requires spoiler consent. Planning actions never record a discovery or advance story. Notes and bookmarks are private playthrough data included in full backups. Retired IDs remain in backup, even when absent from the current map.
+Select a map pin and use Save location or Personal note. The floating Saved control filters the current eligible scope to bookmarks and notes. Tap Set in-game position, then tap the map; Nearby ranks up to 20 eligible undiscovered points from that chosen point, the map center or a selected pin, within active filters. The manual position is temporary. The Categories sheet also filters released verified requirements and highlights Don’t Miss where supported; upstream 100% tags in World are not verified requirement credits. This is straight-line proximity in game map coordinates, not road routing or GPS. Map settings contains regional progress in World with eligible found/total by district; select a district to filter. World requires spoiler consent. Planning actions never record a discovery or advance story. Notes and bookmarks are private playthrough data included in full backups. Retired IDs remain in backup, even when absent from the current map.
 
 ## Use on iPhone
 

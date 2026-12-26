@@ -1,5 +1,11 @@
 # GTA VI Companion — Release notes
 
+## v0.9.17 — Premium World Atlas
+
+- Immersive map, floating search and controls, Map/List views, category and location sheets.
+- Manual in-game position and nearby discovery selection; no GPS or road routing.
+- Guided category filters and clearer marker hierarchy. Existing progress, data and scope rules preserved.
+
 ## v0.9.16 — More & Settings
 
 - Native-style grouped More menu with inline theme/text size, no spacing selector. Saved locations remain in Map; installation is under Help; Privacy and About have clear dedicated information.
