@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.18 Map Clarity · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.19 Wiki & Progress · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -28,10 +28,10 @@ The same original peach VI emblem is used by the iPhone app icon, cold-launch sp
 
 - Saved locations, private notes, nearby undiscovered locations and regional discovery breakdowns. Map scope, view and filters are remembered per playthrough.
 - Reference images where supplied by the map provider, with an in-app zoom viewer and retry.
-- Searchable Game Guide, contextual Journey links, independently versioned approved reference updates and compact More pages.
+- Dedicated searchable Wiki with category cards, Field Manual, contextual Journey/Map links and independently versioned approved reference updates. Full Progress is accessible from Home.
 - Branded local launch screen, adaptive Home, quick playthrough switching, named deadline warnings, interactive progress cards and private per-playthrough recent items.
 
-More groups Game Guide and Playthroughs, inline Theme and Text size, Backup & Restore, Updates, Help, Privacy and About. One update check covers the app, walkthrough and Game Guide. Backup filenames are dated; the last-export indicator records a download request, not a confirmed saved file. Saved locations remain in Map.
+More groups Playthroughs, inline Theme and Text size, Backup & Restore, Updates, Help, Privacy and About. One update check covers the app, walkthrough and Wiki. Backup filenames are dated; the last-export indicator records a download request, not a confirmed saved file. Saved locations remain in Map.
 
 ## Connected Exploration
 
@@ -80,7 +80,7 @@ Large private libraries now deduplicate identical catalog snapshots inside local
 
 ## Research references
 
-[Open GTA 6 Map](https://github.com/fbritoferreira/gta6) supplies the dynamic map. [GTA 6 HQ](https://github.com/xpbeats00-sudo/gta6-hq) is an additional research reference; no wiki data or artwork is copied. A curated Game Guide is available with six spoiler-safe starter topics, sourced independently; its approved reference entries are updated through this repository. The upstream wiki remains a research reference, not a bulk live import.
+[Open GTA 6 Map](https://github.com/fbritoferreira/gta6) supplies the dynamic map. [GTA 6 HQ](https://github.com/xpbeats00-sudo/gta6-hq) is an additional research reference; no wiki data or artwork is copied. A curated Wiki is available with six spoiler-safe starter topics, sourced independently; its approved reference entries are updated through this repository. The upstream wiki remains a research reference, not a bulk live import.
 
 ## Status and scope
 

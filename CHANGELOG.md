@@ -1,5 +1,11 @@
 # GTA VI Companion — Release notes
 
+## v0.9.19 — Wiki & Progress
+
+- Five tabs: Home, Journey, Map, Wiki, More. Full Progress remains available from Home with the existing metric drill-downs.
+- Native Wiki category cards, Field Manual, search and reference pages using the six existing approved entries; exact released eligible Journey and Map links only.
+- Remove redundant Game Guide menu entry; keep independent validated reference updates, stable IDs and existing cache. No upstream encyclopedia import or new gameplay evidence.
+
 ## v0.9.18 — Map Clarity
 
 - Day map by default, with a one-time migration of old implicit Night settings; future explicit style choices persist.
