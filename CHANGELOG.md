@@ -1,5 +1,17 @@
 # GTA VI Companion — Release notes
 
+## v0.9.9 — Home Artwork & Launch
+
+- Includes all v0.9.8 launch and Home refinements, plus a realistic Florida waterfront photo (C Watts, CC BY 2.0) loaded only when the Home hero is visible after launch. No external image blocks startup; original artwork remains the offline fallback. This is a real-world illustrative photo, not game imagery.
+- Custom generated artwork and bundled photo bytes could not be obtained in the development environment. The photo is referenced by its verified public thumbnail URL; live device loading remains unverified.
+- No gameplay, guide, save schema or other tab changes.
+
+## v0.9.8 — Launch & Home Refinement
+
+- Cold document launch holds the local splash for at least 1.2 seconds after its initial painted frame when visible, followed by a short fade. Core readiness is independent of external data. Four-second escape timer and reduced-motion handling; no resume animation.
+- Refined hero composition, prominent action, spacing, and compact warnings. Existing original decorative banner retained: realistic replacement artwork could not be generated.
+- No gameplay, guide, progress schema, app icon or map changes.
+
 ## v0.9.7 — Home & Launch Experience
 
 - Local branded launch overlay with reduced-motion support; no fixed delay or map/guide network dependency.
