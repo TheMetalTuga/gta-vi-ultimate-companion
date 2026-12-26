@@ -1,5 +1,12 @@
 # GTA VI Companion — Release notes
 
+## v0.9.15 — Final Home & Launch
+
+- One cinematic cold launch: 2.1 seconds visible plus 400 ms fade; no Quick Launch preference or control. Existing legacy launch preferences are ignored; theme, text size and density remain intact. Reduced motion and bounded startup recovery retained; no foreground replay or network wait.
+- Keep original Chapter 1 artwork, unified branding, layout and all progress. No personal screenshot feature or official artwork added.
+- Clean README of obsolete launch/screenshot/version instructions, retain dedicated matching brand asset, and validate published branding/version/links. Protect private project documents in the full repository ignore rules.
+- Freeze Home and Launch for now; review More next. No new gameplay content or whole-app stable certification.
+
 ## v0.9.14 — Home & Launch Baseline
 
 - Keep the existing bundled Chapter 1 illustration and neutral exploration art. Remove the personal screenshot import/storage feature at the user’s request; no additional maintenance needed. No deletion of any previously stored image data.
