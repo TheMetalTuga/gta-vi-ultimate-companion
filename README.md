@@ -8,13 +8,13 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.9 Home Artwork & Launch · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.10 Safe-house Home · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
 *Illustrative screenshot from an automated test, not a player's private progress.*
 
-The Home hero now shows a licensed real Florida waterfront photograph (C Watts, CC BY 2.0) when online. It is illustrative, not a GTA VI screenshot. The original local artwork remains the fallback; opening the app does not wait for the photo. See [Credits](LICENSES.md).
+Home now uses embedded original safe-house artwork for Chapter 1 (illustrative, not a game screenshot), a released-chapter progress bar, scoped global search and customizable shortcuts. The neutral artwork remains available for exploration or unreleased chapter imagery. No external photo or new network dependency. See [Credits](LICENSES.md).
 
 ## Features
 

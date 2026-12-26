@@ -1,5 +1,12 @@
 # GTA VI Companion — Release notes
 
+## v0.9.10 — Safe-house Home
+
+- Replace external Florida photograph with embedded original Chapter 1 safe-house-inspired artwork, neutral fallback for Exploration Mode and unreleased artwork. Display chapter from confirmed mission history, not selected view or next recommendation.
+- Released chapter progress, global search restricted to eligible released objectives and generic guide, eligible world search only in consented exploration using loaded atlas.
+- Customizable quick access, waiting activity shortcut, session scroll position, offline indicator and throttled pull-to-check updates. Existing splash timing preserved.
+- No new gameplay or guide content, no new private progress schema. Future safe-house images require approved artwork and explicit unlock evidence; native haptics not implemented.
+
 ## v0.9.9 — Home Artwork & Launch
 
 - Includes all v0.9.8 launch and Home refinements, plus a realistic Florida waterfront photo (C Watts, CC BY 2.0) loaded only when the Home hero is visible after launch. No external image blocks startup; original artwork remains the offline fallback. This is a real-world illustrative photo, not game imagery.
