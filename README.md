@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.17 Premium World Atlas · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.18 Map Clarity · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -19,7 +19,7 @@ The same original peach VI emblem is used by the iPhone app icon, cold-launch sp
 ## Features
 
 - Chronological walkthrough with five objective statuses and time-sensitive opportunities.
-- Immersive native interactive map with floating search and controls, Map/List views, searchable category sheets and location details. Day/night and live upstream map data remain available.
+- Immersive native interactive map with floating search and controls, Map/List views, searchable category sheets and location details. Day by default, optional Night, rotation with north-reset compass, zoom-aware markers, and geographical labels from the provider or approximate district centers from validated points. All map data and discovery records remain available.
 - Shared objective and map progress when a verified discovery is equivalent; ordinary visits never complete a mission.
 - Released chapter content updates from this repository, with version and integrity checks.
 - Separate official game completion, verified requirements and optional discoveries.

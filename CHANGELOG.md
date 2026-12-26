@@ -1,5 +1,13 @@
 # GTA VI Companion — Release notes
 
+## v0.9.18 — Map Clarity
+
+- Day map by default, with a one-time migration of old implicit Night settings; future explicit style choices persist.
+- Smaller zoom-aware collision-separated markers, upright geographical labels from the optional provider feed and approximate district fallback, district search and overlapping-location picker.
+- Two-finger rotation and pinch about the gesture midpoint, upright labels/pins, compass north reset, per-playthrough World bearing.
+- Consolidate position/nearby, saved locations in Categories, optional full screen in Map settings, compact progress, load reference images only on request.
+- No new gameplay evidence, progress, map discovery or official completion changes.
+
 ## v0.9.17 — Premium World Atlas
 
 - Immersive map, floating search and controls, Map/List views, category and location sheets.
