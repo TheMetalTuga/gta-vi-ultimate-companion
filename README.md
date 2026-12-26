@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.19 Wiki & Progress · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.21 Connected Wiki & Progress · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -28,7 +28,7 @@ The same original peach VI emblem is used by the iPhone app icon, cold-launch sp
 
 - Saved locations, private notes, nearby undiscovered locations and regional discovery breakdowns. Map scope, view and filters are remembered per playthrough.
 - Reference images where supplied by the map provider, with an in-app zoom viewer and retry.
-- Dedicated searchable Wiki with category cards, Field Manual, contextual Journey/Map links and independently versioned approved reference updates. Full Progress is accessible from Home.
+- Dedicated searchable Wiki: choose Explore World Wiki to browse the consented atlas by category and discovery status, with exact Map links, shared notes and bookmarks. The Field Manual and approved reference topics retain favorites, recents, subcategories, typed facts and comparisons. Full Completion Center from Home includes independent official percentage, verified requirement quotas, chapter/category breakdowns, meaningful and exclusive objectives, released collections, encounters and backlog.
 - Branded local launch screen, adaptive Home, quick playthrough switching, named deadline warnings, interactive progress cards and private per-playthrough recent items.
 
 More groups Playthroughs, inline Theme and Text size, Backup & Restore, Updates, Help, Privacy and About. One update check covers the app, walkthrough and Wiki. Backup filenames are dated; the last-export indicator records a download request, not a confirmed saved file. Saved locations remain in Map.
@@ -76,11 +76,11 @@ python scripts/check-pwa.py
 Large private libraries now deduplicate identical catalog snapshots inside local storage without changing exported backup schema. Existing schema-1 libraries remain readable; the compact on-device schema is created only when useful. Do not downgrade after migration. Keep a complete backup and close old tabs before upgrading. This reduces catalog duplication but is not a full IndexedDB migration or a guarantee against browser storage quotas. Worker caching uses a bounded fetch and rejects stale shell versions; the actual installed Safari lifecycle remains unverified.
 
 
-`index.html` is the self-contained app. `version.json` identifies approved content updates and their digests; `content-rev003.json` contains the cumulative released Chapter 1 opening content. `guide-manifest.json` and `guide-rev001.json` deliver approved reference updates separately from story content. `manifest.webmanifest`, `sw.js` and the icons support installation and the experimental cached shell. `validate-release.cjs` performs basic local package integrity checks (`node validate-release.cjs`, Node 22+). GitHub Pages serves these files from the repository root. No paid API or backend is required.
+`index.html` is the self-contained app. `version.json` identifies approved content updates and their digests; `content-rev003.json` contains the cumulative released Chapter 1 opening content. `guide-manifest.json` and `guide-rev001.json` retain the approved starter reference feed; `wiki-manifest.json` lists independently versioned, approved encyclopedia category packages. It is empty in this release. `manifest.webmanifest`, `sw.js` and the icons support installation and the experimental cached shell. `validate-release.cjs` performs basic local package integrity checks (`node validate-release.cjs`, Node 22+). GitHub Pages serves these files from the repository root. No paid API or backend is required.
 
 ## Research references
 
-[Open GTA 6 Map](https://github.com/fbritoferreira/gta6) supplies the dynamic map. [GTA 6 HQ](https://github.com/xpbeats00-sudo/gta6-hq) is an additional research reference; no wiki data or artwork is copied. A curated Wiki is available with six spoiler-safe starter topics, sourced independently; its approved reference entries are updated through this repository. The upstream wiki remains a research reference, not a bulk live import.
+[Open GTA 6 Map](https://github.com/fbritoferreira/gta6) supplies both the interactive map and the consented World Wiki. Wiki reuses the same validated dataset, cache, stable IDs, notes, bookmarks and discovery evidence. The curated Field Manual and approved modular reference packages remain independent. World entries describe mapped locations, not verified story availability or official completion eligibility. No second external encyclopedia provider is used.
 
 ## Status and scope
 

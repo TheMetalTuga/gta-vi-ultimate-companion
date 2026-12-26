@@ -1,5 +1,18 @@
 # GTA VI Companion — Release notes
 
+## v0.9.21 — Connected Wiki & Progress
+
+- World Wiki uses the existing consented, validated Open GTA 6 Map snapshot and cache; no duplicate download when current, no new progress schema.
+- Dynamic group/category counts, search, discovery filters, exact Map links, shared mark/undo, bookmarks and notes; category drill-down from Progress.
+- Retire the separate external encyclopedia provider; curated Field Manual and approved modular packages remain supported. No additional game content or verified requirement claims.
+
+## v0.9.20 — Wiki & Completion Center
+
+- Add independently versioned, digest-checked modular encyclopedia packages with bounded separate IndexedDB cache; retain the six approved starter topics. GTA 6 HQ is the intended upstream provider, but no database or imagery has been imported; permission and live data access remain open.
+- Add Wiki favorites, recent topics, subcategories, typed facts, related entries, conditional vehicle/weapon comparisons and original category graphics. Navigation never awards completion.
+- Home → Progress: official observed percentage dial, verified requirement quota drill-down, meaningful/exclusive objectives, released collections, random encounters and recoverable/waiting activities. Preserve all prior independent progress and save context.
+- No new gameplay evidence, guide revision or objective IDs.
+
 ## v0.9.19 — Wiki & Progress
 
 - Five tabs: Home, Journey, Map, Wiki, More. Full Progress remains available from Home with the existing metric drill-downs.
