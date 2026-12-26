@@ -1,4 +1,4 @@
-<p align="center"><img src="icon-192.png" width="96" alt="VI Companion icon"></p>
+<p align="center"><img src="brand-v0911.png" width="96" alt="VI Companion icon"></p>
 
 # GTA VI Companion
 
