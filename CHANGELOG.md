@@ -1,5 +1,11 @@
 # GTA VI Companion — Release notes
 
+## v0.9.6 — Release Candidate
+
+- Recover an unreadable local library from a validated complete backup, with explicit replacement confirmation and stale-record protection.
+- Export raw private recovery records before replacement; malformed legacy archives are rejected, not silently discarded.
+- No new gameplay or guide content, no change to branding or platform scope. Device acceptance remains pending.
+
 ## v0.9.5 — GitHub & Data Reliability
 
 - Added reproducible public source tree, isolated regression runner and GitHub Actions validation workflow in the full repository bundle. Existing branch-based Pages publication is unchanged.

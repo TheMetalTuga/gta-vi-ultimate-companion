@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.5 GitHub & Data Reliability · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.6 Release Candidate · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -82,3 +82,7 @@ Large private libraries now deduplicate identical catalog snapshots inside local
 The project aims to cover every chapter and post-story play, progressively released to protect spoilers. It does not currently contain a complete game walkthrough, exhaustive requirement catalog or verified full-game route. The active scope is PS5 Standard Edition only. Legacy unsupported game profiles remain archived and exportable; they cannot be resumed. The atlas excludes unverified or Ultimate-only entries from eligible totals. Continue Existing Game supports only published opening checkpoints; earlier history is unconfirmed. No console save reading or real-time character position is supported. Game and map information may change; uncertain gameplay conditions remain labeled.
 
 Unofficial fan project, not affiliated with or endorsed by Rockstar Games or the original map developer. See [credits and attribution](LICENSES.md).
+
+## Recovery from unreadable local records
+
+If the initial screen reports unreadable saved progress, export private recovery records before restoring a valid complete app backup. Recovery records are raw diagnostic data, not a regular importable backup. Replacement is explicit, validated and rejected if records changed since the app opened. Do not upload these files. v0.9.6 is a release candidate, not a certified stable v1.0; live Safari installation, offline/update behavior and image checks remain pending.
