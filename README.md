@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.4 Connected Exploration · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.5 GitHub & Data Reliability · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -49,7 +49,27 @@ The permanent URL serves the published app. Released gameplay corrections and ad
 
 More → Install App repeats the iPhone installation steps. The installable app shell has an experimental network-first offline fallback. Actual Safari installation and offline behavior are pending device validation. The world map requires network access for uncached assets. Private state is local and can be lost when browser data is removed: keep backups.
 
-## Repository
+## Repository and development
+
+The full repository bundle contains the deployed root files, editable `src/`, regression `tests/`, `scripts/`, and `.github/workflows/validate.yml`. The flat release bundle contains only the 14 root deployment files; use it for an easy mobile upload. Keep the existing GitHub Pages branch/root settings. The Actions workflow runs checks (including a real localhost service-worker smoke test) on pushes and pull requests but does not replace Pages publishing or gate branch-based deployment. Install the full tree once (including hidden `.github`) to enable it. No secrets or personal files required.
+
+From the repository root, with Python 3 and Node.js 22:
+
+```sh
+python scripts/check.py --build-only
+python scripts/check.py
+# optional browser regression suite:
+python -m pip install -r tests/requirements.txt
+python -m playwright install chromium
+python scripts/check.py --browser
+# real localhost service-worker smoke test:
+python scripts/check-pwa.py
+```
+
+`python scripts/build.py` regenerates `index.html` from the checked-in source. The validation command checks byte-for-byte build consistency, published payload integrity, and regression tests in an isolated temporary directory. If changing app code, regenerate and commit the generated app with its source. Use `CHROMIUM_PATH` to select an installed Chromium binary, if needed. No private progress, private project documents or unreleased authored data belongs in GitHub.
+
+Large private libraries now deduplicate identical catalog snapshots inside local storage without changing exported backup schema. Existing schema-1 libraries remain readable; the compact on-device schema is created only when useful. Do not downgrade after migration. Keep a complete backup and close old tabs before upgrading. This reduces catalog duplication but is not a full IndexedDB migration or a guarantee against browser storage quotas. Worker caching uses a bounded fetch and rejects stale shell versions; the actual installed Safari lifecycle remains unverified.
+
 
 `index.html` is the self-contained app. `version.json` identifies approved content updates and their digests; `content-rev003.json` contains the cumulative released Chapter 1 opening content. `guide-manifest.json` and `guide-rev001.json` deliver approved reference updates separately from story content. `manifest.webmanifest`, `sw.js` and the icons support installation and the experimental cached shell. `validate-release.cjs` performs basic local package integrity checks (`node validate-release.cjs`, Node 22+). GitHub Pages serves these files from the repository root. No paid API or backend is required.
 

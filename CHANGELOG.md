@@ -1,5 +1,13 @@
 # GTA VI Companion — Release notes
 
+## v0.9.5 — GitHub & Data Reliability
+
+- Added reproducible public source tree, isolated regression runner and GitHub Actions validation workflow in the full repository bundle. Existing branch-based Pages publication is unchanged.
+- Large local libraries share identical catalog snapshots; existing portable schema-1 backups and all objective/discovery identities preserved. Clear quota and stale-window warnings.
+- Improved shell cache timeout, stale-version protection and failed-install cleanup; actual offline Safari behavior remains unverified.
+- Keyboard focus styling and reduced-motion support; no visual rebrand.
+- No new gameplay or guide content.
+
 ## v0.9.4 — Connected Exploration
 
 - Save location and private personal notes per playthrough; saved-only scope-aware view in Map and More.
