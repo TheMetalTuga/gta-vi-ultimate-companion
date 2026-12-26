@@ -1,5 +1,12 @@
 # GTA VI Companion — Release notes
 
+## v0.9.7 — Home & Launch Experience
+
+- Local branded launch overlay with reduced-motion support; no fixed delay or map/guide network dependency.
+- Redesigned Home with original spoiler-neutral landscape artwork, compact header, playthrough switcher, distinct story/exploration layouts, actionable deadline review and progress drill-downs.
+- Quick access and bounded per-playthrough recently viewed references; no automatic gameplay credit.
+- No gameplay catalog, guide, save schema, provider or icon changes.
+
 ## v0.9.6 — Release Candidate
 
 - Recover an unreadable local library from a validated complete backup, with explicit replacement confirmation and stale-record protection.

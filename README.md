@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.6 Release Candidate · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.7 Home & Launch Experience · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -27,6 +27,7 @@ Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 St
 - Saved locations, private notes, nearby undiscovered locations and regional discovery breakdowns. Map scope, view and filters are remembered per playthrough.
 - Reference images where supplied by the map provider, with an in-app zoom viewer and retry.
 - Searchable Game Guide, contextual Journey links, independently versioned approved reference updates and compact More pages.
+- Branded local launch screen, adaptive Home, quick playthrough switching, named deadline warnings, interactive progress cards and private per-playthrough recent items.
 
 ## Connected Exploration
 
@@ -85,4 +86,4 @@ Unofficial fan project, not affiliated with or endorsed by Rockstar Games or the
 
 ## Recovery from unreadable local records
 
-If the initial screen reports unreadable saved progress, export private recovery records before restoring a valid complete app backup. Recovery records are raw diagnostic data, not a regular importable backup. Replacement is explicit, validated and rejected if records changed since the app opened. Do not upload these files. v0.9.6 is a release candidate, not a certified stable v1.0; live Safari installation, offline/update behavior and image checks remain pending.
+If the initial screen reports unreadable saved progress, export private recovery records before restoring a valid complete app backup. Recovery records are raw diagnostic data, not a regular importable backup. Replacement is explicit, validated and rejected if records changed since the app opened. Do not upload these files. v0.9.7 is a release candidate, not a certified stable v1.0; live Safari installation, offline/update behavior and image checks remain pending.
