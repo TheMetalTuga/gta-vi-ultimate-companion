@@ -1,5 +1,12 @@
 # GTA VI Companion — Release notes
 
+## v0.9.22 — World Atlas & Encyclopedia
+
+- World-only Map after explicit per-playthrough spoiler consent. Released Journey references highlight destinations without restricting the atlas, and remain available as contextual references if the live marker is absent.
+- Geography-first label priority, searchable/selectable named areas, optional approximate district boundaries, route labels and rails; separate ten-label provider fallback fetched only after consent. Optional exact-ID/explicit-alias place metadata enriches regional membership without creating markers.
+- Wiki exposes every populated eligible upstream category as a card, grouped by subject with unknown categories preserved, type filters, named-area breakdowns and exact Map navigation. One shared discovery system; no new gameplay data.
+- No live provider or iPhone acceptance asserted; optional layers fail independently of the core feed.
+
 ## v0.9.21 — Connected Wiki & Progress
 
 - World Wiki uses the existing consented, validated Open GTA 6 Map snapshot and cache; no duplicate download when current, no new progress schema.

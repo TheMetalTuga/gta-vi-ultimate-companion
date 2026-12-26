@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.21 Connected Wiki & Progress · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.22 World Atlas & Encyclopedia · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -19,23 +19,23 @@ The same original peach VI emblem is used by the iPhone app icon, cold-launch sp
 ## Features
 
 - Chronological walkthrough with five objective statuses and time-sensitive opportunities.
-- Immersive native interactive map with floating search and controls, Map/List views, searchable category sheets and location details. Day by default, optional Night, rotation with north-reset compass, zoom-aware markers, and geographical labels from the provider or approximate district centers from validated points. All map data and discovery records remain available.
+- Immersive native interactive map with floating search and controls, Map/List views, searchable category sheets and location details. Day by default, optional Night, rotation with north-reset compass, zoom-aware markers, and geographical labels from the provider, separately supplied licensed fallback labels, approximate district outlines, highway identifiers and optional rail overlays when source data validates. Roads and terrain remain in the base tiles. All map data and discovery records remain available.
 - Shared objective and map progress when a verified discovery is equivalent; ordinary visits never complete a mission.
 - Released chapter content updates from this repository, with version and integrity checks.
 - Separate official game completion, verified requirements and optional discoveries.
 - Local private progress, exportable backups, dark/light themes and spoiler-aware navigation.
 - New Game, rename, delete, resume and independent PS5 Standard Edition playthroughs under More → Playthroughs. Complete library backup and restore.
 
-- Saved locations, private notes, nearby undiscovered locations and regional discovery breakdowns. Map scope, view and filters are remembered per playthrough.
+- Saved locations, private notes, nearby undiscovered locations and regional discovery breakdowns. World is the only Map view; one-time spoiler consent, position, style, orientation and filters are remembered per playthrough.
 - Reference images where supplied by the map provider, with an in-app zoom viewer and retry.
-- Dedicated searchable Wiki: choose Explore World Wiki to browse the consented atlas by category and discovery status, with exact Map links, shared notes and bookmarks. The Field Manual and approved reference topics retain favorites, recents, subcategories, typed facts and comparisons. Full Completion Center from Home includes independent official percentage, verified requirement quotas, chapter/category breakdowns, meaningful and exclusive objectives, released collections, encounters and backlog.
+- Dedicated searchable Wiki: browse every populated Standard-eligible atlas category directly, with subject sections, type filters, named-area pages and discovery status. World Wiki opens from its tab after shared World consent; Field Manual remains available, with exact Map links, shared notes and bookmarks. The Field Manual and approved reference topics retain favorites, recents, subcategories, typed facts and comparisons. Full Completion Center from Home includes independent official percentage, verified requirement quotas, chapter/category breakdowns, meaningful and exclusive objectives, released collections, encounters and backlog.
 - Branded local launch screen, adaptive Home, quick playthrough switching, named deadline warnings, interactive progress cards and private per-playthrough recent items.
 
 More groups Playthroughs, inline Theme and Text size, Backup & Restore, Updates, Help, Privacy and About. One update check covers the app, walkthrough and Wiki. Backup filenames are dated; the last-export indicator records a download request, not a confirmed saved file. Saved locations remain in Map.
 
 ## Connected Exploration
 
-Select a map pin and use Save location or Personal note. The floating Saved control filters the current eligible scope to bookmarks and notes. Tap Set in-game position, then tap the map; Nearby ranks up to 20 eligible undiscovered points from that chosen point, the map center or a selected pin, within active filters. The manual position is temporary. The Categories sheet also filters released verified requirements and highlights Don’t Miss where supported; upstream 100% tags in World are not verified requirement credits. This is straight-line proximity in game map coordinates, not road routing or GPS. Map settings contains regional progress in World with eligible found/total by district; select a district to filter. World requires spoiler consent. Planning actions never record a discovery or advance story. Notes and bookmarks are private playthrough data included in full backups. Retired IDs remain in backup, even when absent from the current map.
+Select a map pin and use Save location or Personal note. The floating Saved control filters the current eligible scope to bookmarks and notes. Tap Set in-game position, then tap the map; Nearby ranks up to 20 eligible undiscovered points from that chosen point, the map center or a selected pin, within active filters. The manual position is temporary. Journey destinations are highlighted in the World atlas without restricting the map; upstream 100% tags are not verified requirement credits. This is straight-line proximity in game map coordinates, not road routing or GPS. Map settings contains regional progress by recorded district or named area; select an area to filter. Where available, the optional place metadata enriches exact existing marker IDs or explicit provider aliases. Region totals can overlap and are not additive. World requires one-time spoiler consent per playthrough; Map has no chapter or walkthrough scope selector. Planning actions never record a discovery or advance story. Notes and bookmarks are private playthrough data included in full backups. Retired IDs remain in backup, even when absent from the current map.
 
 ## Use on iPhone
 
