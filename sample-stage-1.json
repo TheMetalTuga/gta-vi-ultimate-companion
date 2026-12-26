@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "packageKind": "demo",
+  "packageId": "PKDEMO-RELEASE-1",
+  "catalogRevision": 1,
+  "previousRevision": 0,
+  "createdAt": "2026-12-24T00:00:00Z",
+  "compatibleEdition": "PS5 Standard Edition",
+  "gameVersion": "Synthetic fixture only",
+  "releasedStageIds": [
+    "PKDEMO-STAGE-1"
+  ],
+  "records": {
+    "stages": [
+      {
+        "stageId": "PKDEMO-STAGE-1",
+        "chapterId": "PKDEMO-CHAPTER",
+        "neutralHeading": "Stage 1",
+        "stageOrder": 1
+      }
+    ],
+    "objectives": [
+      {
+        "objectiveId": "PKDEMO-001",
+        "identityKey": "FIXTURE-001",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 1,
+        "primaryCategory": "Main Mission",
+        "safeName": "Sample prerequisite",
+        "instructions": "Fictional test objective. Sample prerequisite.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "not required",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [],
+        "recoverability": "not applicable",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-002",
+        "identityKey": "FIXTURE-002",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 2,
+        "primaryCategory": "Activities",
+        "safeName": "Temporary invitation",
+        "instructions": "Fictional test objective. Temporary invitation.",
+        "dontMiss": true,
+        "meaningful": true,
+        "officialEligibility": "not required",
+        "prerequisiteRefs": [
+          "PKDEMO-001"
+        ],
+        "deadlineRefs": [
+          {
+            "gateId": "PKDEMO-007",
+            "lossType": "irreversible",
+            "verificationState": "verified",
+            "sourceRefs": [
+              "FIXTURE-1"
+            ],
+            "precautionText": "Resolve invitation before the fictional gate."
+          }
+        ],
+        "recoverability": "verified irreversible",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-003",
+        "identityKey": "FIXTURE-003",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 3,
+        "primaryCategory": "Random events",
+        "safeName": "Conditional encounter",
+        "instructions": "Fictional test objective. Conditional encounter.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "not required",
+        "prerequisiteRefs": [
+          "PKDEMO-001"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "uncertain",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": "Recheck after the sample prerequisite.",
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-004",
+        "identityKey": "FIXTURE-004",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 4,
+        "primaryCategory": "Exploration",
+        "safeName": "Sample discovery",
+        "instructions": "Fictional test objective. Sample discovery.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-005",
+        "identityKey": "FIXTURE-005",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 5,
+        "primaryCategory": "Locations",
+        "safeName": "Second reference to same discovery",
+        "instructions": "Fictional test objective. Second reference to same discovery.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-006",
+        "identityKey": "FIXTURE-006",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 6,
+        "primaryCategory": "Activities",
+        "safeName": "Another sample discovery",
+        "instructions": "Fictional test objective. Another sample discovery.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [],
+        "recoverability": "verified recoverable",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "PKDEMO-007",
+        "identityKey": "FIXTURE-007",
+        "chapterId": "PKDEMO-CHAPTER",
+        "stageId": "PKDEMO-STAGE-1",
+        "routeOrder": 7,
+        "primaryCategory": "Main Mission",
+        "safeName": "Sample progression gate",
+        "instructions": "Fictional test objective. Sample progression gate.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "not required",
+        "prerequisiteRefs": [
+          "PKDEMO-001"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "not applicable",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      }
+    ],
+    "groups": [
+      {
+        "groupId": "PKGROUP-1",
+        "safeName": "Synthetic requirement 1",
+        "threshold": 2,
+        "countingUnit": "distinct units",
+        "verificationState": "verified",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "qualifications": [
+          {
+            "objectiveId": "PKDEMO-004",
+            "creditKey": "A",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "FIXTURE-1"
+            ]
+          },
+          {
+            "objectiveId": "PKDEMO-005",
+            "creditKey": "A",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "FIXTURE-1"
+            ]
+          },
+          {
+            "objectiveId": "PKDEMO-006",
+            "creditKey": "B",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "FIXTURE-1"
+            ]
+          }
+        ]
+      },
+      {
+        "groupId": "PKGROUP-2",
+        "safeName": "Synthetic requirement 2",
+        "threshold": 1,
+        "countingUnit": "distinct units",
+        "verificationState": "verified",
+        "sourceRefs": [
+          "FIXTURE-1"
+        ],
+        "qualifications": [
+          {
+            "objectiveId": "PKDEMO-006",
+            "creditKey": "C",
+            "creditUnits": 1,
+            "eligibilityState": "verified",
+            "sourceRefs": [
+              "FIXTURE-1"
+            ]
+          }
+        ]
+      },
+      {
+        "groupId": "PKGROUP-3",
+        "safeName": "Synthetic requirement 3",
+        "threshold": null,
+        "countingUnit": "distinct units",
+        "verificationState": "unresolved",
+        "sourceRefs": [],
+        "qualifications": []
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "FIXTURE-1",
+        "url": null,
+        "claimSummary": "Synthetic test rules only, no game evidence.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "FIXTURE"
+      }
+    ],
+    "coverage": [
+      {
+        "scope": "Synthetic unknown group",
+        "result": "unresolved",
+        "reason": "No verified threshold in this fixture."
+      }
+    ]
+  }
+}

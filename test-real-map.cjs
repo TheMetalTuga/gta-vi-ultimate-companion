@@ -1,0 +1,3 @@
+const A=require('./map-adapter.js'),zlib=require('node:zlib'),assert=require('node:assert/strict');
+assert.equal(A.releasedGuide([]),null);
+const r=A.releasedGuide([{safeName:'First released test objective',locationRefs:[{upstreamId:'test-marker-001'}]},{safeName:'Second released test objective',locationRefs:[{upstreamId:'test-marker-002'}]}]);const u=new URL(r);const p=JSON.parse(zlib.inflateRawSync(Buffer.from(u.hash.slice(7),'base64url')));assert.deepEqual(p.steps.map(s=>s.id),['test-marker-001','test-marker-002']);assert.equal(u.searchParams.get('edition'),'standard');assert.equal(u.searchParams.get('kinds'),'');console.log('PASS released route payload and order, no extraneous markers');

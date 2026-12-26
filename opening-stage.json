@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "packageKind": "stage",
+  "packageId": "C01-RELEASE-001",
+  "catalogRevision": 1,
+  "previousRevision": 0,
+  "createdAt": "2026-12-24T00:00:00Z",
+  "compatibleEdition": "PS5 Standard Edition",
+  "gameVersion": "PS5 release; December 8 2026 title update documented; installed version not confirmed",
+  "releasedStageIds": [
+    "C01-S01"
+  ],
+  "records": {
+    "stages": [
+      {
+        "stageId": "C01-S01",
+        "chapterId": "C01",
+        "neutralHeading": "Stage 1 — Opening and first save",
+        "stageOrder": 1
+      }
+    ],
+    "objectives": [
+      {
+        "objectiveId": "OBJ-000001",
+        "identityKey": "IDENTITY-000001",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 1,
+        "primaryCategory": "Don't Miss",
+        "safeName": "Speak with the cellmates",
+        "instructions": "As Lucia, when movement becomes available in the cell, turn away from the window and approach the other inmates. Hold L2 and use the interaction prompts. Talk to Zoey and Yolanda; if Yolanda asks for the planet of love, choose Venus. Finish the conversations before the guard arrives. If the opportunity has closed, do not claim completion.",
+        "dontMiss": true,
+        "meaningful": true,
+        "officialEligibility": "unresolved",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [
+          {
+            "gateId": "OBJ-000002",
+            "lossType": "temporary",
+            "verificationState": "verified",
+            "sourceRefs": [
+              "SRC-01",
+              "SRC-02",
+              "SRC-03"
+            ],
+            "precautionText": "Complete during the mission before the scripted sequence moves on. No later opportunity to repeat this exact interaction has been established."
+          }
+        ],
+        "recoverability": "uncertain",
+        "sourceRefs": [
+          "SRC-01",
+          "SRC-02",
+          "SRC-03"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000002",
+        "identityKey": "IDENTITY-000002",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 2,
+        "primaryCategory": "Main Mission",
+        "safeName": "Prologue",
+        "instructions": "Start a new Story Mode game. Watch the scenes and complete the optional cellmate dialogue first. Follow the guard, paying attention to the incidental dialogue. In the interactive tutorial, follow the prompts, avoid unnecessary harm, and continue along the indicated route. Let the scripted sequence progress rather than repeatedly restarting the chase. Confirm completion only once the next mission begins.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [],
+        "deadlineRefs": [],
+        "recoverability": "not applicable",
+        "sourceRefs": [
+          "SRC-01",
+          "SRC-10",
+          "SRC-07"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000003",
+        "identityKey": "IDENTITY-000003",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 3,
+        "primaryCategory": "Don't Miss",
+        "safeName": "Collect the optional trailer cash",
+        "instructions": "During Gone Fishing, when Donnie mentions money in a nearby trailer on the way out of the camp, take the indicated detour before boarding the plane. An enemy may confront you inside. Prioritize a nonlethal approach and collect the cash from the table. Mark complete only if the money was collected.",
+        "dontMiss": true,
+        "meaningful": true,
+        "officialEligibility": "unresolved",
+        "prerequisiteRefs": [
+          "OBJ-000002"
+        ],
+        "deadlineRefs": [
+          {
+            "gateId": "OBJ-000004",
+            "lossType": "temporary",
+            "verificationState": "verified",
+            "sourceRefs": [
+              "SRC-04",
+              "SRC-05",
+              "SRC-09"
+            ],
+            "precautionText": "Complete during the mission before the scripted sequence moves on. No later opportunity to repeat this exact interaction has been established."
+          }
+        ],
+        "recoverability": "uncertain",
+        "sourceRefs": [
+          "SRC-04",
+          "SRC-05",
+          "SRC-09"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000004",
+        "identityKey": "IDENTITY-000004",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 4,
+        "primaryCategory": "Main Mission",
+        "safeName": "Gone Fishing",
+        "instructions": "Follow Cal’s instructions and slow the boat at the marked packages. Use binoculars and Focus as the tutorial directs. When you need to move through the camp, choose stealth: crouch, avoid unnecessary fights and use in-game knockout prompts if necessary. Follow the rescue and escape objectives. Read the separate trailer cash opportunity before boarding the plane. Return as instructed, then drive home and finish the phone call if prompted. During safe downtime, study an unfamiliar animal through binoculars if an opportunity naturally arises; report actual new entries separately, with no automatic quota credit.",
+        "dontMiss": false,
+        "meaningful": true,
+        "officialEligibility": "verified",
+        "prerequisiteRefs": [
+          "OBJ-000002"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "not applicable",
+        "sourceRefs": [
+          "SRC-04",
+          "SRC-05",
+          "SRC-09",
+          "SRC-07"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      },
+      {
+        "objectiveId": "OBJ-000005",
+        "identityKey": "IDENTITY-000005",
+        "chapterId": "C01",
+        "stageId": "C01-S01",
+        "routeOrder": 5,
+        "primaryCategory": "Exploration",
+        "safeName": "Create the first manual save",
+        "instructions": "Once Gone Fishing and the return-home sequence are over and free roam is available, press OPTIONS, open Game > Save Game and select an empty slot. Preserve this checkpoint. Stop before launching another mission and report your checkpoint and any actual animal discoveries. If saving is greyed out, finish the active sequence and try again.",
+        "dontMiss": false,
+        "meaningful": false,
+        "officialEligibility": "not required",
+        "prerequisiteRefs": [
+          "OBJ-000004"
+        ],
+        "deadlineRefs": [],
+        "recoverability": "not applicable",
+        "sourceRefs": [
+          "SRC-06"
+        ],
+        "evidenceState": "verified",
+        "recheck": null,
+        "locationRefs": []
+      }
+    ],
+    "groups": [
+      {
+        "groupId": "REQ-001",
+        "safeName": "Complete the main story",
+        "threshold": 1,
+        "countingUnit": "story completion",
+        "verificationState": "verified",
+        "sourceRefs": [
+          "SRC-07",
+          "SRC-08"
+        ],
+        "qualifications": []
+      },
+      {
+        "groupId": "REQ-002",
+        "safeName": "Animals studied",
+        "threshold": 100,
+        "countingUnit": "distinct animal entries",
+        "verificationState": "verified",
+        "sourceRefs": [
+          "SRC-07",
+          "SRC-08"
+        ],
+        "qualifications": []
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "SRC-01",
+        "url": "https://www.powerpyx.com/gta-6-prologue-walkthrough/",
+        "claimSummary": "Opening mission interactions and tutorial sequence.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "POWERPYX"
+      },
+      {
+        "sourceId": "SRC-02",
+        "url": "https://missionkey.io/gtavi/story/chapter-1/prologue/",
+        "claimSummary": "Cellmate dialogue and crossword interaction shown in gameplay.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "MISSIONKEY"
+      },
+      {
+        "sourceId": "SRC-03",
+        "url": "https://www.theleonida.com/guides/gta-6-prologue-walkthrough",
+        "claimSummary": "Opening dialogue and crossword options independently documented.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "THELEONIDA"
+      },
+      {
+        "sourceId": "SRC-04",
+        "url": "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough",
+        "claimSummary": "Opening boat tutorial, stealth approach, optional trailer cash and animal study.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "POWERPYX"
+      },
+      {
+        "sourceId": "SRC-05",
+        "url": "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/",
+        "claimSummary": "Stealth, optional cash and first return home.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "VGC"
+      },
+      {
+        "sourceId": "SRC-06",
+        "url": "https://allthings.how/gta-6-how-to-save-your-game-and-why-save-game-is-greyed-out/",
+        "claimSummary": "Manual saving becomes available after the opening sequence.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "ALLTHINGSHOW"
+      },
+      {
+        "sourceId": "SRC-07",
+        "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+        "claimSummary": "Main story and animal study requirements; 100 distinct animal entries.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "GTABASE"
+      },
+      {
+        "sourceId": "SRC-08",
+        "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "claimSummary": "Completion checklist and animal-study target.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "POWERPYX"
+      },
+      {
+        "sourceId": "SRC-09",
+        "url": "https://www.gtabase.com/gta-6/missions/gone-fishing",
+        "claimSummary": "Mission-specific optional trailer cash and professional approach.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "GTABASE"
+      },
+      {
+        "sourceId": "SRC-10",
+        "url": "https://www.gtabase.com/missions/gta-6/prologue",
+        "claimSummary": "Opening tutorial and automatic next mission.",
+        "accessDate": "2026-12-24",
+        "corroborationGroup": "GTABASE"
+      }
+    ],
+    "coverage": [
+      {
+        "scope": "Opening sequence",
+        "result": "verified included",
+        "reason": "Two opening story missions, two temporary optional experiences and first free-roam manual-save checkpoint."
+      },
+      {
+        "scope": "Animals studied",
+        "result": "unresolved",
+        "reason": "Target independently reported; actual distinct entries are not yet observed and cannot be credited from mission completion."
+      },
+      {
+        "scope": "Official completion catalog",
+        "result": "unresolved",
+        "reason": "Only relevant early requirement rules verified in this release; game percentage remains user-reported."
+      },
+      {
+        "scope": "Later chapter coverage",
+        "result": "unresolved",
+        "reason": "Broader category and dynamic encounter availability research remains incomplete; no future stage data bundled."
+      },
+      {
+        "scope": "External map",
+        "result": "excluded with reason",
+        "reason": "Opening route is mission-guided; external pins are unnecessary and risk unrelated spoilers."
+      }
+    ]
+  }
+}

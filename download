@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+*Backup*.json
+*Master_Progress*.txt
+*Development_Progress*.txt
+private/
+
+# Private project documents and personal records (never publish).
+01_Gameplay_Guidelines.txt
+02_Master_Progress.txt
+03_Universal_Prompt.txt
+04_Application_Specification.txt
+05_Development_Progress.txt
+06_Data_Architecture.txt
