@@ -1,5 +1,17 @@
 # GTA VI Companion — Release notes
 
+## v0.9.14 — Home & Launch Baseline
+
+- Keep the existing bundled Chapter 1 illustration and neutral exploration art. Remove the personal screenshot import/storage feature at the user’s request; no additional maintenance needed. No deletion of any previously stored image data.
+- Retain 2.5-second cinematic launch, optional Quick launch, shared branding, spoiler-safe Home and all existing progress. No official artwork added.
+- Freeze Home design for now; Phase 1 continues with Journey.
+
+## v0.9.13 — Cinematic Launch & Personal Home
+
+- Default cinematic startup: 2.1 seconds visible then 400 ms fade; optional Quick launch: 300 ms plus 120 ms fade. Reduced motion skips the fade, no replay on ordinary resume, four-second watchdog retained.
+- Private, device-local personal safe-house screenshot import after confirmed unlock; downsample to JPEG, isolate by playthrough/save/chapter and unlock, remove or replace from viewer. No official game artwork redistributed; original artwork remains fallback. Screenshots are not included in progress backups.
+- Preserve the existing visual identity, released catalog, guide and progress schemas; no inferred gameplay completion.
+
 ## v0.9.12 — Home Polish
 
 - Remove technical artwork badge from the Home hero; use a neutral chapter title before the confirmed unlock and the safe-house name only after it. Larger, simplified artwork viewer with a discreet accurate artwork credit.

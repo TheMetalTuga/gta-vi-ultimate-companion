@@ -8,13 +8,13 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.12 Home Polish · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.14 Home & Launch Baseline · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
 *Illustrative screenshot from an automated test, not a player's private progress.*
 
-The same original peach VI emblem is used by the iPhone app icon, cold-launch splash, header and About page. The Home header is compact, search results are grouped by category, safe-house art enlarges locally, the next action previews an existing instruction and its precaution without duplication, and recent history can be cleared per playthrough. Home uses embedded original safe-house artwork for Chapter 1 (illustrative, not a game screenshot), a released-chapter progress bar, scoped global search and customizable shortcuts. The neutral artwork remains available for exploration or unreleased chapter imagery. No external photo or new network dependency. See [Credits](LICENSES.md).
+The same original peach VI emblem is used by the iPhone app icon, cold-launch splash, header and About page. The Home header is compact, search results are grouped by category, safe-house art enlarges locally, the next action previews an existing instruction and its precaution without duplication, and recent history can be cleared per playthrough. Home uses embedded original safe-house artwork for Chapter 1 (illustrative, not a game screenshot), a released-chapter progress bar, scoped global search and customizable shortcuts. The neutral artwork remains available for exploration or unreleased chapter imagery. No external photo or new network dependency. Chapter artwork is supplied with the companion; no personal screenshot is needed. More → Appearance offers Cinematic (2.5 seconds on a ready cold start) or Quick launch (about 0.42 seconds); foreground return does not replay the animation. See [Credits](LICENSES.md).
 
 ## Features
 
@@ -54,7 +54,7 @@ More → Install App repeats the iPhone installation steps. The installable app 
 
 ## Repository and development
 
-The full repository bundle contains the deployed root files, editable `src/`, regression `tests/`, `scripts/`, and `.github/workflows/validate.yml`. The flat release bundle contains only the 14 root deployment files; use it for an easy mobile upload. Keep the existing GitHub Pages branch/root settings. The Actions workflow runs checks (including a real localhost service-worker smoke test) on pushes and pull requests but does not replace Pages publishing or gate branch-based deployment. Install the full tree once (including hidden `.github`) to enable it. No secrets or personal files required.
+The full repository bundle contains the deployed root files, editable `src/`, regression `tests/`, `scripts/`, and `.github/workflows/validate.yml`. The flat release bundle contains only the 15 root deployment files; use it for an easy mobile upload. Keep the existing GitHub Pages branch/root settings. The Actions workflow runs checks (including a real localhost service-worker smoke test) on pushes and pull requests but does not replace Pages publishing or gate branch-based deployment. Install the full tree once (including hidden `.github`) to enable it. No secrets or personal files required.
 
 From the repository root, with Python 3 and Node.js 22:
 
@@ -90,4 +90,4 @@ Unofficial fan project, not affiliated with or endorsed by Rockstar Games or the
 
 If the initial screen reports unreadable saved progress, export private recovery records before restoring a valid complete app backup. Recovery records are raw diagnostic data, not a regular importable backup. Replacement is explicit, validated and rejected if records changed since the app opened. Do not upload these files. v0.9.8 is a release candidate, not a certified stable v1.0; live Safari installation, offline/update behavior and image checks remain pending.
 
-The v0.9.8 cold-launch brand moment has a 1.2-second minimum visible duration plus a short fade; the app never waits for the map or wiki. Existing decorative landscape artwork remains a fallback pending realistic replacement.
+The default cinematic cold launch has a 2.1-second minimum visible duration plus a 400 ms fade. Quick launch is optional under More → Appearance; neither waits for the map or wiki. Original chapter artwork is the fallback until a private screenshot is selected after a confirmed unlock.
