@@ -1,5 +1,12 @@
 # GTA VI Companion — Release notes
 
+## v0.9.16 — More & Settings
+
+- Native-style grouped More menu with inline theme/text size, no spacing selector. Saved locations remain in Map; installation is under Help; Privacy and About have clear dedicated information.
+- Active and archived playthrough management with contextual actions; start Story, Existing or Exploration without deleting an existing game.
+- Complete backup with dated filename and last-export-request indicator; preserve progress report and recovery tools. One manual app/walkthrough/guide update check, separate validated feeds, explicit story reveal only in Journey.
+- Keep Home, cinematic launch, original branding and all released gameplay content. No new gameplay or master changes.
+
 ## v0.9.15 — Final Home & Launch
 
 - One cinematic cold launch: 2.1 seconds visible plus 400 ms fade; no Quick Launch preference or control. Existing legacy launch preferences are ignored; theme, text size and density remain intact. Reduced motion and bounded startup recovery retained; no foreground replay or network wait.

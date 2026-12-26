@@ -8,7 +8,7 @@
 
 Unofficial second-screen playthrough companion for Grand Theft Auto VI on PS5 Standard Edition, designed for iPhone and mobile browsers. One continuous journey through the story, optional experiences, world discoveries and post-story completion.
 
-**Current release:** v0.9.15 Home & Launch Final · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
+**Current release:** v0.9.16 More & Settings · Chapter 1 opening content revision 003 (19 released objectives). Full chapter and official 100% coverage remain in development.
 
 <img src="preview.png" alt="Illustrative mobile Home screen showing example progress" width="300">
 
@@ -31,18 +31,20 @@ The same original peach VI emblem is used by the iPhone app icon, cold-launch sp
 - Searchable Game Guide, contextual Journey links, independently versioned approved reference updates and compact More pages.
 - Branded local launch screen, adaptive Home, quick playthrough switching, named deadline warnings, interactive progress cards and private per-playthrough recent items.
 
+More groups Game Guide and Playthroughs, inline Theme and Text size, Backup & Restore, Updates, Help, Privacy and About. One update check covers the app, walkthrough and Game Guide. Backup filenames are dated; the last-export indicator records a download request, not a confirmed saved file. Saved locations remain in Map.
+
 ## Connected Exploration
 
-Select a map pin and use Save location or Personal note. More → Saved locations and the map toolbar filter the current eligible scope to saved locations and notes. Nearby discoveries ranks up to 20 undiscovered eligible points from the current map center or a selected pin, within active filters. This is straight-line proximity in game map coordinates, not road routing or GPS. Regional progress in World shows eligible found/total by district; select a district to filter. World requires spoiler consent. Planning actions never record a discovery or advance story. Notes and bookmarks are private playthrough data included in full backups. Retired IDs remain in backup, even when absent from the current map.
+Select a map pin and use Save location or Personal note. The map toolbar filters the current eligible scope to saved locations and notes. Nearby discoveries ranks up to 20 undiscovered eligible points from the current map center or a selected pin, within active filters. This is straight-line proximity in game map coordinates, not road routing or GPS. Regional progress in World shows eligible found/total by district; select a district to filter. World requires spoiler consent. Planning actions never record a discovery or advance story. Notes and bookmarks are private playthrough data included in full backups. Retired IDs remain in backup, even when absent from the current map.
 
 ## Use on iPhone
 
 1. Open the permanent [app address](https://themetaltuga.github.io/gta-vi-ultimate-companion/) in Safari.
-2. If you have existing progress, use More → Backup & Restore → Export complete app backup before installing or changing browsers.
+2. If you have existing progress, use More → Backup & Restore → Create Backup before installing or changing browsers.
 3. Use Safari's Share menu → Add to Home Screen; enable Open as Web App if offered.
 4. Open the new Home Screen icon. If the installed app starts with an empty workspace, restore the private JSON backup from its initial screen rather than initializing a new playthrough.
 
-To start another game, open More → Playthroughs → New Game. This resets only companion progress; it does not change a PS5 save. Previous playthroughs are archived locally and can be resumed, renamed, exported or deleted. Export a complete app backup before removing browser data. v0.9 migrates older saves to one local library; do not downgrade to older builds or edit from an old tab.
+To start another game, open More → Playthroughs → New Game. This creates a separate playthrough; it does not change a PS5 save. Previous playthroughs are archived locally and can be resumed, renamed, exported or deleted. Export a complete app backup before removing browser data. v0.9 migrates older saves to one local library; do not downgrade to older builds or edit from an old tab.
 
 No account is required. The installed web app may have separate browser storage; check your existing progress before continuing. Never upload a personal backup to this public repository.
 
@@ -50,7 +52,7 @@ No account is required. The installed web app may have separate browser storage;
 
 The permanent URL serves the published app. Released gameplay corrections and additions are checked when a playthrough opens, when the app returns to the foreground or reconnects, and periodically while open. A newer published app version presents an Update now / Later notice; no forced reload. Update now requests a fresh, version-targeted navigation and checks the running build on return. A stale response is reported rather than silently treated as success. More → Updates is a manual fallback. New story windows require explicit reveal and are published only once approved. The map uses the original provider's independent update feed. Explore World Map opens directly into World after spoiler consent and returns there on reopening. Discovery tracking is independent of story objectives in map-only playthroughs. If the feed fails, the app retains its last validated dataset when available, offers retry and links to the original map. Failed content validation leaves saved progress and the previous catalog intact.
 
-More → Install App repeats the iPhone installation steps. The installable app shell has an experimental network-first offline fallback. Actual Safari installation and offline behavior are pending device validation. The world map requires network access for uncached assets. Private state is local and can be lost when browser data is removed: keep backups.
+More → Help repeats the iPhone installation steps. The installable app shell has an experimental network-first offline fallback. Actual Safari installation and offline behavior are pending device validation. The world map requires network access for uncached assets. Private state is local and can be lost when browser data is removed: keep backups.
 
 ## Repository and development
 
